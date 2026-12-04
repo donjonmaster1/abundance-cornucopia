@@ -4,13 +4,16 @@ import { formatDate } from '../lib/format';
 
 interface Props {
   item: FeedItem;
+  /** When given, topic tags render as links to their topic pages. */
+  topicTitles?: Map<string, string>;
 }
 
-const { item } = Astro.props;
+const { item, topicTitles } = Astro.props;
 const published = new Date(item.published);
+const tags = topicTitles ? item.topics.filter((t) => topicTitles.has(t)) : [];
 ---
 
-<li class="py-4">
+<li class="py-4" data-source={item.source} data-topics={item.topics.join(' ')}>
   <a
     href={item.url}
     class="font-medium text-ink underline decoration-line decoration-2 hover:text-accent-strong hover:decoration-accent"
@@ -19,8 +22,24 @@ const published = new Date(item.published);
     {item.title}
   </a>
   <p class="mt-1 text-sm text-muted">
-    {[item.author, item.source].filter(Boolean).join(' · ')} ·{' '}
+    {[item.source, item.author !== item.source ? item.author : undefined].filter(Boolean).join(' · ')} ·{' '}
     <time datetime={item.published}>{formatDate(published)}</time>
   </p>
   {item.excerpt && <p class="mt-2 text-sm leading-relaxed">{item.excerpt}</p>}
+  {
+    tags.length > 0 && (
+      <ul class="mt-2 flex flex-wrap gap-2 text-xs" aria-label="Topics">
+        {tags.map((t) => (
+          <li>
+            <a
+              href={`/topics/${t}/`}
+              class="rounded-full bg-stone-100 px-2 py-0.5 text-stone-700 no-underline hover:bg-green-50 hover:text-accent-strong"
+            >
+              {topicTitles!.get(t)}
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
 </li>

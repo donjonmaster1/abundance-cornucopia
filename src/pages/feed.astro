@@ -1,12 +1,117 @@
 ---
+import { getCollection } from 'astro:content';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeading from '../components/PageHeading.astro';
+import FeedItem from '../components/FeedItem.astro';
+import { getFeedItems } from '../lib/feed';
+
+const items = getFeedItems();
+const topics = (await getCollection('topics')).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const topicTitles = new Map(topics.map((t) => [t.id, t.data.title]));
+const sources = [...new Set(items.map((i) => i.source))].sort((a, b) => a.localeCompare(b));
+const selectClass =
+  'mt-1 block w-full rounded-md border border-line bg-white px-3 py-2 text-sm focus:border-accent sm:w-64';
 ---
 
-<BaseLayout title="Feed">
+<BaseLayout title="Feed" description="The latest posts on Abundance topics, linked to the original.">
   <PageHeading
     title="Feed"
-    lede="The latest posts on Abundance topics. Each item links to the original."
+    lede="The latest posts on Abundance topics from newsletters, blogs and think tanks. Each item links to the original."
   />
-  <p class="text-muted">Feed ingestion arrives in M4.</p>
+
+  {
+    items.length === 0 ? (
+      <p class="text-muted">No posts yet. The feed updates automatically every few hours.</p>
+    ) : (
+      <>
+        <form id="feed-filters" class="mb-6 hidden flex-wrap items-end gap-4" aria-controls="feed-list">
+          <label class="text-sm font-medium">
+            Topic
+            <select name="topic" class={selectClass}>
+              <option value="">All topics</option>
+              {topics.map((t) => (
+                <option value={t.id}>{t.data.title}</option>
+              ))}
+            </select>
+          </label>
+          <label class="text-sm font-medium">
+            Source
+            <select name="source" class={selectClass}>
+              <option value="">All sources</option>
+              {sources.map((s) => (
+                <option value={s}>{s}</option>
+              ))}
+            </select>
+          </label>
+          <button type="reset" class="rounded-md border border-line px-3 py-2 text-sm hover:border-accent">
+            Clear
+          </button>
+        </form>
+
+        <p id="feed-count" class="mb-2 text-sm text-muted" aria-live="polite">
+          {items.length} posts
+        </p>
+
+        <ul id="feed-list" class="divide-y divide-line">
+          {items.map((item) => (
+            <FeedItem item={item} topicTitles={topicTitles} />
+          ))}
+        </ul>
+        <p id="feed-empty" class="hidden py-6 text-muted">
+          No posts match these filters.
+        </p>
+      </>
+    )
+  }
 </BaseLayout>
+
+<script>
+  // Progressive enhancement: without JS the full list shows and the filter form stays hidden.
+  const form = document.getElementById('feed-filters') as HTMLFormElement | null;
+  const list = document.getElementById('feed-list');
+  const count = document.getElementById('feed-count');
+  const empty = document.getElementById('feed-empty');
+
+  if (form && list && count && empty) {
+    const rows = [...list.querySelectorAll<HTMLElement>('li[data-source]')];
+    const topicSelect = form.elements.namedItem('topic') as HTMLSelectElement;
+    const sourceSelect = form.elements.namedItem('source') as HTMLSelectElement;
+
+    const apply = (updateUrl: boolean) => {
+      const topic = topicSelect.value;
+      const source = sourceSelect.value;
+      let shown = 0;
+      for (const row of rows) {
+        const match =
+          (!topic || (row.dataset.topics ?? '').split(' ').includes(topic)) &&
+          (!source || row.dataset.source === source);
+        row.hidden = !match;
+        if (match) shown++;
+      }
+      count.textContent = `${shown} ${shown === 1 ? 'post' : 'posts'}`;
+      empty.classList.toggle('hidden', shown > 0);
+      if (updateUrl) {
+        const params = new URLSearchParams();
+        if (topic) params.set('topic', topic);
+        if (source) params.set('source', source);
+        const qs = params.toString();
+        history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
+      }
+    };
+
+    // Restore filters from the URL (e.g. /feed/?topic=housing-zoning).
+    const params = new URLSearchParams(location.search);
+    const setIfValid = (select: HTMLSelectElement, value: string | null) => {
+      if (value && [...select.options].some((o) => o.value === value)) select.value = value;
+    };
+    setIfValid(topicSelect, params.get('topic'));
+    setIfValid(sourceSelect, params.get('source'));
+
+    form.classList.remove('hidden');
+    form.classList.add('flex');
+    form.addEventListener('change', () => apply(true));
+    form.addEventListener('submit', (e) => e.preventDefault());
+    form.addEventListener('reset', () => setTimeout(() => apply(true)));
+    apply(false);
+  }
+</script>

@@ -144,11 +144,13 @@ note: string                   # why it matters, in our words
 - **Done when:** every topic page renders its related links, people and posts
 
 ### M4 — Feed ingestion
-- [ ] `scripts/fetch-feeds.ts`: read `feeds.yaml` plus each person's `feed` field, fetch with a polite User-Agent and timeouts, parse RSS/Atom, normalize to `{id, title, url, author, source, published, excerpt, topics}`, dedupe by URL, keep the latest ~500 items
-- [ ] Excerpts are plain text and truncated (~280 chars); no full bodies stored
-- [ ] One failing feed logs a warning and doesn't break the run
-- [ ] GitHub Action on cron (every 3 hours) runs the script, commits `feed.json` if changed, which triggers a deploy
-- [ ] Feed page with filters by topic and source
+- [x] `scripts/fetch-feeds.ts`: read `feeds.yaml` plus each person's `feed` field, fetch with a polite User-Agent and timeouts, parse RSS/Atom, normalize to `{id, title, url, author, source, published, excerpt, topics}`, dedupe by URL, keep the latest ~500 items
+- [x] Excerpts are plain text and truncated (~280 chars); no full bodies stored
+- [x] One failing feed logs a warning and doesn't break the run
+- [x] GitHub Action on cron (every 3 hours) runs the script, commits `feed.json` if changed, which triggers a deploy
+- [x] Feed page with filters by topic and source
+- Topic tagging: feed `topics` defaults plus each topic's `keywords` (frontmatter). `filter: true` on a feed keeps only keyword-matched items.
+- Output merges with the previous `feed.json`, so a feed that fails one run keeps its items.
 - **Done when:** new Substack posts appear on the site within ~3 hours without manual work
 
 ### M5 — People directory and Rolodex

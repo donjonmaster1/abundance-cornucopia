@@ -63,6 +63,9 @@ const topics = defineCollection({
     summary: z.string().min(1).max(200),
     parent: topicSlug.optional(),
     featured: z.boolean().default(false),
+    // Feed posts whose title or excerpt contains one of these (whole word, case-insensitive;
+    // ALL-CAPS keywords are case-sensitive) get tagged with this topic. Used by scripts/fetch-feeds.
+    keywords: z.array(z.string().min(2)).default([]),
   }),
 });
 

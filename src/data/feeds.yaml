@@ -1,0 +1,130 @@
+# RSS/Atom sources for the Feed. scripts/fetch-feeds.ts reads this file plus every
+# person's `feed` field in src/content/people/.
+#
+# Fields:
+#   name:    display name for the source (required)
+#   url:     RSS or Atom feed URL (required)
+#   person:  slug of a person in src/content/people/ (optional)
+#   topics:  topic slugs applied to every item from this feed (optional). Use only for
+#            feeds focused on one area; everything else is tagged by topic keywords.
+#   filter:  true = keep only items that match at least one topic's keywords.
+#            Use for high-volume generalist feeds.
+#
+# Every URL here was checked to return a valid feed on 2026-12-04.
+
+# ── From the curated starter list ─────────────────────────────
+- name: We Can Have Nice Things
+  url: https://stephnakhleh.substack.com/feed
+- name: Gale Winds
+  url: https://galepooley.substack.com/feed
+- name: Modern Power
+  url: https://modernpower.substack.com/feed
+- name: Capital Commonsense
+  url: https://capitalcommonsense.com/feed
+- name: Eating Policy
+  url: https://www.eatingpolicy.com/feed
+  topics: [state-capacity]
+- name: Slow Boring
+  url: https://www.slowboring.com/feed
+- name: Housing Hell
+  url: https://precon.substack.com/feed
+  topics: [housing-zoning]
+- name: The Abundant Future
+  url: https://theabundantfuture.substack.com/feed
+- name: Lyman Stone
+  url: https://lymanstone.substack.com/feed
+- name: A City That Works
+  url: https://citythatworks.substack.com/feed
+- name: Policy Gradients
+  url: https://policygradients.thefai.org/feed
+- name: HumanProgress
+  url: https://humanprogress.org/feed/
+- name: Under Development
+  url: https://newsletter.deenamousa.com/feed
+- name: Human Transit
+  url: https://humantransit.org/feed
+  topics: [transit-infrastructure-costs]
+- name: Green Tape
+  url: https://www.greentape.pub/feed
+  topics: [permitting-nepa]
+- name: Greater Greater Washington
+  url: https://ggwash.org/rss
+- name: Home Economics
+  url: https://homeeconomics.substack.com/feed
+  topics: [housing-zoning]
+- name: The Abundance and Growth Blog
+  url: https://www.abundanceandgrowth.org/feed
+- name: Building Abundance
+  url: https://www.buildingabundance.ca/feed
+  topics: [housing-zoning, transit-infrastructure-costs]
+- name: Libertarian Development
+  url: https://developmentalism.substack.com/feed
+- name: Housing in Practice
+  url: https://housinginpractice.substack.com/feed
+  topics: [housing-zoning]
+- name: Andy Masley
+  url: https://blog.andymasley.com/feed
+- name: Abundant Defense (Luke Chen)
+  url: https://lukechen.substack.com/feed
+- name: Infrastory
+  url: https://infrastory.substack.com/feed
+  topics: [transit-infrastructure-costs]
+- name: Civic Insighter
+  url: https://civicinsighter.com/feed
+  topics: [state-capacity]
+- name: Alex Nowrasteh
+  url: https://alexnowrasteh.substack.com/feed
+- name: Statecraft
+  url: https://www.statecraft.pub/feed
+  person: santi-ruiz
+  topics: [state-capacity]
+- name: Strange Loop Canon
+  url: https://www.strangeloopcanon.com/feed
+- name: Eli Dourado
+  url: https://www.elidourado.com/feed
+- name: Governing San Francisco
+  url: https://governsf.substack.com/feed
+  topics: [state-capacity]
+- name: The Technium
+  url: https://kk.org/thetechnium/feed/
+- name: Construction Physics
+  url: https://www.construction-physics.com/feed
+- name: The Works in Progress Newsletter
+  url: https://www.worksinprogress.news/feed
+- name: Works in Progress
+  url: https://worksinprogress.co/rss.xml
+- name: Silicon Continent
+  url: https://www.siliconcontinent.com/feed
+- name: Derek Thompson
+  url: https://www.derekthompson.org/feed
+
+# ── Think tanks and newsletters added beyond the starter list ──
+- name: Institute for Progress
+  url: https://instituteforprogress.substack.com/feed
+- name: Niskanen Center
+  url: https://www.niskanencenter.org/feed/
+  filter: true
+- name: Economic Innovation Group
+  url: https://eig.org/feed/
+- name: Agglomerations (EIG)
+  url: https://agglomerations.eig.org/feed
+- name: The Roots of Progress
+  url: https://newsletter.rootsofprogress.org/feed
+- name: California YIMBY
+  url: https://cayimby.org/feed/
+  topics: [housing-zoning]
+- name: Market Urbanism
+  url: https://marketurbanism.com/feed/
+  topics: [housing-zoning]
+- name: Progressive Policy Institute
+  url: https://www.progressivepolicy.org/feed/
+  filter: true
+- name: Noahpinion
+  url: https://www.noahpinion.blog/feed
+  filter: true
+- name: The Argument
+  url: https://www.theargumentmag.com/feed
+  filter: true
+- name: Marginal Revolution
+  url: https://marginalrevolution.com/feed
+  filter: true
