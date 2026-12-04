@@ -1,0 +1,23 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeading from '../components/PageHeading.astro';
+---
+
+<BaseLayout title="About">
+  <PageHeading title="About" />
+  <div class="max-w-2xl space-y-4 text-lg leading-relaxed">
+    <p>
+      This site collects the people, writing and ideas of the Abundance movement: the case for
+      building more housing, energy, transit and science, and for a government that can deliver it.
+    </p>
+    <h2 class="pt-4 font-serif text-2xl font-semibold">Our approach</h2>
+    <ul class="list-disc space-y-2 pl-6">
+      <li>We link to original work. We never republish full posts.</li>
+      <li>Directory entries cover public work only, and every claim has a source and a date.</li>
+      <li>Anyone listed can request an edit or removal at any time.</li>
+    </ul>
+    <p class="text-base text-muted">
+      Inclusion criteria, how to submit and the full corrections policy are coming soon.
+    </p>
+  </div>
+</BaseLayout>

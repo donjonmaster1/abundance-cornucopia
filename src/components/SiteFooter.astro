@@ -1,0 +1,14 @@
+---
+import { SITE } from '../site';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-line text-sm text-muted">
+  <div class="mx-auto flex max-w-5xl flex-col gap-2 px-4 py-6 sm:flex-row sm:justify-between">
+    <p>© {year} {SITE.name}. We link out to original work and don't republish it.</p>
+    <p>
+      <a href="/about/" class="hover:text-accent">About &amp; corrections policy</a>
+    </p>
+  </div>
+</footer>

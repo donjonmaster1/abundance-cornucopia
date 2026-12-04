@@ -1,0 +1,48 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const sections = [
+  {
+    href: '/feed/',
+    title: 'Feed',
+    body: 'The latest Substacks and posts on Abundance topics, linked to the original.',
+  },
+  {
+    href: '/people/',
+    title: 'People',
+    body: 'Who is working in the space, and what they are working on right now.',
+  },
+  {
+    href: '/topics/',
+    title: 'Topics',
+    body: 'Housing, permitting, energy, transit costs and more, with curated research and legislation.',
+  },
+];
+---
+
+<BaseLayout>
+  <section class="mb-12">
+    <h1 class="max-w-3xl font-serif text-4xl font-semibold tracking-tight sm:text-5xl">
+      The people, writing and ideas behind building more.
+    </h1>
+    <p class="mt-4 max-w-2xl text-lg text-muted">
+      A wiki, rolodex and community hub for the Abundance movement.
+    </p>
+  </section>
+
+  <ul class="grid gap-4 sm:grid-cols-3">
+    {
+      sections.map(({ href, title, body }) => (
+        <li>
+          <a
+            href={href}
+            class="block h-full rounded-lg border border-line bg-white p-5 no-underline transition hover:border-accent hover:shadow-sm"
+          >
+            <h2 class="font-serif text-xl font-semibold text-ink">{title} →</h2>
+            <p class="mt-2 text-sm text-muted">{body}</p>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+</BaseLayout>
