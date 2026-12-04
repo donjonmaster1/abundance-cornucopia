@@ -1,0 +1,10 @@
+{
+  // Cloudflare deploy config: serves the static Astro build from ./dist
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "abundance-cornucopia",
+  "compatibility_date": "2026-11-01",
+  "assets": {
+    "directory": "./dist",
+    "not_found_handling": "404-page"
+  }
+}
