@@ -9,4 +9,14 @@ export const SITE = {
     { href: '/topics/', label: 'Topics' },
     { href: '/about/', label: 'About' },
   ],
+  repo: 'https://github.com/donjonmaster1/abundance-cornucopia',
 } as const;
+
+/** Pre-filled GitHub issue for a person to request an edit or removal of their entry. */
+export function editRequestUrl(personName: string, slug: string): string {
+  const params = new URLSearchParams({
+    title: `Edit or removal request: ${personName}`,
+    body: `Entry: src/content/people/${slug}.yaml\n\nWhat should change (or "please remove")?\n\n`,
+  });
+  return `${SITE.repo}/issues/new?${params}`;
+}

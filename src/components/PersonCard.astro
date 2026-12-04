@@ -1,0 +1,66 @@
+---
+import { Image } from 'astro:assets';
+import type { Person } from '../lib/topics';
+import { editRequestUrl } from '../site';
+import { formatDate, isoDate } from '../lib/format';
+
+interface Props {
+  person: Person;
+}
+
+const { person } = Astro.props;
+const { name, role, affiliation, photo, working_on, links } = person.data;
+// Most recent claim first.
+const latest = [...working_on].sort((a, b) => b.as_of.getTime() - a.as_of.getTime())[0];
+const initials = name
+  .replace(/\(.*?\)/g, '')
+  .split(/\s+/)
+  .filter(Boolean)
+  .map((w) => w[0])
+  .slice(0, 2)
+  .join('');
+---
+
+<article class="flex gap-4 rounded-lg border border-line bg-white p-4">
+  {
+    photo ? (
+      <Image
+        src={photo}
+        alt=""
+        width={72}
+        height={72}
+        densities={[1, 2]}
+        class="size-18 shrink-0 rounded-full object-cover"
+      />
+    ) : (
+      <div
+        aria-hidden="true"
+        class="flex size-18 shrink-0 items-center justify-center rounded-full bg-stone-200 font-serif text-xl text-stone-600"
+      >
+        {initials}
+      </div>
+    )
+  }
+  <div class="min-w-0 flex-1">
+    <h3 class="font-semibold text-ink">
+      {links.website ? <a href={links.website} class="hover:text-accent-strong" rel="noopener">{name}</a> : name}
+    </h3>
+    <p class="text-sm text-muted">{role ? `${role}, ${affiliation}` : affiliation}</p>
+    {
+      latest && (
+        <p class="mt-2 text-sm">
+          <span class="font-medium">Working on:</span> {latest.summary}{' '}
+          <span class="text-muted">
+            (<a href={latest.source} class="underline hover:text-accent-strong" rel="noopener">source</a>,{' '}
+            <time datetime={isoDate(latest.as_of)}>{formatDate(latest.as_of)}</time>)
+          </span>
+        </p>
+      )
+    }
+    <p class="mt-2 text-xs">
+      <a href={editRequestUrl(name, person.id)} class="text-muted underline hover:text-accent-strong" rel="noopener">
+        Request an edit or removal
+      </a>
+    </p>
+  </div>
+</article>

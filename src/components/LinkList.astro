@@ -1,0 +1,45 @@
+---
+import type { Link } from '../lib/topics';
+import { formatDate, isoDate } from '../lib/format';
+
+interface Props {
+  links: Link[];
+}
+
+const { links } = Astro.props;
+---
+
+<ul class="divide-y divide-line">
+  {
+    links.map(({ data }) => {
+      const meta = [data.authors.join(', '), data.publisher].filter(Boolean).join(' · ');
+      return (
+        <li class="py-4">
+          <a
+            href={data.url}
+            class="font-medium text-ink underline decoration-line decoration-2 hover:text-accent-strong hover:decoration-accent"
+            rel="noopener"
+          >
+            {data.title}
+          </a>
+          <p class="mt-1 text-sm text-muted">
+            {meta}
+            {meta && data.date && ' · '}
+            {data.date && <time datetime={isoDate(data.date)}>{formatDate(data.date)}</time>}
+          </p>
+          {data.type === 'legislation' && (
+            <p class="mt-1 flex flex-wrap gap-2 text-xs">
+              <span class="rounded bg-stone-100 px-2 py-0.5 font-medium text-stone-700">
+                {data.jurisdiction}
+              </span>
+              <span class="rounded bg-green-50 px-2 py-0.5 font-medium text-accent-strong">
+                {data.status}
+              </span>
+            </p>
+          )}
+          <p class="mt-2 text-sm leading-relaxed">{data.note}</p>
+        </li>
+      );
+    })
+  }
+</ul>
