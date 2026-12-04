@@ -97,6 +97,32 @@
   url: https://www.siliconcontinent.com/feed
 - name: Derek Thompson
   url: https://www.derekthompson.org/feed
+- name: The Rebuild
+  url: https://www.therebuild.pub/feed
+- name: Positive Sum
+  url: https://abio.substack.com/feed
+- name: Factory Settings
+  url: https://www.factorysettings.org/feed
+  topics: [state-capacity]
+- name: YIMBY In Practice
+  url: https://inpractice.yimbyaction.org/feed
+  topics: [housing-zoning]
+- name: Of All Trades
+  url: https://alltrades.substack.com/feed
+- name: Public Service
+  url: https://alethios.substack.com/feed
+  topics: [state-capacity]
+- name: Searchlight Institute
+  url: https://www.wordsinsearchlight.org/feed
+- name: Pittsburgh Abundance (Yes, Yep, Yeah)
+  url: https://abundancepgh.substack.com/feed
+- name: "WatchBlog (GAO)"
+  url: https://www.gao.gov/blog/feed
+  topics: [state-capacity]
+- name: Abundance Corps
+  url: https://abundancecorps.substack.com/feed
+- name: Georgetown Abundance
+  url: https://georgetownabundance.substack.com/feed
 
 # ── Think tanks and newsletters added beyond the starter list ──
 - name: Institute for Progress
