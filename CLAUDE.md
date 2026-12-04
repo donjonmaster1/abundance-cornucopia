@@ -47,6 +47,7 @@ A wiki, rolodex and community hub for the Abundance movement. It has four parts:
 │   │   ├── Rolodex.tsx        # animated people flipper (island)
 │   │   ├── PersonCard.astro
 │   │   ├── FeedItem.astro
+│   │   ├── WinItem.astro
 │   │   └── LinkList.astro
 │   ├── layouts/
 │   └── pages/
@@ -56,11 +57,16 @@ A wiki, rolodex and community hub for the Abundance movement. It has four parts:
 │       ├── people/[slug].astro
 │       ├── topics/index.astro
 │       ├── topics/[slug].astro
+│       ├── wins.astro         # all Abundance wins, filterable
 │       └── about.astro        # mission and inclusion criteria
 ├── scripts/
-│   └── fetch-feeds.ts
+│   ├── lib/topics.ts          # topic keyword matching, shared by fetch scripts
+│   ├── fetch-feeds.ts
+│   ├── fetch-wins.ts
+│   └── promote-win.ts
 └── .github/workflows/
-    └── fetch-feeds.yml
+    ├── fetch-feeds.yml
+    └── fetch-wins.yml
 ```
 
 ## Content schemas
@@ -164,10 +170,15 @@ note: string                   # why it matters, in our words
 - **Done when:** both views work and the Rolodex passes a keyboard-only test
 
 ### M6 — Abundance wins integration
-- [ ] Define the export format from the scanner (JSON: bill/rule, jurisdiction, date, summary, topics, source URL)
-- [ ] Scanner writes or publishes `wins.json`; this repo pulls it (GitHub Action or a shared artifact)
-- [ ] "Recent wins" section on home page and topic pages; wins can be promoted to `links/` entries
-- [ ] Optional: Congress.gov API for federal bills on topic pages
+- [x] Define the export format from the scanner (JSON: bill/rule, jurisdiction, date, summary, topics, source URL)
+- [x] Scanner writes or publishes `wins.json`; this repo pulls it (GitHub Action or a shared artifact)
+- [x] "Recent wins" section on home page and topic pages; wins can be promoted to `links/` entries
+- [x] Optional: Congress.gov API for federal bills on topic pages
+- Scanner repo: `github.com/donjonmaster1/abundance-scanner` (private; local clone `../ABUNDANCECRAWLER`). Its weekly run (Fri 15:00 UTC) writes `exports/wins.json`; format documented in its `src/publish/wins_export.py` (`schema_version` 1). Its email digest is a separate, live pipeline; don't change its behaviour from this repo.
+- `scripts/fetch-wins.ts` reads `WINS_FILE` (local path) or the GitHub API with `SCANNER_TOKEN` (fine-grained token, Contents: read on the scanner repo), maps scanner categories plus topic `keywords` to topic slugs, and writes `src/data/wins.json`. Without either variable it exits 0 and changes nothing.
+- `.github/workflows/fetch-wins.yml` runs daily at 16:40 UTC; needs the `SCANNER_TOKEN` repo secret.
+- Congress.gov lives in the scanner as a source (bill milestones: reported, passed a chamber, enacted), so federal bills go through the same triage and show on topic pages as `level: federal` wins. Needs `CONGRESS_API_KEY` in the scanner's secrets.
+- Wins show on `/wins/` (topic and level filters), home page and topic pages. `npm run promote-win -- <id>` (or `--list [text]`) turns one into a `links/` entry for review.
 - **Done when:** weekly scanner output shows up on the site automatically
 
 ### M7 — Search and polish
@@ -190,6 +201,8 @@ note: string                   # why it matters, in our words
 npm run dev            # local dev server
 npm run build          # astro check (types + content) then build
 npm run fetch-feeds    # run feed ingestion locally
+WINS_FILE=../ABUNDANCECRAWLER/exports/wins.json npm run fetch-wins   # import wins locally
+npm run promote-win -- --list [text]   # find a win id; then: npm run promote-win -- <id>
 npx pagefind --site dist   # build search index (after build)
 ```
 

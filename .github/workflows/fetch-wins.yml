@@ -1,0 +1,50 @@
+name: Fetch wins
+
+# Pulls exports/wins.json from the private wins scanner repo
+# (donjonmaster1/abundance-scanner), which updates it every Friday at 15:00 UTC.
+# Needs a repo secret SCANNER_TOKEN: a fine-grained GitHub token with
+# "Contents: read" on that repo only. Without it this job logs a notice and exits.
+
+on:
+  schedule:
+    - cron: '40 16 * * *' # daily; the scanner's Friday run lands ~15:05 UTC
+  workflow_dispatch: # allow "Run workflow" from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-wins
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run fetch-wins
+        env:
+          SCANNER_TOKEN: ${{ secrets.SCANNER_TOKEN }}
+
+      - name: Commit wins.json if it changed
+        run: |
+          git add src/data/wins.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No wins changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update wins.json"
+          # The feed workflow also pushes to main; rebase in case it ran meanwhile.
+          git pull --rebase
+          git push

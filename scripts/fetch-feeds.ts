@@ -14,6 +14,7 @@ import { join } from 'node:path';
 import Parser from 'rss-parser';
 import { parse as parseYaml } from 'yaml';
 import { z } from 'zod';
+import { loadTopicMatchers } from './lib/topics.ts';
 
 const ROOT = join(import.meta.dirname, '..');
 const FEEDS_FILE = join(ROOT, 'src/data/feeds.yaml');
@@ -77,20 +78,6 @@ function loadSources(): FeedSource[] {
     else byUrl.set(person.feed, { name: person.name, url: person.feed, person: slug, topics: [], filter: false });
   }
   return [...byUrl.values()];
-}
-
-/** One regex per topic, built from the `keywords` in each topic's frontmatter. */
-function loadTopicMatchers(): { slug: string; re: RegExp[] }[] {
-  return topicFiles.map((file) => {
-    const fm = readFileSync(join(TOPICS_DIR, file), 'utf8').match(/^---\n([\s\S]*?)\n---/)?.[1] ?? '';
-    const keywords: string[] = (parseYaml(fm)?.keywords as string[] | undefined) ?? [];
-    const re = keywords.map((k) => {
-      const escaped = k.replace(/[.*+?^${}()|[\]\\]/g, '\\$&').replace(/\s+/g, '\\s+');
-      const caseSensitive = k === k.toUpperCase() && /[A-Z]/.test(k); // acronyms like NEPA, ADU
-      return new RegExp(`(?<![\\w-])${escaped}(?![\\w-])`, caseSensitive ? '' : 'i');
-    });
-    return { slug: file.replace(/\.md$/, ''), re };
-  });
 }
 
 // ── Normalization ───────────────────────────────────────────────────────────
@@ -213,7 +200,7 @@ async function mapPool<T, R>(items: T[], limit: number, fn: (item: T) => Promise
 
 async function main() {
   const sources = loadSources();
-  const matchers = loadTopicMatchers();
+  const matchers = loadTopicMatchers(TOPICS_DIR);
   const personNames = new Map(
     readdirSync(PEOPLE_DIR)
       .filter((f) => f.endsWith('.yaml') && !f.startsWith('_'))

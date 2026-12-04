@@ -1,0 +1,125 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeading from '../components/PageHeading.astro';
+import WinItem from '../components/WinItem.astro';
+import { getWins, WIN_LEVEL_LABELS, type WinLevel } from '../lib/wins';
+
+const wins = getWins();
+const topics = (await getCollection('topics')).sort((a, b) => a.data.title.localeCompare(b.data.title));
+const topicTitles = new Map(topics.map((t) => [t.id, t.data.title]));
+const levels = (['federal', 'state', 'local', 'other'] as WinLevel[]).filter((l) => wins.some((w) => w.level === l));
+const selectClass =
+  'mt-1 block w-full rounded-md border border-line bg-white px-3 py-2 text-sm focus:border-accent sm:w-64';
+---
+
+<BaseLayout
+  title="Wins"
+  description="Recent Abundance wins: federal, state and local actions on housing, permitting, energy and state capacity."
+>
+  <PageHeading
+    title="Wins"
+    lede="Federal, state and local actions that move housing, energy, permitting and state capacity forward. Found by a weekly scan of Congress.gov, the Federal Register, state legislatures and city councils, then screened and summarized."
+  />
+
+  {
+    wins.length === 0 ? (
+      <p class="text-muted">No wins yet. This page updates automatically after each weekly scan.</p>
+    ) : (
+      <>
+        <form id="wins-filters" class="mb-6 hidden flex-wrap items-end gap-4" aria-controls="wins-list">
+          <label class="text-sm font-medium">
+            Topic
+            <select name="topic" class={selectClass}>
+              <option value="">All topics</option>
+              {topics.map((t) => (
+                <option value={t.id}>{t.data.title}</option>
+              ))}
+            </select>
+          </label>
+          <label class="text-sm font-medium">
+            Level
+            <select name="level" class={selectClass}>
+              <option value="">All levels</option>
+              {levels.map((l) => (
+                <option value={l}>{WIN_LEVEL_LABELS[l]}</option>
+              ))}
+            </select>
+          </label>
+          <button type="reset" class="rounded-md border border-line px-3 py-2 text-sm hover:border-accent">
+            Clear
+          </button>
+        </form>
+
+        <p id="wins-count" class="mb-2 text-sm text-muted" aria-live="polite">
+          {wins.length} wins
+        </p>
+
+        <ul id="wins-list" class="divide-y divide-line">
+          {wins.map((win) => (
+            <WinItem win={win} topicTitles={topicTitles} />
+          ))}
+        </ul>
+        <p id="wins-empty" class="hidden py-6 text-muted">
+          No wins match these filters.
+        </p>
+      </>
+    )
+  }
+
+  <p class="mt-10 max-w-2xl text-sm text-muted">
+    Summaries are machine-written from official records and may contain errors. Each entry links to its
+    source; check it before citing.
+  </p>
+</BaseLayout>
+
+<script>
+  // Progressive enhancement: without JS the full list shows and the filter form stays hidden.
+  const form = document.getElementById('wins-filters') as HTMLFormElement | null;
+  const list = document.getElementById('wins-list');
+  const count = document.getElementById('wins-count');
+  const empty = document.getElementById('wins-empty');
+
+  if (form && list && count && empty) {
+    const rows = [...list.querySelectorAll<HTMLElement>(':scope > li[data-level]')];
+    const topicSelect = form.elements.namedItem('topic') as HTMLSelectElement;
+    const levelSelect = form.elements.namedItem('level') as HTMLSelectElement;
+
+    const apply = (updateUrl: boolean) => {
+      const topic = topicSelect.value;
+      const level = levelSelect.value;
+      let shown = 0;
+      for (const row of rows) {
+        const match =
+          (!topic || (row.dataset.topics ?? '').split(' ').includes(topic)) &&
+          (!level || row.dataset.level === level);
+        row.hidden = !match;
+        if (match) shown++;
+      }
+      count.textContent = `${shown} ${shown === 1 ? 'win' : 'wins'}`;
+      empty.classList.toggle('hidden', shown > 0);
+      if (updateUrl) {
+        const params = new URLSearchParams();
+        if (topic) params.set('topic', topic);
+        if (level) params.set('level', level);
+        const qs = params.toString();
+        history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
+      }
+    };
+
+    // Restore filters from the URL (e.g. /wins/?topic=housing-zoning).
+    const params = new URLSearchParams(location.search);
+    const setIfValid = (select: HTMLSelectElement, value: string | null) => {
+      if (value && [...select.options].some((o) => o.value === value)) select.value = value;
+    };
+    setIfValid(topicSelect, params.get('topic'));
+    setIfValid(levelSelect, params.get('level'));
+
+    form.classList.remove('hidden');
+    form.classList.add('flex');
+    form.addEventListener('change', () => apply(true));
+    form.addEventListener('submit', (e) => e.preventDefault());
+    form.addEventListener('reset', () => setTimeout(() => apply(true)));
+    apply(false);
+  }
+</script>
