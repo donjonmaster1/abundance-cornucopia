@@ -35,6 +35,7 @@ interface FeedItem {
   url: string;
   author?: string;
   source: string;
+  person?: string;
   published: string;
   excerpt?: string;
   topics: string[];
@@ -60,6 +61,11 @@ type FeedSource = z.infer<typeof FeedSource>;
 function loadSources(): FeedSource[] {
   const sources = z.array(FeedSource).parse(parseYaml(readFileSync(FEEDS_FILE, 'utf8')));
   const byUrl = new Map(sources.map((s) => [s.url, s]));
+  for (const s of sources) {
+    if (s.person && !existsSync(join(PEOPLE_DIR, `${s.person}.yaml`))) {
+      throw new Error(`feeds.yaml: "${s.name}" references unknown person "${s.person}"`);
+    }
+  }
 
   // Each person's `feed` becomes a source too (or attaches the person to an existing one).
   for (const file of readdirSync(PEOPLE_DIR).filter((f) => f.endsWith('.yaml') && !f.startsWith('_'))) {
@@ -174,6 +180,7 @@ async function fetchSource(
       url,
       author: plainText(rawAuthor) || (source.person ? personNames.get(source.person) : undefined),
       source: source.name,
+      person: source.person,
       published: published.toISOString(),
       excerpt,
       topics: [...new Set([...source.topics, ...matched])].sort(),

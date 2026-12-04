@@ -1,0 +1,166 @@
+---
+import type { GetStaticPaths } from 'astro';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { Image } from 'astro:assets';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import FeedItem from '../../components/FeedItem.astro';
+import { getFeedItems } from '../../lib/feed';
+import { formatDate, isoDate } from '../../lib/format';
+import { editRequestUrl } from '../../site';
+
+export const getStaticPaths = (async () => {
+  const [people, topics] = await Promise.all([getCollection('people'), getCollection('topics')]);
+  const topicTitles = Object.fromEntries(topics.map((t) => [t.id, t.data.title]));
+  return people.map((person) => ({ params: { slug: person.id }, props: { person, topicTitles } }));
+}) satisfies GetStaticPaths;
+
+interface Props {
+  person: CollectionEntry<'people'>;
+  topicTitles: Record<string, string>;
+}
+
+const { person, topicTitles } = Astro.props;
+const d = person.data;
+const workingOn = [...d.working_on].sort((a, b) => b.as_of.getTime() - a.as_of.getTime());
+const posts = getFeedItems({ person: person.id, limit: 10 });
+const linkLabels = { website: 'Website', substack: 'Newsletter', bluesky: 'Bluesky', x: 'X' } as const;
+const links = (Object.keys(linkLabels) as (keyof typeof linkLabels)[])
+  .filter((k) => d.links[k])
+  .map((k) => ({ label: linkLabels[k], href: d.links[k]! }));
+const editUrl = editRequestUrl(d.name, person.id);
+---
+
+<BaseLayout title={d.name} description={`${d.name}, ${d.role ? `${d.role}, ` : ''}${d.affiliation}. ${d.bio}`}>
+  <nav aria-label="Breadcrumb" class="mb-4 text-sm text-muted">
+    <a href="/people/" class="hover:text-accent-strong">People</a>
+  </nav>
+
+  <header class="flex flex-col gap-6 sm:flex-row sm:items-center">
+    {
+      d.photo && (
+        <Image
+          src={d.photo}
+          alt={`Photo of ${d.name}`}
+          width={160}
+          height={160}
+          densities={[1, 2]}
+          loading="eager"
+          class="size-40 shrink-0 rounded-full object-cover"
+        />
+      )
+    }
+    <div>
+      <h1 class="font-serif text-4xl font-semibold tracking-tight">{d.name}</h1>
+      <p class="mt-2 text-lg text-muted">{d.role ? `${d.role}, ${d.affiliation}` : d.affiliation}</p>
+      {
+        d.topics.length > 0 && (
+          <ul class="mt-3 flex flex-wrap gap-2 text-sm" aria-label="Topics">
+            {d.topics.map((t) => (
+              <li>
+                <a
+                  href={`/topics/${t}/`}
+                  class="rounded-full bg-stone-100 px-3 py-1 text-stone-700 no-underline hover:bg-green-50 hover:text-accent-strong"
+                >
+                  {topicTitles[t]}
+                </a>
+              </li>
+            ))}
+          </ul>
+        )
+      }
+    </div>
+  </header>
+
+  <div class="mt-8 grid gap-10 lg:grid-cols-[1fr_16rem]">
+    <div class="min-w-0">
+      <p class="max-w-2xl text-lg leading-relaxed">{d.bio}</p>
+
+      <section class="mt-10" aria-labelledby="working-on">
+        <h2 id="working-on" class="font-serif text-2xl font-semibold">Working on</h2>
+        {
+          workingOn.length > 0 ? (
+            <ul class="mt-3 divide-y divide-line">
+              {workingOn.map((w) => (
+                <li class="py-3">
+                  <p>{w.summary}</p>
+                  <p class="mt-1 text-sm text-muted">
+                    <a href={w.source} class="underline hover:text-accent-strong" rel="noopener">
+                      Source
+                    </a>
+                    {' · as of '}
+                    <time datetime={isoDate(w.as_of)}>{formatDate(w.as_of)}</time>
+                  </p>
+                </li>
+              ))}
+            </ul>
+          ) : (
+            <p class="mt-3 text-muted">
+              Nothing listed yet. Know of public work we should add?{' '}
+              <a href={editUrl} class="underline hover:text-accent-strong" rel="noopener">
+                Let us know
+              </a>
+              .
+            </p>
+          )
+        }
+      </section>
+
+      <section class="mt-10" aria-labelledby="recent-posts">
+        <h2 id="recent-posts" class="font-serif text-2xl font-semibold">Recent posts</h2>
+        {
+          posts.length > 0 ? (
+            <ul class="divide-y divide-line">
+              {posts.map((item) => (
+                <FeedItem item={item} />
+              ))}
+            </ul>
+          ) : (
+            <p class="mt-3 text-muted">No recent posts from {d.name} in our feed.</p>
+          )
+        }
+      </section>
+    </div>
+
+    <aside class="space-y-6 text-sm">
+      {
+        links.length > 0 && (
+          <section aria-labelledby="links-heading">
+            <h2 id="links-heading" class="font-semibold uppercase tracking-wide text-muted">
+              Links
+            </h2>
+            <ul class="mt-2 space-y-1">
+              {links.map((l) => (
+                <li>
+                  <a href={l.href} class="text-accent-strong underline" rel="noopener">
+                    {l.label}
+                  </a>
+                </li>
+              ))}
+            </ul>
+          </section>
+        )
+      }
+      <section class="rounded-lg border border-line bg-white p-4">
+        <p>Is this you, or is something out of date?</p>
+        <a href={editUrl} class="mt-2 inline-block font-medium text-accent-strong underline" rel="noopener">
+          Request an edit or removal
+        </a>
+      </section>
+      <p class="text-xs text-muted">
+        Added <time datetime={isoDate(d.added)}>{formatDate(d.added)}</time>.
+        {
+          d.photo_source && (
+            <>
+              {' '}
+              Photo:{' '}
+              <a href={d.photo_source} class="underline" rel="noopener">
+                {new URL(d.photo_source).hostname.replace(/^www\./, '')}
+              </a>
+              .
+            </>
+          )
+        }
+      </p>
+    </aside>
+  </div>
+</BaseLayout>

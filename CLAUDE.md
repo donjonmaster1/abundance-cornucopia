@@ -154,11 +154,13 @@ note: string                   # why it matters, in our words
 - **Done when:** new Substack posts appear on the site within ~3 hours without manual work
 
 ### M5 — People directory and Rolodex
-- [ ] Accessible grid/list view first (filter by topic, search by name/affiliation)
-- [ ] Person page: bio, working-on entries with sources and dates, links, their recent feed items
-- [ ] `Rolodex.tsx` island: 3D card flip, drag/scroll/arrow-key navigation, falls back to the grid when JS is off or `prefers-reduced-motion` is set
-- [ ] "Request an edit or removal" link on every person page
-- [ ] Submission form (Tally/Google Form) linked from People page
+- [x] Accessible grid/list view first (filter by topic, search by name/affiliation)
+- [x] Person page: bio, working-on entries with sources and dates, links, their recent feed items
+- [x] `Rolodex.tsx` island: 3D card flip, drag/scroll/arrow-key navigation, falls back to the grid when JS is off or `prefers-reduced-motion` is set
+- [x] "Request an edit or removal" link on every person page
+- [x] Submission form (Tally/Google Form) linked from People page
+- Submissions currently go to a GitHub issue form (`.github/ISSUE_TEMPLATE/suggest-person.yml`); swap `SITE.suggestPersonUrl` in `src/site.ts` for a Tally/Google Form to accept non-GitHub users.
+- Rolodex uses CSS 3D transforms (no Motion dependency) and syncs with the page's search/topic filters via a `people:filter` event.
 - **Done when:** both views work and the Rolodex passes a keyboard-only test
 
 ### M6 — Abundance wins integration

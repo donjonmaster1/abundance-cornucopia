@@ -1,0 +1,47 @@
+name: Suggest a person
+description: Suggest someone working in the Abundance space for the People directory.
+title: 'Suggest a person: '
+labels: [people-suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the suggestion! We list public work only, and every "working on" claim needs a public source.
+  - type: input
+    id: name
+    attributes:
+      label: Name
+    validations:
+      required: true
+  - type: input
+    id: affiliation
+    attributes:
+      label: Affiliation and role
+      description: Organization, publication, or "independent".
+    validations:
+      required: true
+  - type: input
+    id: profile
+    attributes:
+      label: Official profile page
+      description: Their bio page at their primary institution (we use the headshot from here).
+      placeholder: https://
+  - type: textarea
+    id: working-on
+    attributes:
+      label: What are they working on?
+      description: One line per item, each with a public source link.
+      placeholder: Writing a report on transit costs — https://example.org/report
+    validations:
+      required: true
+  - type: input
+    id: newsletter
+    attributes:
+      label: Newsletter or blog (optional)
+      placeholder: https://example.substack.com
+  - type: checkboxes
+    id: self
+    attributes:
+      label: Is this you?
+      options:
+        - label: I'm suggesting myself
