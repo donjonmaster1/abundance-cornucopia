@@ -19,34 +19,41 @@ const topicSlug = z.string().refine((s) => TOPIC_SLUGS.has(s), {
 // Files whose names start with "_" (e.g. _TEMPLATE.yaml) are ignored.
 const people = defineCollection({
   loader: glob({ pattern: '**/[^_]*.yaml', base: './src/content/people' }),
-  schema: z.object({
-    name: z.string().min(1),
-    affiliation: z.string().min(1),
-    role: z.string().optional(),
-    topics: z.array(topicSlug).default([]),
-    bio: z.string().min(1).max(400),
-    working_on: z
-      .array(
-        z.object({
-          summary: z.string().min(1),
-          source: z.url(), // required: every claim needs a public source
-          as_of: z.coerce.date(), // required: every claim needs a date
-        }),
-      )
-      .default([]),
-    links: z
+  schema: ({ image }) =>
+    z
       .object({
-        substack: z.url().optional(),
-        website: z.url().optional(),
-        bluesky: z.url().optional(),
-        x: z.url().optional(),
+        name: z.string().min(1),
+        affiliation: z.string().min(1),
+        role: z.string().optional(),
+        topics: z.array(topicSlug).default([]),
+        bio: z.string().min(1).max(400),
+        working_on: z
+          .array(
+            z.object({
+              summary: z.string().min(1),
+              source: z.url(), // required: every claim needs a public source
+              as_of: z.coerce.date(), // required: every claim needs a date
+            }),
+          )
+          .default([]),
+        links: z
+          .object({
+            substack: z.url().optional(),
+            website: z.url().optional(),
+            bluesky: z.url().optional(),
+            x: z.url().optional(),
+          })
+          .default({}),
+        feed: z.url().optional(),
+        // Path relative to the YAML file, e.g. ../../assets/people/jane-doe.jpg (Astro optimizes it).
+        photo: image().optional(),
+        photo_source: z.url().optional(), // page the photo came from; required with photo
+        added: z.coerce.date(),
+        placeholder: z.boolean().default(false), // test data; shown with a badge, delete before launch
       })
-      .default({}),
-    feed: z.url().optional(),
-    photo: z.string().optional(),
-    added: z.coerce.date(),
-    placeholder: z.boolean().default(false), // test data; shown with a badge, delete before launch
-  }),
+      .refine((p) => !p.photo || p.photo_source, {
+        message: 'A `photo` needs a `photo_source` URL saying where it came from.',
+      }),
 });
 
 const topics = defineCollection({

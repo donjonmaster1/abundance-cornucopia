@@ -67,6 +67,7 @@ A wiki, rolodex and community hub for the Abundance movement. It has four parts:
 Source of truth is `src/content.config.ts`; the YAML below is a summary. Files starting with `_` are ignored. Differences from the original draft:
 - Topic slugs are checked against `src/content/topics/*.md` and an unknown slug fails the build.
 - Person has `placeholder: boolean` for test data (delete before launch).
+- Person `photo` is an image in `src/assets/people/` (optimized by Astro) and requires `photo_source`.
 - Link `date` is optional (omit rather than guess). `type: legislation` requires `jurisdiction` and `status`.
 
 **Person** (`src/content/people/<slug>.yaml`)
@@ -86,7 +87,8 @@ links:
   bluesky: url
   x: url
 feed: url                      # optional; auto-added to feed sources
-photo: string                  # optional; only with permission or self-supplied
+photo: image path              # optional; official headshot from their primary institution, in src/assets/people/
+photo_source: url              # required when photo is set: page the photo came from
 added: date
 ```
 
