@@ -139,7 +139,7 @@ note: string                   # why it matters, in our words
 - [x] `npm create astro@latest`, TypeScript strict, add React integration
 - [x] Choose styling approach; set up base layout, nav (Feed / People / Topics / About), footer
 - [x] Deploy the empty site to Cloudflare (Workers static assets via `wrangler.jsonc`; dashboard build command `npm run build`, deploy command `npx wrangler deploy`)
-- [ ] Confirm preview deploys on PRs (set non-production branch deploy command: `npx wrangler versions upload`)
+- [x] Confirm preview deploys on PRs (set non-production branch deploy command: `npx wrangler versions upload`)
 - **Done when:** a live URL serves the skeleton
 
 ### M2 — Content collections
