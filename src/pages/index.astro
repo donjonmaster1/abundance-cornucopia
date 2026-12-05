@@ -1,5 +1,9 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
+import TopicCard from '../components/TopicCard.astro';
+import { getTopicBundles } from '../lib/topics';
+
+const featured = (await getTopicBundles()).filter((b) => b.topic.data.featured);
 
 const sections = [
   {
@@ -45,4 +49,22 @@ const sections = [
       ))
     }
   </ul>
+
+  {
+    featured.length > 0 && (
+      <section class="mt-14" aria-labelledby="featured-topics">
+        <div class="flex items-baseline justify-between gap-4">
+          <h2 id="featured-topics" class="font-serif text-2xl font-semibold">Featured topics</h2>
+          <a href="/topics/" class="text-sm text-accent-strong underline">All topics</a>
+        </div>
+        <ul class="mt-4 grid gap-4 sm:grid-cols-2">
+          {featured.map((bundle) => (
+            <li>
+              <TopicCard bundle={bundle} headingLevel="h3" />
+            </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
 </BaseLayout>

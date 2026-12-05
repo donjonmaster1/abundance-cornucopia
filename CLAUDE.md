@@ -139,8 +139,8 @@ note: string                   # why it matters, in our words
 - **Done when:** `npm run build` validates all content
 
 ### M3 — Topics directory
-- [ ] Topics index (cards with summary and link counts)
-- [ ] Topic page: explainer, then links grouped by type, then people working on it, then recent feed items tagged with it
+- [x] Topics index (cards with summary and link counts)
+- [x] Topic page: explainer, then links grouped by type, then people working on it, then recent feed items tagged with it
 - **Done when:** every topic page renders its related links, people and posts
 
 ### M4 — Feed ingestion

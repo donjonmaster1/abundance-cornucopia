@@ -1,12 +1,25 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeading from '../../components/PageHeading.astro';
+import TopicCard from '../../components/TopicCard.astro';
+import { getTopicBundles } from '../../lib/topics';
+
+// Subtopics appear on their parent's page, not in the top-level grid.
+const bundles = (await getTopicBundles()).filter((b) => !b.parent);
 ---
 
-<BaseLayout title="Topics">
+<BaseLayout title="Topics" description="Abundance issue areas, with curated research, thinkpieces and legislation.">
   <PageHeading
     title="Topics"
     lede="Issue areas, each with a short explainer and curated research, thinkpieces and legislation."
   />
-  <p class="text-muted">Topic pages arrive in M3.</p>
+  <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+    {
+      bundles.map((bundle) => (
+        <li>
+          <TopicCard bundle={bundle} />
+        </li>
+      ))
+    }
+  </ul>
 </BaseLayout>

@@ -1,0 +1,26 @@
+---
+import type { FeedItem } from '../lib/feed';
+import { formatDate } from '../lib/format';
+
+interface Props {
+  item: FeedItem;
+}
+
+const { item } = Astro.props;
+const published = new Date(item.published);
+---
+
+<li class="py-4">
+  <a
+    href={item.url}
+    class="font-medium text-ink underline decoration-line decoration-2 hover:text-accent-strong hover:decoration-accent"
+    rel="noopener"
+  >
+    {item.title}
+  </a>
+  <p class="mt-1 text-sm text-muted">
+    {[item.author, item.source].filter(Boolean).join(' · ')} ·{' '}
+    <time datetime={item.published}>{formatDate(published)}</time>
+  </p>
+  {item.excerpt && <p class="mt-2 text-sm leading-relaxed">{item.excerpt}</p>}
+</li>
