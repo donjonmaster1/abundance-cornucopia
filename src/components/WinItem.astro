@@ -1,0 +1,73 @@
+---
+import type { Win } from '../lib/wins';
+import { WIN_LEVEL_LABELS } from '../lib/wins';
+import { formatDate } from '../lib/format';
+
+interface Props {
+  win: Win;
+  /** When given, topic tags render as links to their topic pages. */
+  topicTitles?: Map<string, string>;
+}
+
+const { win, topicTitles } = Astro.props;
+const date = new Date(`${win.date}T00:00:00Z`);
+const tags = topicTitles ? win.topics.filter((t) => topicTitles.has(t)) : [];
+const meta = [win.jurisdiction, WIN_LEVEL_LABELS[win.level], win.status].filter(Boolean);
+---
+
+<li class="py-5" data-level={win.level} data-topics={win.topics.join(' ')}>
+  <a
+    href={win.url}
+    class="font-medium text-ink underline decoration-line decoration-2 hover:text-accent-strong hover:decoration-accent"
+    rel="noopener"
+  >
+    {win.title}
+  </a>
+  <p class="mt-1 text-sm text-muted">
+    {meta.join(' · ')} · <time datetime={win.date}>{formatDate(date)}</time>
+  </p>
+  <p class="mt-2 text-sm leading-relaxed">{win.summary}</p>
+  {
+    win.significance && (
+      <p class="mt-1 text-sm leading-relaxed text-muted">
+        <span class="font-medium text-ink">Why it matters:</span> {win.significance}
+      </p>
+    )
+  }
+  {
+    win.items.length > 0 && (
+      <details class="mt-2 text-sm">
+        <summary class="cursor-pointer text-accent-strong">{win.items.length} individual actions</summary>
+        <ul class="mt-2 list-disc space-y-1 pl-5">
+          {win.items.map((item) => (
+            <li>
+              <a href={item.url} rel="noopener" class="underline decoration-line hover:text-accent-strong">
+                {item.title}
+              </a>
+              <span class="text-muted">
+                {' '}
+                ({[item.status, formatDate(new Date(`${item.date}T00:00:00Z`))].filter(Boolean).join(', ')})
+              </span>
+            </li>
+          ))}
+        </ul>
+      </details>
+    )
+  }
+  {
+    tags.length > 0 && (
+      <ul class="mt-2 flex flex-wrap gap-2 text-xs" aria-label="Topics">
+        {tags.map((t) => (
+          <li>
+            <a
+              href={`/topics/${t}/`}
+              class="rounded-full bg-stone-100 px-2 py-0.5 text-stone-700 no-underline hover:bg-green-50 hover:text-accent-strong"
+            >
+              {topicTitles!.get(t)}
+            </a>
+          </li>
+        ))}
+      </ul>
+    )
+  }
+</li>

@@ -7,6 +7,7 @@ export const SITE = {
     { href: '/feed/', label: 'Feed' },
     { href: '/people/', label: 'People' },
     { href: '/topics/', label: 'Topics' },
+    { href: '/wins/', label: 'Wins' },
     { href: '/about/', label: 'About' },
   ],
   repo: 'https://github.com/donjonmaster1/abundance-cornucopia',

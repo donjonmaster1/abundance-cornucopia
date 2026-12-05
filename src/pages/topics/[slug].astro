@@ -6,8 +6,10 @@ import LinkList from '../../components/LinkList.astro';
 import PersonCard from '../../components/PersonCard.astro';
 import FeedItem from '../../components/FeedItem.astro';
 import TopicCard from '../../components/TopicCard.astro';
+import WinItem from '../../components/WinItem.astro';
 import { getTopicBundles, groupLinksByType, type TopicBundle } from '../../lib/topics';
 import { getFeedItems } from '../../lib/feed';
+import { getWins } from '../../lib/wins';
 
 export const getStaticPaths = (async () => {
   const bundles = await getTopicBundles();
@@ -24,11 +26,14 @@ const { topic, links, people, children, parent } = bundle;
 const { Content } = await render(topic);
 const groups = groupLinksByType(links);
 const posts = getFeedItems({ topic: topic.id, limit: 10 });
+const topicWins = getWins({ topic: topic.id });
+const wins = topicWins.slice(0, 5);
 const childBundles = bundles.filter((b) => children.some((c) => c.id === b.topic.id));
 
 const sections = [
   { id: 'resources', label: 'Resources', show: groups.length > 0 },
   { id: 'people', label: 'People', show: people.length > 0 },
+  { id: 'recent-wins', label: 'Recent wins', show: wins.length > 0 },
   { id: 'recent-posts', label: 'Recent posts', show: true },
 ].filter((s) => s.show);
 ---
@@ -107,6 +112,26 @@ const sections = [
             <li>
               <PersonCard person={person} />
             </li>
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    wins.length > 0 && (
+      <section class="mt-12 scroll-mt-6" id="recent-wins" aria-labelledby="wins-heading">
+        <div class="flex items-baseline justify-between gap-4">
+          <h2 id="wins-heading" class="font-serif text-2xl font-semibold">Recent wins</h2>
+          {topicWins.length > wins.length && (
+            <a href={`/wins/?topic=${topic.id}`} class="text-sm text-accent-strong underline">
+              All {topicWins.length} wins
+            </a>
+          )}
+        </div>
+        <ul class="divide-y divide-line">
+          {wins.map((win) => (
+            <WinItem win={win} />
           ))}
         </ul>
       </section>

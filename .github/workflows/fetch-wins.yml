@@ -1,0 +1,61 @@
+name: Fetch wins
+
+# Pulls exports/wins.json from the private wins scanner repo
+# (donjonmaster1/abundance-scanner), which updates it every Friday at 15:00 UTC.
+# Needs a repo secret SCANNER_DEPLOY_KEY: the private half of a read-only deploy
+# key on the scanner repo ("abundance-hub fetch-wins"). Without it this job skips.
+
+on:
+  schedule:
+    - cron: '40 16 * * *' # daily; the scanner's Friday run lands ~15:05 UTC
+  workflow_dispatch: # allow "Run workflow" from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-wins
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      HAS_KEY: ${{ secrets.SCANNER_DEPLOY_KEY != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - name: Check out the scanner's export
+        if: env.HAS_KEY == 'true'
+        uses: actions/checkout@v4
+        with:
+          repository: donjonmaster1/abundance-scanner
+          ssh-key: ${{ secrets.SCANNER_DEPLOY_KEY }}
+          path: scanner
+          sparse-checkout: exports
+
+      - run: npm ci
+
+      - run: npm run fetch-wins
+        env:
+          WINS_FILE: ${{ env.HAS_KEY == 'true' && 'scanner/exports/wins.json' || '' }}
+
+      - name: Commit wins.json if it changed
+        run: |
+          git add src/data/wins.json 2>/dev/null || true
+          if git diff --cached --quiet; then
+            echo "No wins changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update wins.json"
+          # The feed workflow also pushes to main; rebase in case it ran meanwhile.
+          git pull --rebase
+          git push

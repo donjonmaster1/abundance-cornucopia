@@ -11,7 +11,9 @@
     "build": "astro check && astro build",
     "preview": "astro preview",
     "astro": "astro",
-    "fetch-feeds": "node scripts/fetch-feeds.ts"
+    "fetch-feeds": "node scripts/fetch-feeds.ts",
+    "fetch-wins": "node scripts/fetch-wins.ts",
+    "promote-win": "node scripts/promote-win.ts"
   },
   "dependencies": {
     "@astrojs/react": "^7.1.9",

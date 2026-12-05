@@ -2,11 +2,14 @@
 import BaseLayout from '../layouts/BaseLayout.astro';
 import TopicCard from '../components/TopicCard.astro';
 import FeedItem from '../components/FeedItem.astro';
+import WinItem from '../components/WinItem.astro';
 import { getTopicBundles } from '../lib/topics';
 import { getFeedItems } from '../lib/feed';
+import { getWins } from '../lib/wins';
 
 const featured = (await getTopicBundles()).filter((b) => b.topic.data.featured);
 const latest = getFeedItems({ limit: 6 });
+const recentWins = getWins({ limit: 4 });
 
 const sections = [
   {
@@ -24,6 +27,11 @@ const sections = [
     title: 'Topics',
     body: 'Housing, permitting, energy, transit costs and more, with curated research and legislation.',
   },
+  {
+    href: '/wins/',
+    title: 'Wins',
+    body: 'Federal, state and local actions that move building forward, found by a weekly scan.',
+  },
 ];
 ---
 
@@ -37,7 +45,7 @@ const sections = [
     </p>
   </section>
 
-  <ul class="grid gap-4 sm:grid-cols-3">
+  <ul class="grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
     {
       sections.map(({ href, title, body }) => (
         <li>
@@ -63,6 +71,22 @@ const sections = [
         <ul class="divide-y divide-line">
           {latest.map((item) => (
             <FeedItem item={item} />
+          ))}
+        </ul>
+      </section>
+    )
+  }
+
+  {
+    recentWins.length > 0 && (
+      <section class="mt-14" aria-labelledby="recent-wins">
+        <div class="flex items-baseline justify-between gap-4">
+          <h2 id="recent-wins" class="font-serif text-2xl font-semibold">Recent wins</h2>
+          <a href="/wins/" class="text-sm text-accent-strong underline">All wins</a>
+        </div>
+        <ul class="divide-y divide-line">
+          {recentWins.map((win) => (
+            <WinItem win={win} />
           ))}
         </ul>
       </section>
