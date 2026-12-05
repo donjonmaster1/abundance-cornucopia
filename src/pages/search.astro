@@ -1,0 +1,95 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeading from '../components/PageHeading.astro';
+---
+
+<BaseLayout title="Search" description="Search people, topics, resources, posts and wins.">
+  <PageHeading title="Search" lede="People, topics, curated resources, feed posts and Abundance wins." />
+
+  <div id="search" class="max-w-3xl"></div>
+
+  <noscript>
+    <p class="text-muted">
+      Search needs JavaScript. You can browse <a href="/people/" class="underline">People</a>,
+      <a href="/topics/" class="underline">Topics</a>, the <a href="/feed/" class="underline">Feed</a> and
+      <a href="/wins/" class="underline">Wins</a> directly.
+    </p>
+  </noscript>
+  <p id="search-unavailable" class="hidden text-muted">
+    The search index is built with the production site (<code>npm run build</code>), so search doesn't work
+    in <code>npm run dev</code>.
+  </p>
+</BaseLayout>
+
+<style is:global>
+  #search {
+    --pagefind-ui-scale: 0.9;
+    --pagefind-ui-primary: var(--color-accent-strong);
+    --pagefind-ui-text: var(--color-ink);
+    --pagefind-ui-background: #fff;
+    --pagefind-ui-border: var(--color-line);
+    --pagefind-ui-tag: #f5f5f4;
+    --pagefind-ui-border-width: 1px;
+    --pagefind-ui-border-radius: 6px;
+    --pagefind-ui-font: var(--font-sans);
+  }
+  #search .pagefind-ui__result-link {
+    color: var(--color-ink);
+    text-decoration-color: var(--color-line);
+  }
+  #search .pagefind-ui__result-link:hover {
+    color: var(--color-accent-strong);
+  }
+  #search mark {
+    background: #dcfce7;
+    color: inherit;
+  }
+</style>
+
+<script>
+  // Pagefind's UI is generated into /pagefind/ by scripts/build-search.ts after `astro build`.
+  // Its path is built at runtime so Vite doesn't try to bundle it.
+  const base = '/pagefind/';
+  const el = document.getElementById('search');
+
+  function loadCss(href: string) {
+    const link = document.createElement('link');
+    link.rel = 'stylesheet';
+    link.href = href;
+    document.head.append(link);
+  }
+
+  function loadScript(src: string): Promise<void> {
+    return new Promise((resolve, reject) => {
+      const s = document.createElement('script');
+      s.src = src;
+      s.onload = () => resolve();
+      s.onerror = () => reject(new Error(`Failed to load ${src}`));
+      document.head.append(s);
+    });
+  }
+
+  if (el) {
+    loadCss(`${base}pagefind-ui.css`);
+    loadScript(`${base}pagefind-ui.js`)
+      .then(() => {
+        const PagefindUI = (window as unknown as { PagefindUI: new (opts: object) => unknown }).PagefindUI;
+        new PagefindUI({
+          element: '#search',
+          showImages: false,
+          showSubResults: true,
+          resetStyles: false,
+          autofocus: true,
+          translations: { placeholder: 'Search people, topics, posts and wins' },
+        });
+        // Support /search/?q=… links.
+        const q = new URLSearchParams(location.search).get('q');
+        const input = el.querySelector<HTMLInputElement>('input');
+        if (q && input) {
+          input.value = q;
+          input.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+      })
+      .catch(() => document.getElementById('search-unavailable')?.classList.remove('hidden'));
+  }
+</script>

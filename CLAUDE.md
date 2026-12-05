@@ -1,4 +1,4 @@
-# Abundance Hub — Project Plan
+# The Cornucopia — Project Plan
 
 A wiki, rolodex and community hub for the Abundance movement. It has four parts:
 1. **Feed:** an RSS-style feed of the latest Substacks and posts on Abundance topics
@@ -58,11 +58,15 @@ A wiki, rolodex and community hub for the Abundance movement. It has four parts:
 │       ├── topics/index.astro
 │       ├── topics/[slug].astro
 │       ├── wins.astro         # all Abundance wins, filterable
+│       ├── search.astro       # Pagefind UI
+│       ├── rss.xml.ts, wins.xml.ts
+│       ├── og/[...path].png.ts   # build-time Open Graph images
 │       └── about.astro        # mission and inclusion criteria
 ├── scripts/
 │   ├── lib/topics.ts          # topic keyword matching, shared by fetch scripts
 │   ├── fetch-feeds.ts
 │   ├── fetch-wins.ts
+│   ├── build-search.ts        # Pagefind index (runs in npm run build)
 │   └── promote-win.ts
 └── .github/workflows/
     ├── fetch-feeds.yml
@@ -176,16 +180,22 @@ note: string                   # why it matters, in our words
 - [x] Optional: Congress.gov API for federal bills on topic pages
 - Scanner repo: `github.com/donjonmaster1/abundance-scanner` (private; local clone `../ABUNDANCECRAWLER`). Its weekly run (Fri 15:00 UTC) writes `exports/wins.json`; format documented in its `src/publish/wins_export.py` (`schema_version` 1). Its email digest is a separate, live pipeline; don't change its behaviour from this repo.
 - `scripts/fetch-wins.ts` reads `WINS_FILE` (local path) or the GitHub API with `SCANNER_TOKEN` (fine-grained token, Contents: read on the scanner repo), maps scanner categories plus topic `keywords` to topic slugs, and writes `src/data/wins.json`. Without either variable it exits 0 and changes nothing.
-- `.github/workflows/fetch-wins.yml` runs daily at 16:40 UTC. It checks out the scanner's `exports/` with the `SCANNER_DEPLOY_KEY` secret (private half of the read-only deploy key "abundance-hub fetch-wins" on the scanner repo), then runs fetch-wins with `WINS_FILE`.
+- `.github/workflows/fetch-wins.yml` runs daily at 16:40 UTC. It checks out the scanner's `exports/` with the `SCANNER_DEPLOY_KEY` secret (private half of the read-only deploy key "cornucopia fetch-wins" on the scanner repo), then runs fetch-wins with `WINS_FILE`.
 - Congress.gov lives in the scanner as a source (bill milestones: reported, passed a chamber, enacted), so federal bills go through the same triage and show on topic pages as `level: federal` wins. Uses the scanner's `CONGRESS_API_KEY` secret (set 2026-12-04).
 - Wins show on `/wins/` (topic and level filters), home page and topic pages. `npm run promote-win -- <id>` (or `--list [text]`) turns one into a `links/` entry for review.
 - **Done when:** weekly scanner output shows up on the site automatically
 
 ### M7 — Search and polish
-- [ ] Pagefind across people, topics, links, feed
-- [ ] OG images and meta tags, RSS feed *of* the hub's own aggregated feed
-- [ ] About page: mission, inclusion criteria, how to submit, corrections policy
-- [ ] Lighthouse pass (performance, accessibility ≥ 95)
+- [x] Pagefind across people, topics, links, feed
+- [x] OG images and meta tags, RSS feed *of* the hub's own aggregated feed
+- [x] About page: mission, inclusion criteria, how to submit, corrections policy
+- [x] Lighthouse pass (performance, accessibility ≥ 95)
+- Search: `scripts/build-search.ts` runs after `astro build` (part of `npm run build`). It indexes pages that pass `searchType` to `BaseLayout` (person, topic, about) and adds feed posts, wins and links as custom records whose URLs go straight to the original. `/search/` uses Pagefind's default UI; it only works on a built site, not `npm run dev`. Sections that duplicate those records carry `data-pagefind-ignore`.
+- OG images: `src/pages/og/[...path].png.ts` renders one 1200×630 PNG per page at build time (satori + resvg, fonts from `@fontsource`); person cards include the headshot. `BaseLayout` sets canonical, Open Graph and Twitter tags.
+- RSS: `/rss.xml` (latest 100 feed posts, excerpts only) and `/wins.xml`.
+- **Production URL**: `SITE_URL` in `astro.config.mjs` (or the `SITE_URL` env var in Cloudflare's build settings) drives canonical, OG and RSS URLs. Still a placeholder until the real URL or domain is set.
+- Lighthouse (mobile, local `astro preview`, 2026-12-04): 100 on performance, accessibility, best practices and SEO for every page type. `/people/` avoids layout shift by reserving the Rolodex's height before it hydrates (`rolodex-pending` class); change that 652px if the Rolodex's size changes.
+- Issue forms: suggest a person, suggest a resource or feed, report a correction (`SITE.*Url` in `src/site.ts`).
 - **Done when:** ready to share publicly
 
 ### M8 — Community (phase 2; only after launch traction)
@@ -203,7 +213,7 @@ npm run build          # astro check (types + content) then build
 npm run fetch-feeds    # run feed ingestion locally
 WINS_FILE=../ABUNDANCECRAWLER/exports/wins.json npm run fetch-wins   # import wins locally
 npm run promote-win -- --list [text]   # find a win id; then: npm run promote-win -- <id>
-npx pagefind --site dist   # build search index (after build)
+npm run preview        # serve dist/ (search works here, not in dev)
 ```
 
 ## Conventions
@@ -214,8 +224,8 @@ npx pagefind --site dist   # build search index (after build)
 - When adding a person, double-check every `working_on` entry has a public source
 
 ## Open decisions
-- [ ] Project name and domain
+- [ ] Domain (name decided 2026-12-04: **The Cornucopia**)
 - [x] Tailwind vs plain CSS: **Tailwind v4** (via `@tailwindcss/vite`; theme tokens in `src/styles/global.css`)
-- [ ] Inclusion criteria: who counts as "in the Abundance space"?
+- [ ] Inclusion criteria: who counts as "in the Abundance space"? (Draft on the About page since M7; confirm or edit.)
 - [ ] Solo maintainer, or co-editors (if so, add a git CMS in M8 earlier)
 - [ ] Scope of topics at launch (suggested starters: housing & zoning, permitting & NEPA, energy & transmission, transit & infrastructure costs, state capacity, science & innovation policy)

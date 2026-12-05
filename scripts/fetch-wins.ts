@@ -99,7 +99,7 @@ async function readExport(): Promise<unknown | undefined> {
       headers: {
         Authorization: `Bearer ${token}`,
         Accept: 'application/vnd.github.raw+json',
-        'User-Agent': 'AbundanceHub-WinsFetcher/1.0',
+        'User-Agent': 'TheCornucopia-WinsFetcher/1.0',
         'X-GitHub-Api-Version': '2022-11-28',
       },
       signal: AbortSignal.timeout(TIMEOUT_MS),

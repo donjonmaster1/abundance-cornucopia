@@ -1,23 +1,119 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import PageHeading from '../components/PageHeading.astro';
+import { SITE } from '../site';
+
+const sections = [
+  { id: 'mission', label: 'Mission' },
+  { id: 'inclusion', label: 'Who’s included' },
+  { id: 'submit', label: 'How to submit' },
+  { id: 'corrections', label: 'Corrections' },
+  { id: 'how-it-works', label: 'How it works' },
+];
+const h2 = 'scroll-mt-6 pt-6 font-serif text-2xl font-semibold';
+const link = 'text-accent-strong underline';
 ---
 
-<BaseLayout title="About">
+<BaseLayout
+  title="About"
+  description={`What ${SITE.name} is, who it includes, how to submit, and how we handle corrections.`}
+  searchType="Page"
+>
   <PageHeading title="About" />
+
+  <nav aria-label="On this page" class="mb-8 flex flex-wrap gap-2 text-sm">
+    {
+      sections.map((s) => (
+        <a href={`#${s.id}`} class="rounded-full border border-line bg-white px-3 py-1 no-underline hover:border-accent">
+          {s.label}
+        </a>
+      ))
+    }
+  </nav>
+
   <div class="max-w-2xl space-y-4 text-lg leading-relaxed">
+    <h2 id="mission" class={h2}>Mission</h2>
     <p>
-      This site collects the people, writing and ideas of the Abundance movement: the case for
-      building more housing, energy, transit and science, and for a government that can deliver it.
+      {SITE.name} collects the people, writing and ideas of the Abundance movement: the case for building more
+      housing, energy, transit and science, and for a government that can deliver it.
     </p>
-    <h2 class="pt-4 font-serif text-2xl font-semibold">Our approach</h2>
+    <p>
+      The movement is spread across think tanks, newsletters, universities, statehouses and city halls. This site
+      puts it in one place: what people are writing (<a href="/feed/" class={link}>Feed</a>), who is doing the work
+      (<a href="/people/" class={link}>People</a>), the research and legislation behind each issue
+      (<a href="/topics/" class={link}>Topics</a>), and the policy changes that actually pass
+      (<a href="/wins/" class={link}>Wins</a>).
+    </p>
+
+    <h2 id="inclusion" class={h2}>Who’s included</h2>
+    <p>
+      People are listed when a substantial part of their public work is about expanding the supply of what society
+      needs and the government capacity to build it, on issues like:
+    </p>
+    <ul class="list-disc space-y-1 pl-6">
+      <li>housing supply, zoning and land use</li>
+      <li>permitting and environmental review reform</li>
+      <li>energy and transmission buildout</li>
+      <li>transit and infrastructure costs</li>
+      <li>state capacity and public-sector effectiveness</li>
+      <li>science, innovation and the pace of progress</li>
+    </ul>
+    <p>
+      That includes researchers, writers, advocates, officials and builders, from any party or none. Being listed
+      describes someone’s work. It isn’t an endorsement, and it doesn’t mean they identify with the
+      “Abundance” label.
+    </p>
+    <p>
+      We list <strong>public work only</strong>. Every “currently working on” claim links to a public source and
+      carries the date it was true. Photos are official headshots from the person’s own institution, with a link
+      to where they came from.
+    </p>
+
+    <h2 id="submit" class={h2}>How to submit</h2>
     <ul class="list-disc space-y-2 pl-6">
-      <li>We link to original work. We never republish full posts.</li>
-      <li>Directory entries cover public work only, and every claim has a source and a date.</li>
-      <li>Anyone listed can request an edit or removal at any time.</li>
+      <li>
+        <a href={SITE.suggestPersonUrl} class={link}>Suggest a person</a> (you can suggest yourself). Include a public
+        source for what they’re working on.
+      </li>
+      <li>
+        <a href={SITE.suggestResourceUrl} class={link}>Suggest a resource or feed</a>: research, a thinkpiece,
+        legislation, data, or a newsletter for the feed.
+      </li>
     </ul>
     <p class="text-base text-muted">
-      Inclusion criteria, how to submit and the full corrections policy are coming soon.
+      Suggestions are GitHub issues for now, so you’ll need a free GitHub account. Every suggestion is reviewed by
+      hand before it’s added.
     </p>
+
+    <h2 id="corrections" class={h2}>Corrections and removal</h2>
+    <p>
+      If you’re listed and want your entry changed or removed, use the <strong>Request an edit or removal</strong>
+      link on your page. Removal requests from the person listed are always honored, no reason needed.
+    </p>
+    <p>
+      For anything else that’s wrong or out of date, <a href={SITE.correctionUrl} class={link}>report a correction</a>.
+      We fix errors in place and, for anything more than a typo, note what changed in the site’s public history.
+    </p>
+
+    <h2 id="how-it-works" class={h2}>How it works</h2>
+    <ul class="list-disc space-y-2 pl-6">
+      <li>
+        <strong>We link out; we don’t republish.</strong> The feed shows each post’s title, author, date and a short
+        excerpt, then sends you to the original.
+      </li>
+      <li>
+        <strong>The feed</strong> checks a curated list of newsletters and blogs every few hours. Its posts are tagged
+        with topics automatically by keyword. You can follow it by <a href="/rss.xml" class={link}>RSS</a>.
+      </li>
+      <li>
+        <strong>Wins</strong> come from a weekly automated scan of Congress.gov, the Federal Register, state
+        legislatures and city councils. An AI model screens and summarizes the candidates, so summaries can contain
+        errors. Every win links to its official source. Also available by <a href="/wins.xml" class={link}>RSS</a>.
+      </li>
+      <li>
+        Topic explainers and resource notes are written by us. The whole site is open source on
+        <a href={SITE.repo} class={link}>GitHub</a>.
+      </li>
+    </ul>
   </div>
 </BaseLayout>

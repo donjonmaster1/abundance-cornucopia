@@ -6,9 +6,11 @@ import { formatDate, isoDate } from '../lib/format';
 
 interface Props {
   person: Person;
+  /** h3 under a section heading (topic pages); h2 when the cards sit right under the h1. */
+  headingLevel?: 'h2' | 'h3';
 }
 
-const { person } = Astro.props;
+const { person, headingLevel: H = 'h3' } = Astro.props;
 const { name, role, affiliation, photo, working_on } = person.data;
 // Most recent claim first.
 const latest = [...working_on].sort((a, b) => b.as_of.getTime() - a.as_of.getTime())[0];
@@ -42,9 +44,9 @@ const initials = name
     )
   }
   <div class="min-w-0 flex-1">
-    <h3 class="font-semibold text-ink">
+    <H class="font-semibold text-ink">
       <a href={`/people/${person.id}/`} class="hover:text-accent-strong">{name}</a>
-    </h3>
+    </H>
     <p class="text-sm text-muted">{role ? `${role}, ${affiliation}` : affiliation}</p>
     {
       latest && (

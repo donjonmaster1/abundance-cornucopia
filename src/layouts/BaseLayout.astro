@@ -7,10 +7,22 @@ import { SITE } from '../site';
 interface Props {
   title?: string;
   description?: string;
+  /** og:type; "profile" for person pages. */
+  ogType?: 'website' | 'article' | 'profile';
+  /**
+   * When set, the page is indexed by Pagefind search (scripts/build-search.ts) under this
+   * Type filter. Pages without it (lists like /feed/ and /wins/) aren't indexed as pages;
+   * their items are added to the index individually instead.
+   */
+  searchType?: string;
 }
 
-const { title, description = SITE.description } = Astro.props;
+const { title, description = SITE.description, ogType = 'website', searchType } = Astro.props;
 const fullTitle = title ? `${title} · ${SITE.name}` : SITE.name;
+const canonical = new URL(Astro.url.pathname, Astro.site);
+// One generated image per page (src/pages/og/[...path].png.ts), e.g. /og/topics/housing-zoning.png.
+const ogPath = Astro.url.pathname.replace(/\/$/, '') || '/index';
+const ogImage = new URL(`/og${ogPath}.png`, Astro.site);
 ---
 
 <!doctype html>
@@ -23,6 +35,20 @@ const fullTitle = title ? `${title} · ${SITE.name}` : SITE.name;
     <meta name="generator" content={Astro.generator} />
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE.name}: latest posts`} href="/rss.xml" />
+    <link rel="alternate" type="application/rss+xml" title={`${SITE.name}: Abundance wins`} href="/wins.xml" />
+    <meta property="og:site_name" content={SITE.name} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title ?? SITE.name} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={ogImage} />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content={`${title ?? SITE.name}: ${SITE.name}`} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <slot name="head" />
   </head>
   <body class="flex min-h-screen flex-col font-sans antialiased">
     <a
@@ -33,7 +59,16 @@ const fullTitle = title ? `${title} · ${SITE.name}` : SITE.name;
     </a>
     <SiteHeader />
     <main id="main" class="mx-auto w-full max-w-5xl flex-1 px-4 py-10">
-      <slot />
+      {
+        searchType ? (
+          <div data-pagefind-body>
+            <span hidden data-pagefind-filter={`Type:${searchType}`} />
+            <slot />
+          </div>
+        ) : (
+          <slot />
+        )
+      }
     </main>
     <SiteFooter />
   </body>

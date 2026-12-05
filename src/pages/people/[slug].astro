@@ -30,7 +30,12 @@ const links = (Object.keys(linkLabels) as (keyof typeof linkLabels)[])
 const editUrl = editRequestUrl(d.name, person.id);
 ---
 
-<BaseLayout title={d.name} description={`${d.name}, ${d.role ? `${d.role}, ` : ''}${d.affiliation}. ${d.bio}`}>
+<BaseLayout
+  title={d.name}
+  description={`${d.name}, ${d.role ? `${d.role}, ` : ''}${d.affiliation}. ${d.bio}`}
+  ogType="profile"
+  searchType="Person"
+>
   <nav aria-label="Breadcrumb" class="mb-4 text-sm text-muted">
     <a href="/people/" class="hover:text-accent-strong">People</a>
   </nav>
@@ -105,7 +110,7 @@ const editUrl = editRequestUrl(d.name, person.id);
         }
       </section>
 
-      <section class="mt-10" aria-labelledby="recent-posts">
+      <section class="mt-10" aria-labelledby="recent-posts" data-pagefind-ignore>
         <h2 id="recent-posts" class="font-serif text-2xl font-semibold">Recent posts</h2>
         {
           posts.length > 0 ? (
