@@ -1,10 +1,34 @@
 [
   {
+    "id": "615cfe03029a0aad",
+    "title": "If Wisconsin’s blue trifecta can’t expand Medicaid, who can?",
+    "url": "https://www.slowboring.com/p/if-wisconsins-blue-trifecta-cant",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-05T14:02:09.000Z",
+    "excerpt": "Wisconsin put a pause on its decade-long push for Medicaid expansion. But that fate is not sealed for the nine other states yet to expand.",
+    "topics": []
+  },
+  {
+    "id": "7d5b89dc49a50730",
+    "title": "Reading List 12/05/2026",
+    "url": "https://www.construction-physics.com/p/reading-list-12052026",
+    "author": "Brian Potter",
+    "source": "Construction Physics",
+    "published": "2026-12-05T13:02:24.000Z",
+    "excerpt": "BAAJA becoming law, a shrinking US population, China’s robot export controls, Taiwan’s return to nuclear power, and more.",
+    "topics": [
+      "energy-transmission"
+    ]
+  },
+  {
     "id": "98c38976a7aff6f3",
     "title": "Friday discussion post",
     "url": "https://www.slowboring.com/p/friday-discussion-post-668",
     "author": "Halina Bennet",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-12-04T23:01:08.000Z",
     "excerpt": "Some takes to start your weekend",
     "topics": []
@@ -69,6 +93,7 @@
     "url": "https://www.derekthompson.org/p/what-happens-when-we-build-a-machine",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-12-04T11:02:13.000Z",
     "excerpt": "What math proofs and MVP votes tell us about the age of AI",
     "topics": []
@@ -79,6 +104,7 @@
     "url": "https://www.slowboring.com/p/the-liberal-orders-banal-failures",
     "author": "Matthew Yglesias",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-12-04T11:02:04.000Z",
     "excerpt": "Plus Flock, Pedro Sánchez, coach quality, and more",
     "topics": []
@@ -89,6 +115,7 @@
     "url": "https://www.slowboring.com/p/thursday-discussion-post-50f",
     "author": "Halina Bennet",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-12-03T23:01:35.000Z",
     "excerpt": "Why Matt doesn’t think of himself as “right wing”",
     "topics": []
@@ -269,6 +296,7 @@
     "url": "https://www.slowboring.com/p/the-billionaires-funding-degrowth",
     "author": "Matthew Yglesias",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-12-03T11:00:46.000Z",
     "excerpt": "A plea for the Rich Guy Community to pay more attention to what it’s doing",
     "topics": []
@@ -279,6 +307,7 @@
     "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-can-ff3",
     "author": "Matthew Yglesias",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-12-03T11:00:43.000Z",
     "excerpt": "Stream this week’s episode without ads and get the transcript and show notes.",
     "topics": []
@@ -314,6 +343,7 @@
     "url": "https://www.slowboring.com/p/voters-punished-extremes-on-both",
     "author": "Halina Bennet",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-12-02T23:00:31.000Z",
     "excerpt": "The standouts were bipartisan incumbents and insurgents who ran against both MAGA and progressive orthodoxy. Meet the overperformers.",
     "topics": []
@@ -324,6 +354,7 @@
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-582.html",
     "author": "Tyler Cowen",
     "source": "Marginal Revolution",
+    "person": "tyler-cowen",
     "published": "2026-12-02T17:15:15.000Z",
     "excerpt": "1. Tracker of AI-enabled science? 2. “I’m confused by people who think that: 1) An aligned AI will be powerful enough to take all jobs; and 2) We can’t use the AI to figure out how to have meaning Why can’t we just ask the AI what changes to make?” 3. Tribute to Roger Noll. […]…",
     "topics": [
@@ -360,6 +391,7 @@
     "url": "https://www.slowboring.com/p/reminder-discount-for-our-live-podcast",
     "author": "Matthew Yglesias",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-12-02T16:01:56.000Z",
     "excerpt": "Join us for the very first live edition of The Argument podcast, with a discount for paid subscribers",
     "topics": []
@@ -400,6 +432,7 @@
     "url": "https://www.slowboring.com/p/medicare-for-all",
     "author": "Matthew Yglesias",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-12-02T11:02:21.000Z",
     "excerpt": "The numbers are big, but it works fine — then comes the hard part.",
     "topics": []
@@ -410,6 +443,7 @@
     "url": "https://www.slowboring.com/p/tuesday-discussion-post-9d2",
     "author": "Halina Bennet",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-12-01T23:02:10.000Z",
     "excerpt": "New month, new takes",
     "topics": []
@@ -527,6 +561,7 @@
     "url": "https://www.slowboring.com/p/how-to-be-a-good-person-while-crushing",
     "author": "Matthew Yglesias",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-12-01T11:00:36.000Z",
     "excerpt": "Join us in helping GiveDirectly deliver cash fast to those in need",
     "topics": []
@@ -537,6 +572,7 @@
     "url": "https://www.slowboring.com/p/supply-is-the-long-game-what-about",
     "author": "Halina Bennet",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-11-30T23:01:12.000Z",
     "excerpt": "HUD is scaling back fair housing enforcement and narrowing who qualifies for aid. Meanwhile, states are building at different rates, and a new policy group says waiting for supply isn’t enough.",
     "topics": [
@@ -598,6 +634,7 @@
     "url": "https://www.derekthompson.org/p/my-17-favorite-books-of-2026",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-11-30T11:03:03.000Z",
     "excerpt": "And the ideas they left behind",
     "topics": []
@@ -608,6 +645,7 @@
     "url": "https://www.slowboring.com/p/you-can-just-say-true-things",
     "author": "Matthew Yglesias",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-11-30T11:01:53.000Z",
     "excerpt": "Men are taller than women, winning Michigan by seven in a D+14 year is a poor result, and more",
     "topics": []
@@ -640,6 +678,7 @@
     "url": "https://www.slowboring.com/p/sunday-thread-mailbag-6dd",
     "author": "Halina Bennet",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-11-29T18:01:35.000Z",
     "excerpt": "Ask your questions below.",
     "topics": []
@@ -698,6 +737,7 @@
     "url": "https://www.slowboring.com/p/saturday-discussion-post-366",
     "author": "Halina Bennet",
     "source": "Slow Boring",
+    "person": "matt-yglesias",
     "published": "2026-11-28T14:02:47.000Z",
     "topics": []
   },
@@ -880,6 +920,7 @@
     "url": "https://www.derekthompson.org/p/how-to-sound-like-an-expert-in-the",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-11-23T19:09:40.000Z",
     "excerpt": "Is AI a bubble? Is “recursive self-improvement” coming? Should we sell chips to China? Will AI-related software outages get worse? Will AI destroy millions of jobs?",
     "topics": []
@@ -944,6 +985,7 @@
     "url": "https://www.eatingpolicy.com/p/50-billion-wont-fix-the-faa",
     "author": "Jennifer Pahlka",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-11-21T14:13:46.000Z",
     "excerpt": "It would just make the problem worse",
     "topics": [
@@ -986,6 +1028,7 @@
     "url": "https://www.derekthompson.org/p/why-everything-is-suddenly-breaking-58c",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-11-19T17:30:24.000Z",
     "excerpt": "AI attackers are multiplying, America’s digital deficit is coming due, firms are rushing software fixes that are breaking the Internet—and, as background music, the government sucks at technology.",
     "topics": []
@@ -1019,6 +1062,7 @@
     "url": "https://www.derekthompson.org/p/why-everything-is-suddenly-breaking",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-11-19T15:46:37.000Z",
     "excerpt": "AI attackers are multiplying, America’s digital deficit is coming due, firms are rushing software fixes that are breaking the Internet—and, as background music, the government sucks at technology.",
     "topics": []
@@ -1039,6 +1083,7 @@
     "url": "https://www.eatingpolicy.com/p/its-time-to-hire",
     "author": "Aaron Lemon-Strauss",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-11-19T14:34:34.000Z",
     "excerpt": "Government has long needed leverage. Now it could have it. Hiring for judgment is key.",
     "topics": [
@@ -1184,6 +1229,7 @@
     "url": "https://www.derekthompson.org/p/did-jensen-huang-just-pop-the-ai",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-11-17T11:04:27.000Z",
     "excerpt": "Also: Nvidia’s chip dilemma, and the “bitter lesson” discovers its most ironic victim",
     "topics": []
@@ -1374,6 +1420,7 @@
     "url": "https://www.derekthompson.org/p/this-is-an-insane-scandal-how-jensen",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-11-12T18:20:56.000Z",
     "excerpt": "My effort to make an extremely complicated situation as straightforward as possible",
     "topics": []
@@ -1747,6 +1794,7 @@
     "url": "https://www.eatingpolicy.com/p/the-permitting-bill-is-a-state-capacity",
     "author": "Alex Mechanick",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-11-06T11:06:32.000Z",
     "excerpt": "It’s not substantive regulations that are the problem, it’s broken permitting procedures",
     "topics": [
@@ -1781,6 +1829,7 @@
     "url": "https://www.derekthompson.org/p/the-trump-decade-is-over",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-11-04T19:10:00.000Z",
     "excerpt": "And a new chapter in American politics begins.",
     "topics": []
@@ -2151,6 +2200,7 @@
     "url": "https://www.derekthompson.org/p/what-is-you-can-see-everything-actually",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-10-27T09:03:26.000Z",
     "excerpt": "Three theories",
     "topics": []
@@ -2190,6 +2240,7 @@
     "url": "https://www.eatingpolicy.com/p/do-not-remove-this-tag",
     "author": "Marina Nitze",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-10-26T11:04:00.000Z",
     "excerpt": "Why agency mythos around the Paperwork Reduction Act has ultimately doomed it",
     "topics": [
@@ -2264,6 +2315,7 @@
     "url": "https://www.derekthompson.org/p/the-ai-story-wall-street-doesnt-want",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-10-23T10:56:29.000Z",
     "excerpt": "How much money is AI actually making? “The market is panicking right now,” one analyst said, “because the market is saying, ‘We don’t know.’”",
     "topics": []
@@ -2367,6 +2419,7 @@
     "url": "https://www.derekthompson.org/p/everything-is-changing-and-nothing",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-10-20T11:38:45.000Z",
     "excerpt": "Ethan Mollick, Wharton professor and AI analyst extraordinaire, on how to use and think about AI—without losing your agency, intelligence, or sanity",
     "topics": []
@@ -2496,6 +2549,7 @@
     "url": "https://www.derekthompson.org/p/i-know-why-the-mathematicians-weep",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-10-15T10:02:37.000Z",
     "excerpt": "On technological grief",
     "topics": []
@@ -2558,6 +2612,7 @@
     "url": "https://www.derekthompson.org/p/are-men-the-problem",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-10-12T10:04:34.000Z",
     "excerpt": "Americans—and young Americans, in particular—are dating less, coupling less, marrying less, and having fewer children. A new book offers several theories for why.",
     "topics": []
@@ -2643,6 +2698,7 @@
     "url": "https://www.derekthompson.org/p/the-state-of-ai-in-2026in-26-charts",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-10-08T11:25:46.000Z",
     "excerpt": "News about artificial intelligence feels both overwhelming and starving for context.",
     "topics": []
@@ -2746,6 +2802,7 @@
     "url": "https://www.derekthompson.org/p/were-missing-a-key-reason-why-americans",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
+    "person": "derek-thompson",
     "published": "2026-10-02T10:03:36.000Z",
     "excerpt": "AI’s prophets predicted cheap abundance. The AI buildout has delivered the opposite.",
     "topics": []
@@ -2867,6 +2924,7 @@
     "url": "https://www.eatingpolicy.com/p/how-to-peel-a-banana",
     "author": "Marina Nitze",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-09-21T10:00:24.000Z",
     "excerpt": "Riding the cascade of rigidity to the third horizon",
     "topics": [
@@ -2981,6 +3039,7 @@
     "url": "https://www.eatingpolicy.com/p/the-crisis-weve-been-waiting-for",
     "author": "Aaron Lemon-Strauss",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-09-03T12:31:42.000Z",
     "excerpt": "It's time for government to move fast and build things",
     "topics": [
@@ -3131,6 +3190,7 @@
     "url": "https://www.eatingpolicy.com/p/weekend-short-read-fire-is-a-metaphor",
     "author": "Jennifer Pahlka",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-08-22T11:14:53.000Z",
     "excerpt": "Prescribed burns and unprescribed ones, and what it means to me to be where I am",
     "topics": [
@@ -3153,6 +3213,7 @@
     "url": "https://www.eatingpolicy.com/p/checking-in-on-outcomes-reviews",
     "author": "Jennifer Pahlka",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-08-20T10:51:48.000Z",
     "excerpt": "New findings in California’s experiment in shifting incentives for legislators, and I find out about program I really should have known about.",
     "topics": [
@@ -3254,6 +3315,7 @@
     "url": "https://www.eatingpolicy.com/p/thinking-the-unthinkable",
     "author": "Jennifer Pahlka",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-08-07T12:03:46.000Z",
     "excerpt": "Can you imagine a state without a food stamps program? Should you?",
     "topics": [
@@ -3385,6 +3447,7 @@
     "url": "https://www.eatingpolicy.com/p/north-carolinas-bold-move-on-civil",
     "author": "Jennifer Pahlka",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-07-20T11:02:48.000Z",
     "excerpt": "The state’s new civil service statute, enacted by a Republican legislature and signed into law by a Democratic governor, is a big deal",
     "topics": [
@@ -3575,6 +3638,7 @@
     "url": "https://www.eatingpolicy.com/p/philanthropys-willie-sutton-problem",
     "author": "Jennifer Pahlka",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-06-19T10:31:06.000Z",
     "excerpt": "Third wave philanthropy will need to work with government, but it will also have to work ON government",
     "topics": [
@@ -3663,6 +3727,7 @@
     "url": "https://www.eatingpolicy.com/p/the-digital-service-was-never-the",
     "author": "Jennifer Pahlka",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-05-30T10:30:37.000Z",
     "excerpt": "Colorado becomes first state to commit to the product model at scale",
     "topics": [
@@ -3866,6 +3931,7 @@
     "url": "https://www.eatingpolicy.com/p/a-shorter-three-horizons-framework",
     "author": "Jennifer Pahlka",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-04-27T19:45:46.000Z",
     "excerpt": "We keep propping up a system that’s run out of time to adapt",
     "topics": [
@@ -3878,6 +3944,7 @@
     "url": "https://www.eatingpolicy.com/p/a-three-horizons-framework-for-government",
     "author": "Jennifer Pahlka",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-04-24T11:35:44.000Z",
     "excerpt": "We keep propping up a system that’s run out of time to adapt",
     "topics": [
@@ -3900,6 +3967,7 @@
     "url": "https://www.eatingpolicy.com/p/mitigating-metrics-malaise-claude",
     "author": "Jennifer Pahlka",
     "source": "Eating Policy",
+    "person": "jennifer-pahlka",
     "published": "2026-04-22T10:30:46.000Z",
     "excerpt": "Claude fought the law, and the bot won",
     "topics": [
