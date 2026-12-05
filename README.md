@@ -1,4 +1,4 @@
-# Abundance Hub
+# The Cornucopia
 
 A wiki, rolodex and community hub for the Abundance movement. It is a static Astro site with React islands and Tailwind.
 
