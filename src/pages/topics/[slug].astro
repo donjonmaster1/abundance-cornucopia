@@ -38,7 +38,7 @@ const sections = [
 ].filter((s) => s.show);
 ---
 
-<BaseLayout title={topic.data.title} description={topic.data.summary}>
+<BaseLayout title={topic.data.title} description={topic.data.summary} searchType="Topic">
   <nav aria-label="Breadcrumb" class="mb-4 text-sm text-muted">
     <a href="/topics/" class="hover:text-accent-strong">Topics</a>
     {
@@ -120,7 +120,7 @@ const sections = [
 
   {
     wins.length > 0 && (
-      <section class="mt-12 scroll-mt-6" id="recent-wins" aria-labelledby="wins-heading">
+      <section class="mt-12 scroll-mt-6" id="recent-wins" aria-labelledby="wins-heading" data-pagefind-ignore>
         <div class="flex items-baseline justify-between gap-4">
           <h2 id="wins-heading" class="font-serif text-2xl font-semibold">Recent wins</h2>
           {topicWins.length > wins.length && (
@@ -138,7 +138,7 @@ const sections = [
     )
   }
 
-  <section class="mt-12 scroll-mt-6" id="recent-posts" aria-labelledby="posts-heading">
+  <section class="mt-12 scroll-mt-6" id="recent-posts" aria-labelledby="posts-heading" data-pagefind-ignore>
     <h2 id="posts-heading" class="font-serif text-2xl font-semibold">Recent posts</h2>
     {
       posts.length > 0 ? (

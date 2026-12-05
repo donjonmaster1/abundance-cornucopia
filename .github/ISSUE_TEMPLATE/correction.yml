@@ -1,0 +1,25 @@
+name: Report a correction
+description: Something on the site is wrong, out of date, or shouldn't be there.
+title: 'Correction: '
+labels: [correction]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        If you're listed in the People directory and want your entry changed or removed, use the
+        "Request an edit or removal" link on your page, or this form.
+  - type: input
+    id: page
+    attributes:
+      label: Page
+      description: The URL of the page with the problem.
+      placeholder: https://
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What's wrong, and what should it say?
+      description: A source link helps us fix it quickly.
+    validations:
+      required: true

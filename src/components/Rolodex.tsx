@@ -78,6 +78,11 @@ export default function Rolodex({ cards, gridId }: Props) {
   const count = shown.length;
   const current = Math.min(index, Math.max(count - 1, 0));
 
+  // Mounted: drop the pre-paint placeholder set by the page (see people/index.astro).
+  useEffect(() => {
+    document.documentElement.classList.remove('rolodex-pending');
+  }, []);
+
   // Show or hide the static grid this island replaces.
   useEffect(() => {
     const grid = document.getElementById(gridId);
@@ -259,7 +264,7 @@ export default function Rolodex({ cards, gridId }: Props) {
                       </div>
                     )}
                     <div className="min-w-0">
-                      <h3 className="font-serif text-2xl font-semibold leading-tight text-ink">{card.name}</h3>
+                      <h2 className="font-serif text-2xl font-semibold leading-tight text-ink">{card.name}</h2>
                       <p className="mt-1 text-sm text-muted">{card.subtitle}</p>
                     </div>
                   </div>
@@ -297,10 +302,9 @@ export default function Rolodex({ cards, gridId }: Props) {
               type="button"
               onClick={() => go(current - 1)}
               disabled={current === 0}
-              aria-label="Previous person"
               className="rounded-full border border-line bg-white px-4 py-2 hover:border-accent disabled:opacity-40"
             >
-              ↑ Prev
+              <span aria-hidden="true">↑ </span>Previous<span className="sr-only"> person</span>
             </button>
             <span data-rolodex-counter className="min-w-16 text-center text-sm text-muted tabular-nums">
               {current + 1} / {count}
@@ -309,10 +313,10 @@ export default function Rolodex({ cards, gridId }: Props) {
               type="button"
               onClick={() => go(current + 1)}
               disabled={current === count - 1}
-              aria-label="Next person"
               className="rounded-full border border-line bg-white px-4 py-2 hover:border-accent disabled:opacity-40"
             >
-              Next ↓
+              Next<span className="sr-only"> person</span>
+              <span aria-hidden="true"> ↓</span>
             </button>
           </div>
           <p className="sr-only" aria-live="polite">

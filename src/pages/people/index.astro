@@ -45,6 +45,21 @@ const cards: RolodexCard[] = await Promise.all(
 ---
 
 <BaseLayout title="People" description="Who is working in the Abundance space, and what they're working on.">
+  <!--
+    The Rolodex is client:only, so without this the static grid paints first and then jumps
+    away when the island mounts (a large layout shift). Predict the island's choice before
+    first paint, using the same rules it does (JS on, no reduced motion, grid not chosen),
+    and reserve its space. The island clears the flag on mount; the timeout brings the grid
+    back if the island never loads.
+  -->
+  <script is:inline slot="head">
+    try {
+      if (!matchMedia('(prefers-reduced-motion: reduce)').matches && localStorage.getItem('people-view') !== 'grid') {
+        document.documentElement.classList.add('rolodex-pending');
+        setTimeout(() => document.documentElement.classList.remove('rolodex-pending'), 3000);
+      }
+    } catch {}
+  </script>
   <PageHeading
     title="People"
     lede="Who is working in the Abundance space, and what they are working on. Public work only, with sources."
@@ -85,7 +100,9 @@ const cards: RolodexCard[] = await Promise.all(
 
   <p id="people-count" class="mb-4 text-sm text-muted" aria-live="polite">{people.length} people</p>
 
-  <Rolodex client:only="react" cards={cards} gridId="people-grid" />
+  <div class="rolodex-slot">
+    <Rolodex client:only="react" cards={cards} gridId="people-grid" />
+  </div>
 
   <ul id="people-grid" class="grid gap-4 md:grid-cols-2">
     {
@@ -95,13 +112,23 @@ const cards: RolodexCard[] = await Promise.all(
           data-topics={person.data.topics.join(' ')}
           data-search={`${person.data.name} ${person.data.affiliation} ${person.data.role ?? ''}`.toLowerCase()}
         >
-          <PersonCard person={person} />
+          <PersonCard person={person} headingLevel="h2" />
         </li>
       ))
     }
   </ul>
   <p id="people-empty" class="hidden py-6 text-muted">No people match these filters.</p>
 </BaseLayout>
+
+<style is:global>
+  /* Matches the Rolodex's rendered height (620px + 32px margin) at every width. */
+  .rolodex-pending .rolodex-slot {
+    min-height: 652px;
+  }
+  .rolodex-pending #people-grid {
+    display: none;
+  }
+</style>
 
 <script>
   // Progressive enhancement: without JS, every person shows in the grid.

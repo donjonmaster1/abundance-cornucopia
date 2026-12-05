@@ -1,0 +1,39 @@
+name: Suggest a resource or feed
+description: Suggest research, a thinkpiece, legislation, data, or a newsletter/blog for the feed.
+title: 'Suggest a resource: '
+labels: [resource-suggestion]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks! We link to original work and summarize it in a sentence or two of our own; we never republish it.
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What kind of suggestion?
+      options:
+        - Research
+        - Thinkpiece
+        - Legislation
+        - Data
+        - Explainer
+        - Newsletter or blog for the feed
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Link
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: topics
+    attributes:
+      label: Topic(s)
+      description: e.g. Housing & Zoning, Permitting & NEPA, Energy & Transmission.
+  - type: textarea
+    id: why
+    attributes:
+      label: Why it matters
+      description: A sentence or two.
