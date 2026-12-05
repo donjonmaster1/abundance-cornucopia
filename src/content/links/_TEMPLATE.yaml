@@ -1,0 +1,18 @@
+# ─────────────────────────────────────────────────────────────
+# LINK TEMPLATE. This file is ignored by the site (name starts with "_").
+# Copy to <short-title-slug>.yaml in this folder, fill in, run  npm run build.
+# ─────────────────────────────────────────────────────────────
+
+title: Title of the paper, article, bill or dataset   # required
+url: https://example.com/the-resource                 # required
+type: research          # required: research | thinkpiece | legislation | data | explainer
+topics: [housing-zoning]  # required, at least one topic slug (see src/content/topics/)
+authors: [Jane Q. Doe]  # optional
+publisher: Example Journal   # optional
+date: 2026-01-15        # optional, YYYY-MM-DD; leave out rather than guess
+
+# For type: legislation, both of these are required:
+# jurisdiction: Federal   # "Federal", "CA", "DC", etc.
+# status: enacted         # introduced / passed / enacted / etc.
+
+note: Why it matters, in one or two sentences of our own words.   # required

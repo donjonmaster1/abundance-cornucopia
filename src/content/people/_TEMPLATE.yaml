@@ -1,0 +1,44 @@
+# ─────────────────────────────────────────────────────────────
+# PERSON TEMPLATE. This file is ignored by the site (name starts with "_").
+#
+# To add someone:
+#   1. Copy this file to  <first-last>.yaml  in this folder
+#      (lowercase, hyphens, e.g. jane-q-doe.yaml). The filename becomes their URL.
+#   2. Fill in the fields below and delete any optional lines you don't use.
+#   3. Run  npm run build  — it will tell you if anything is missing or malformed.
+#
+# Rules (see CLAUDE.md "Fair to the people listed"):
+#   - Public information only.
+#   - Every working_on entry MUST have a public source link and an as_of date.
+#   - Photos: use the official headshot from their primary institution's site.
+#     Save it to src/assets/people/<slug>.jpg and record the page it came from.
+# ─────────────────────────────────────────────────────────────
+
+name: Jane Q. Doe                      # required
+affiliation: Example Org               # required; org, publication, or "independent"
+role: Senior Fellow                    # optional
+
+# Topic slugs (required to match a file in src/content/topics/):
+#   housing-zoning, permitting-nepa, energy-transmission,
+#   transit-infrastructure-costs, state-capacity, science-innovation
+topics: [housing-zoning]
+
+bio: >-                                # required; 1–2 sentences, under 400 characters
+  One or two sentences on who they are and why they matter in the space.
+
+working_on:                            # optional list; each entry needs all three fields
+  - summary: What they're currently working on, in a short phrase.
+    source: https://example.com/where-they-said-so   # required public URL
+    as_of: 2026-12-01                                # required, YYYY-MM-DD
+
+links:                                 # all optional; full URLs
+  substack: https://example.substack.com
+  website: https://example.com
+  bluesky: https://bsky.app/profile/example.bsky.social
+  x: https://x.com/example
+
+feed: https://example.substack.com/feed   # optional; their posts get pulled into the Feed
+photo: ../../assets/people/jane-q-doe.jpg            # optional
+photo_source: https://example.org/staff/jane-q-doe  # required if photo is set
+
+added: 2026-12-04                      # required; date you added them
