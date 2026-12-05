@@ -1,0 +1,15 @@
+name: Susie Lee
+affiliation: U.S. House of Representatives
+role: Representative (D-Nevada, 3rd district)
+topics: [ energy-transmission, permitting-nepa ]
+bio: Democratic U.S. representative for Nevada’s 3rd congressional district, in the House since 2019.
+working_on:
+  - summary: Voted yes on final House passage of the Bipartisan American Affordability and Jobs Act (H.R. 2347),
+      roll call 332
+    source: https://clerk.house.gov/Votes/2026332
+    as_of: 2026-12-01
+links:
+  website: https://susielee.house.gov
+photo: ../../assets/people/susie-lee.jpg
+photo_source: https://bioguide.congress.gov/search/bio/L000590
+added: 2026-12-05

@@ -1,0 +1,18 @@
+name: Ritchie Torres
+affiliation: U.S. House of Representatives
+role: Representative (D-New York, 15th district)
+topics: [ energy-transmission, permitting-nepa ]
+bio: Democratic U.S. representative for New York’s 15th congressional district, in the House since 2021.
+working_on:
+  - summary: Voted yes on final House passage of the Bipartisan American Affordability and Jobs Act (H.R. 2347),
+      roll call 332
+    source: https://clerk.house.gov/Votes/2026332
+    as_of: 2026-12-01
+  - summary: Speaking at the Abundance Conference (Washington, D.C., December 10–11, 2026)
+    source: https://abundancedc.org/speakers/
+    as_of: 2026-12-05
+links:
+  website: https://ritchietorres.house.gov
+photo: ../../assets/people/ritchie-torres.jpg
+photo_source: https://bioguide.congress.gov/search/bio/T000486
+added: 2026-12-05

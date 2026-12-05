@@ -1,0 +1,15 @@
+name: Donald Davis
+affiliation: U.S. House of Representatives
+role: Representative (D-North Carolina, 1st district)
+topics: [ energy-transmission, permitting-nepa ]
+bio: Democratic U.S. representative for North Carolina’s 1st congressional district, in the House since 2023.
+working_on:
+  - summary: Voted yes on final House passage of the Bipartisan American Affordability and Jobs Act (H.R. 2347),
+      roll call 332
+    source: https://clerk.house.gov/Votes/2026332
+    as_of: 2026-12-01
+links:
+  website: https://dondavis.house.gov
+photo: ../../assets/people/donald-davis.jpg
+photo_source: https://bioguide.congress.gov/search/bio/D000230
+added: 2026-12-05

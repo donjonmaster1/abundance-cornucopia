@@ -1,0 +1,15 @@
+name: Eric Sorensen
+affiliation: U.S. House of Representatives
+role: Representative (D-Illinois, 17th district)
+topics: [ energy-transmission, permitting-nepa ]
+bio: Democratic U.S. representative for Illinois’s 17th congressional district, in the House since 2023.
+working_on:
+  - summary: Voted yes on final House passage of the Bipartisan American Affordability and Jobs Act (H.R. 2347),
+      roll call 332
+    source: https://clerk.house.gov/Votes/2026332
+    as_of: 2026-12-01
+links:
+  website: https://sorensen.house.gov
+photo: ../../assets/people/eric-sorensen.jpg
+photo_source: https://bioguide.congress.gov/search/bio/S001225
+added: 2026-12-05
