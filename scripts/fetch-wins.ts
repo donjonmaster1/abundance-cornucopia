@@ -7,9 +7,11 @@
  * its src/publish/wins_export.py.
  *
  * Where it reads from, first match wins:
- *   WINS_FILE=../ABUNDANCECRAWLER/exports/wins.json   local file (development)
- *   SCANNER_TOKEN=<token>                             GitHub API (CI); a fine-grained token
- *                                                     with Contents: read on the scanner repo
+ *   WINS_FILE=../ABUNDANCECRAWLER/exports/wins.json   local file (development, and CI, where
+ *                                                     the workflow checks out the scanner's
+ *                                                     exports/ with a read-only deploy key)
+ *   SCANNER_TOKEN=<token>                             GitHub API; a fine-grained token with
+ *                                                     Contents: read on the scanner repo
  * With neither set it logs a notice and leaves wins.json unchanged (exit 0), so the
  * scheduled workflow is harmless until the secret is added.
  */

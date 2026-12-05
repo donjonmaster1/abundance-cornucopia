@@ -176,8 +176,8 @@ note: string                   # why it matters, in our words
 - [x] Optional: Congress.gov API for federal bills on topic pages
 - Scanner repo: `github.com/donjonmaster1/abundance-scanner` (private; local clone `../ABUNDANCECRAWLER`). Its weekly run (Fri 15:00 UTC) writes `exports/wins.json`; format documented in its `src/publish/wins_export.py` (`schema_version` 1). Its email digest is a separate, live pipeline; don't change its behaviour from this repo.
 - `scripts/fetch-wins.ts` reads `WINS_FILE` (local path) or the GitHub API with `SCANNER_TOKEN` (fine-grained token, Contents: read on the scanner repo), maps scanner categories plus topic `keywords` to topic slugs, and writes `src/data/wins.json`. Without either variable it exits 0 and changes nothing.
-- `.github/workflows/fetch-wins.yml` runs daily at 16:40 UTC; needs the `SCANNER_TOKEN` repo secret.
-- Congress.gov lives in the scanner as a source (bill milestones: reported, passed a chamber, enacted), so federal bills go through the same triage and show on topic pages as `level: federal` wins. Needs `CONGRESS_API_KEY` in the scanner's secrets.
+- `.github/workflows/fetch-wins.yml` runs daily at 16:40 UTC. It checks out the scanner's `exports/` with the `SCANNER_DEPLOY_KEY` secret (private half of the read-only deploy key "abundance-hub fetch-wins" on the scanner repo), then runs fetch-wins with `WINS_FILE`.
+- Congress.gov lives in the scanner as a source (bill milestones: reported, passed a chamber, enacted), so federal bills go through the same triage and show on topic pages as `level: federal` wins. Uses the scanner's `CONGRESS_API_KEY` secret (set 2026-12-04).
 - Wins show on `/wins/` (topic and level filters), home page and topic pages. `npm run promote-win -- <id>` (or `--list [text]`) turns one into a `links/` entry for review.
 - **Done when:** weekly scanner output shows up on the site automatically
 
