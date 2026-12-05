@@ -1,9 +1,12 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import TopicCard from '../components/TopicCard.astro';
+import FeedItem from '../components/FeedItem.astro';
 import { getTopicBundles } from '../lib/topics';
+import { getFeedItems } from '../lib/feed';
 
 const featured = (await getTopicBundles()).filter((b) => b.topic.data.featured);
+const latest = getFeedItems({ limit: 6 });
 
 const sections = [
   {
@@ -49,6 +52,22 @@ const sections = [
       ))
     }
   </ul>
+
+  {
+    latest.length > 0 && (
+      <section class="mt-14" aria-labelledby="latest-posts">
+        <div class="flex items-baseline justify-between gap-4">
+          <h2 id="latest-posts" class="font-serif text-2xl font-semibold">Latest posts</h2>
+          <a href="/feed/" class="text-sm text-accent-strong underline">Full feed</a>
+        </div>
+        <ul class="divide-y divide-line">
+          {latest.map((item) => (
+            <FeedItem item={item} />
+          ))}
+        </ul>
+      </section>
+    )
+  }
 
   {
     featured.length > 0 && (

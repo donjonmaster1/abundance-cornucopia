@@ -1,0 +1,41 @@
+name: Fetch feeds
+
+on:
+  schedule:
+    - cron: '17 */3 * * *' # every 3 hours, at :17 to avoid the top-of-hour rush
+  workflow_dispatch: # allow "Run workflow" from the Actions tab
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-feeds
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+
+      - run: npm ci
+
+      - run: npm run fetch-feeds
+
+      - name: Commit feed.json if it changed
+        run: |
+          git add src/data/feed.json
+          if git diff --cached --quiet; then
+            echo "No feed changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update feed.json"
+          git push
