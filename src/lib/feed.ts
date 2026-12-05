@@ -7,6 +7,7 @@ export interface FeedItem {
   url: string;
   author?: string;
   source: string;
+  person?: string; // person slug, when the source belongs to someone in the directory
   published: string; // ISO date-time
   excerpt?: string;
   topics: string[];
@@ -17,7 +18,9 @@ const all: FeedItem[] = (Object.values(files)[0] ?? [])
   .slice()
   .sort((a, b) => b.published.localeCompare(a.published));
 
-export function getFeedItems(opts: { topic?: string; limit?: number } = {}): FeedItem[] {
-  const items = opts.topic ? all.filter((i) => i.topics.includes(opts.topic!)) : all;
+export function getFeedItems(opts: { topic?: string; person?: string; limit?: number } = {}): FeedItem[] {
+  let items = all;
+  if (opts.topic) items = items.filter((i) => i.topics.includes(opts.topic!));
+  if (opts.person) items = items.filter((i) => i.person === opts.person);
   return opts.limit ? items.slice(0, opts.limit) : items;
 }

@@ -1,12 +1,155 @@
 ---
+import { getCollection } from 'astro:content';
+import { getImage } from 'astro:assets';
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import PageHeading from '../../components/PageHeading.astro';
+import PersonCard from '../../components/PersonCard.astro';
+import Rolodex, { type RolodexCard } from '../../components/Rolodex';
+import { formatDate } from '../../lib/format';
+import { SITE } from '../../site';
+
+const [people, topics] = await Promise.all([getCollection('people'), getCollection('topics')]);
+people.sort((a, b) => a.data.name.localeCompare(b.data.name));
+topics.sort((a, b) => a.data.title.localeCompare(b.data.title));
+const topicTitles = new Map(topics.map((t) => [t.id, t.data.title]));
+
+const initialsOf = (name: string) =>
+  name
+    .replace(/\(.*?\)/g, '')
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((w) => w[0])
+    .slice(0, 2)
+    .join('');
+
+// Serializable data for the Rolodex island (images pre-optimized at build time).
+const cards: RolodexCard[] = await Promise.all(
+  people.map(async (p) => {
+    const d = p.data;
+    const latest = [...d.working_on].sort((a, b) => b.as_of.getTime() - a.as_of.getTime())[0];
+    const img = d.photo
+      ? await getImage({ src: d.photo, width: 80, height: 80, densities: [1, 2], format: 'webp' })
+      : undefined;
+    return {
+      slug: p.id,
+      name: d.name,
+      subtitle: d.role ? `${d.role}, ${d.affiliation}` : d.affiliation,
+      initials: initialsOf(d.name),
+      bio: d.bio,
+      topics: d.topics.map((t) => topicTitles.get(t) ?? t),
+      workingOn: latest && { summary: latest.summary, asOf: formatDate(latest.as_of) },
+      photo: img && { src: img.src, srcSet: img.srcSet.attribute },
+    };
+  }),
+);
 ---
 
-<BaseLayout title="People">
+<BaseLayout title="People" description="Who is working in the Abundance space, and what they're working on.">
   <PageHeading
     title="People"
     lede="Who is working in the Abundance space, and what they are working on. Public work only, with sources."
   />
-  <p class="text-muted">The directory arrives in M5.</p>
+
+  <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
+    <form id="people-filters" role="search" class="hidden flex-wrap items-end gap-4" aria-label="Filter people">
+      <label class="text-sm font-medium">
+        Search
+        <input
+          type="search"
+          name="q"
+          placeholder="Name or organization"
+          autocomplete="off"
+          class="mt-1 block w-full rounded-md border border-line bg-white px-3 py-2 text-sm focus:border-accent sm:w-64"
+        />
+      </label>
+      <label class="text-sm font-medium">
+        Topic
+        <select
+          name="topic"
+          class="mt-1 block w-full rounded-md border border-line bg-white px-3 py-2 text-sm focus:border-accent sm:w-56"
+        >
+          <option value="">All topics</option>
+          {topics.map((t) => <option value={t.id}>{t.data.title}</option>)}
+        </select>
+      </label>
+      <button type="reset" class="rounded-md border border-line px-3 py-2 text-sm hover:border-accent">Clear</button>
+    </form>
+    <a
+      href={SITE.suggestPersonUrl}
+      class="rounded-md bg-accent px-4 py-2 text-sm font-medium text-white no-underline hover:bg-accent-strong"
+      rel="noopener"
+    >
+      Suggest a person
+    </a>
+  </div>
+
+  <p id="people-count" class="mb-4 text-sm text-muted" aria-live="polite">{people.length} people</p>
+
+  <Rolodex client:only="react" cards={cards} gridId="people-grid" />
+
+  <ul id="people-grid" class="grid gap-4 md:grid-cols-2">
+    {
+      people.map((person) => (
+        <li
+          data-slug={person.id}
+          data-topics={person.data.topics.join(' ')}
+          data-search={`${person.data.name} ${person.data.affiliation} ${person.data.role ?? ''}`.toLowerCase()}
+        >
+          <PersonCard person={person} />
+        </li>
+      ))
+    }
+  </ul>
+  <p id="people-empty" class="hidden py-6 text-muted">No people match these filters.</p>
 </BaseLayout>
+
+<script>
+  // Progressive enhancement: without JS, every person shows in the grid.
+  const form = document.getElementById('people-filters') as HTMLFormElement | null;
+  const grid = document.getElementById('people-grid');
+  const count = document.getElementById('people-count');
+  const empty = document.getElementById('people-empty');
+
+  if (form && grid && count && empty) {
+    const rows = [...grid.querySelectorAll<HTMLElement>('li[data-slug]')];
+    const q = form.elements.namedItem('q') as HTMLInputElement;
+    const topic = form.elements.namedItem('topic') as HTMLSelectElement;
+
+    const apply = (updateUrl: boolean) => {
+      const terms = q.value.toLowerCase().trim().split(/\s+/).filter(Boolean);
+      const t = topic.value;
+      const slugs: string[] = [];
+      for (const row of rows) {
+        const match =
+          terms.every((term) => (row.dataset.search ?? '').includes(term)) &&
+          (!t || (row.dataset.topics ?? '').split(' ').includes(t));
+        row.hidden = !match;
+        if (match) slugs.push(row.dataset.slug!);
+      }
+      count.textContent = `${slugs.length} ${slugs.length === 1 ? 'person' : 'people'}`;
+      empty.classList.toggle('hidden', slugs.length > 0 || grid.hidden !== false);
+      // Tell the Rolodex island (it may mount before or after this runs).
+      (window as { __peopleFilter?: string[] }).__peopleFilter = slugs;
+      window.dispatchEvent(new CustomEvent('people:filter', { detail: slugs }));
+      if (updateUrl) {
+        const params = new URLSearchParams();
+        if (q.value.trim()) params.set('q', q.value.trim());
+        if (t) params.set('topic', t);
+        const qs = params.toString();
+        history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
+      }
+    };
+
+    const params = new URLSearchParams(location.search);
+    q.value = params.get('q') ?? '';
+    const pt = params.get('topic');
+    if (pt && [...topic.options].some((o) => o.value === pt)) topic.value = pt;
+
+    form.classList.remove('hidden');
+    form.classList.add('flex');
+    form.addEventListener('input', () => apply(true));
+    form.addEventListener('submit', (e) => e.preventDefault());
+    form.addEventListener('reset', () => setTimeout(() => apply(true)));
+    apply(false);
+  }
+</script>

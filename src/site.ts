@@ -10,6 +10,10 @@ export const SITE = {
     { href: '/about/', label: 'About' },
   ],
   repo: 'https://github.com/donjonmaster1/abundance-cornucopia',
+  // Where "Suggest a person" goes. A GitHub issue form for now; swap in a Tally or
+  // Google Form URL here to accept suggestions from people without GitHub accounts.
+  suggestPersonUrl:
+    'https://github.com/donjonmaster1/abundance-cornucopia/issues/new?template=suggest-person.yml',
 } as const;
 
 /** Pre-filled GitHub issue for a person to request an edit or removal of their entry. */
