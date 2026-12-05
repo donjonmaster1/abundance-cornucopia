@@ -21,6 +21,8 @@ jobs:
   fetch:
     runs-on: ubuntu-latest
     timeout-minutes: 10
+    env:
+      HAS_KEY: ${{ secrets.SCANNER_DEPLOY_KEY != '' }}
     steps:
       - uses: actions/checkout@v4
 
@@ -37,14 +39,12 @@ jobs:
           ssh-key: ${{ secrets.SCANNER_DEPLOY_KEY }}
           path: scanner
           sparse-checkout: exports
-        env:
-          HAS_KEY: ${{ secrets.SCANNER_DEPLOY_KEY != '' }}
 
       - run: npm ci
 
       - run: npm run fetch-wins
         env:
-          WINS_FILE: ${{ secrets.SCANNER_DEPLOY_KEY != '' && 'scanner/exports/wins.json' || '' }}
+          WINS_FILE: ${{ env.HAS_KEY == 'true' && 'scanner/exports/wins.json' || '' }}
 
       - name: Commit wins.json if it changed
         run: |
