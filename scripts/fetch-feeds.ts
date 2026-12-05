@@ -28,7 +28,7 @@ const MAX_AGE_DAYS = 365;
 const EXCERPT_CHARS = 280;
 const TIMEOUT_MS = 20_000;
 const CONCURRENCY = 6;
-const USER_AGENT = 'AbundanceHub-FeedFetcher/1.0 (RSS reader; fetches every 3 hours)';
+const USER_AGENT = 'TheCornucopia-FeedFetcher/1.0 (RSS reader; fetches every 3 hours)';
 
 interface FeedItem {
   id: string;

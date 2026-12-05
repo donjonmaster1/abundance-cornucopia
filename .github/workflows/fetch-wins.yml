@@ -3,7 +3,7 @@ name: Fetch wins
 # Pulls exports/wins.json from the private wins scanner repo
 # (donjonmaster1/abundance-scanner), which updates it every Friday at 15:00 UTC.
 # Needs a repo secret SCANNER_DEPLOY_KEY: the private half of a read-only deploy
-# key on the scanner repo ("abundance-hub fetch-wins"). Without it this job skips.
+# key on the scanner repo ("cornucopia fetch-wins"). Without it this job skips.
 
 on:
   schedule:
