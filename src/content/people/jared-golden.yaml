@@ -1,0 +1,15 @@
+name: Jared Golden
+affiliation: U.S. House of Representatives
+role: Representative (D-Maine, 2nd district)
+topics: [ energy-transmission, permitting-nepa ]
+bio: Democratic U.S. representative for Maine’s 2nd congressional district, in the House since 2019.
+working_on:
+  - summary: Voted yes on final House passage of the Bipartisan American Affordability and Jobs Act (H.R. 2347),
+      roll call 332
+    source: https://clerk.house.gov/Votes/2026332
+    as_of: 2026-12-01
+links:
+  website: https://golden.house.gov
+photo: ../../assets/people/jared-golden.jpg
+photo_source: https://bioguide.congress.gov/search/bio/G000592
+added: 2026-12-05
