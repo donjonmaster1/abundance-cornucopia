@@ -1,5 +1,52 @@
 [
   {
+    "id": "14e4fb775b6ed6b7",
+    "title": "Sunday Thread + Mailbag",
+    "url": "https://www.slowboring.com/p/sunday-thread-mailbag-a53",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-06T18:01:50.000Z",
+    "excerpt": "Ask your questions below.",
+    "topics": []
+  },
+  {
+    "id": "5b1982edecb8c555",
+    "title": "They didn’t just oppose the bill",
+    "url": "https://www.wordsinsearchlight.org/p/they-didnt-just-oppose-the-bill",
+    "author": "Ben Krauss",
+    "source": "Searchlight Institute",
+    "published": "2026-12-06T14:39:52.000Z",
+    "excerpt": "On BAAJA, legacy environmental groups went beyond reasonable disagreement",
+    "topics": []
+  },
+  {
+    "id": "791dfba5c32bada4",
+    "title": "Tsimerman on the What Riemann Heralds",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/tsimerman-on-the-what-riemann-means.html",
+    "author": "Alex Tabarrok",
+    "source": "Marginal Revolution",
+    "person": "tyler-cowen",
+    "published": "2026-12-06T12:11:48.000Z",
+    "excerpt": "Fields Medalist Jacob Tsimerman: Riemann was the herald not just of new math but of the singularity, an unrecognizable world of new science that will look like magic to us. https://t.co/yGOGMsnXiK — Alex Tabarrok (@ATabarrok) December 5, 2026 The post Tsimerman on the What…",
+    "topics": [
+      "science-innovation"
+    ]
+  },
+  {
+    "id": "79281954fc34ada3",
+    "title": "Doomslayer: Permit Reform, Measles, Genetic Engineering",
+    "url": "https://humanprogress.org/doomslayer-permit-reform-measles-genetic-engineering/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-06T05:00:00.000Z",
+    "excerpt": "Sign up for our newsletter to receive these posts in your inbox. Economics & Development A major permitting reform bill designed to make it easier to build large infrastructure projects has become law in the United States. The Bipartisan American Affordability and Jobs Act…",
+    "topics": [
+      "permitting-nepa",
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
     "id": "615cfe03029a0aad",
     "title": "If Wisconsin’s blue trifecta can’t expand Medicaid, who can?",
     "url": "https://www.slowboring.com/p/if-wisconsins-blue-trifecta-cant",
@@ -89,7 +136,7 @@
   },
   {
     "id": "a08c9e841596667d",
-    "title": "The Hidden Cost of Getting Everything Right",
+    "title": "Knowledge Without a Knower",
     "url": "https://www.derekthompson.org/p/what-happens-when-we-build-a-machine",
     "author": "Derek Thompson",
     "source": "Derek Thompson",
