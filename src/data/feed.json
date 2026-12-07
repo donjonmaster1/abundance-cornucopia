@@ -1,5 +1,62 @@
 [
   {
+    "id": "e421fa2b9c600e16",
+    "title": "How fast can a rich country grow?",
+    "url": "https://mattsclancy.substack.com/p/how-fast-can-a-rich-country-grow",
+    "author": "Matt Clancy",
+    "source": "Matt Clancy",
+    "person": "matt-clancy",
+    "published": "2026-12-07T12:02:49.000Z",
+    "excerpt": "Forecasting economic growth if the techno-optimists are right",
+    "topics": []
+  },
+  {
+    "id": "28af6ad0bc3b99b6",
+    "title": "IFP Update: November 2026",
+    "url": "https://instituteforprogress.substack.com/p/ifp-update-november-2026",
+    "author": "IFP",
+    "source": "Institute for Progress",
+    "published": "2026-12-07T11:13:26.000Z",
+    "excerpt": "Our team started working on permitting reform in 2022 when we realized a key barrier to deploying new energy technologies was the red tape and litigation risk caused by compliance with NEPA and other procedural laws.",
+    "topics": [
+      "energy-transmission",
+      "permitting-nepa"
+    ]
+  },
+  {
+    "id": "03ecfdb919820136",
+    "title": "What I learned from Chuck Schumer",
+    "url": "https://www.slowboring.com/p/what-i-learned-from-chuck-schumer",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-07T11:02:07.000Z",
+    "excerpt": "Lessons from a time when everyone cared about swing voters",
+    "topics": []
+  },
+  {
+    "id": "8ea219f9b2bb7a64",
+    "title": "Superior Court is Breaking DC’s Rental Market, The Council is Finally Pushing Back",
+    "url": "https://capitalcommonsense.com/p/superior-court-is-breaking-dcs-rental",
+    "author": "Ashley Schapitl",
+    "source": "Capital Commonsense",
+    "published": "2026-12-07T11:02:05.000Z",
+    "excerpt": "Developments over the last month show the Council is nearing its limit",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "d6a159724b88d256",
+    "title": "China Notes",
+    "url": "https://kk.org/thetechnium/china-notes/",
+    "author": "Kevin Kelly",
+    "source": "The Technium",
+    "published": "2026-12-07T11:00:00.000Z",
+    "excerpt": "I’ve lost count of how many times I have visited China. I do talks in the city and travel around all parts of the country at least twice a year for several decades. This year I visited 3 times. Although … Continue reading →",
+    "topics": []
+  },
+  {
     "id": "14e4fb775b6ed6b7",
     "title": "Sunday Thread + Mailbag",
     "url": "https://www.slowboring.com/p/sunday-thread-mailbag-a53",
@@ -5385,64 +5442,6 @@
     "source": "Institute for Progress",
     "published": "2026-07-31T10:04:01.000Z",
     "excerpt": "We saw a major housing policy milestone in July: the 21st Century ROAD to Housing Act became law.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "06f32a1750f25747",
-    "title": "Policy Interview: Why New Zealand Should Attract Data Centres Now",
-    "url": "https://alethios.substack.com/p/policy-interview-why-new-zealand",
-    "author": "Adam Jarvis",
-    "source": "Public Service",
-    "published": "2026-07-31T08:30:38.000Z",
-    "excerpt": "As part of my ongoing campaign to secure New Zealand’s future basic infrastructure needs, I was pleased to appear on The New Zealand Initiatives podcast with Dr Eric Crampton.",
-    "topics": [
-      "state-capacity",
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "8cfb43522b89ae6c",
-    "title": "The James C. Scott Memorial Episode",
-    "url": "https://www.statecraft.pub/p/the-james-c-scott-memorial-episode",
-    "author": "Santi Ruiz",
-    "source": "Statecraft",
-    "person": "santi-ruiz",
-    "published": "2026-07-30T17:07:47.000Z",
-    "excerpt": "“Scott, by God, that man has earned it.”",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "6da088cf6446f771",
-    "title": "When I got into Yale, my family asked if I meant jail",
-    "url": "https://abio.substack.com/p/when-i-got-into-yale-my-family-asked",
-    "author": "Abi Olvera",
-    "source": "Positive Sum",
-    "published": "2026-07-30T13:27:40.000Z",
-    "excerpt": "Why culturally working class kids don't end up in elite circles.",
-    "topics": []
-  },
-  {
-    "id": "63e21aa2c4537e35",
-    "title": "What do consultants get paid for?",
-    "url": "https://www.siliconcontinent.com/p/what-do-consultants-get-paid-for",
-    "author": "Luis Garicano",
-    "source": "Silicon Continent",
-    "published": "2026-07-30T13:03:28.000Z",
-    "excerpt": "The analysis is the easy part",
-    "topics": []
-  },
-  {
-    "id": "1f9801ab6201156e",
-    "title": "Response to Critics",
-    "url": "https://precon.substack.com/p/response-to-critics",
-    "author": "Mike Fellman",
-    "source": "Housing Hell",
-    "published": "2026-07-29T22:19:34.000Z",
-    "excerpt": "Finance still matters for housing",
     "topics": [
       "housing-zoning"
     ]
