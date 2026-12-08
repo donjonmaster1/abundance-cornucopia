@@ -1,5 +1,76 @@
 [
   {
+    "id": "180d5270a5c9b427",
+    "title": "What to Do When Someone Is Wrong About Housing on the Internet",
+    "url": "https://inpractice.yimbyaction.org/p/what-to-do-when-someone-is-wrong",
+    "author": "Laura Foote",
+    "source": "YIMBY In Practice",
+    "published": "2026-12-08T01:19:13.000Z",
+    "excerpt": "Or, so you want to publicly shame somebody.",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "479d7c4c34e27d27",
+    "title": "The politics of getting things built",
+    "url": "https://www.slowboring.com/p/the-politics-of-getting-things-built",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-07T23:01:03.000Z",
+    "excerpt": "A bipartisan permitting overhaul cleared Congress, and its advocates pitched it as an affordability breakthrough. Still, the gap between housing ambitions and construction realities is growing.",
+    "topics": [
+      "housing-zoning",
+      "permitting-nepa"
+    ]
+  },
+  {
+    "id": "22e30009d4be31c0",
+    "title": "Why Does the Business Journal Not Want You to Understand Transit?",
+    "url": "https://humantransit.org/2026/12/why-does-the-business-journal-want-you-to-not-understand-transit.html",
+    "author": "Jarrett",
+    "source": "Human Transit",
+    "published": "2026-12-07T18:06:10.000Z",
+    "excerpt": "The post Why Does the Business Journal Not Want You to Understand Transit? appeared first on Human Transit.",
+    "topics": [
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
+    "id": "ed7472c6c79c0d1f",
+    "title": "The Affordability Report: Week of December 7th",
+    "url": "https://www.therebuild.pub/p/the-affordability-report-week-of-fce",
+    "author": "Tahra Hoops",
+    "source": "The Rebuild",
+    "published": "2026-12-07T18:00:13.000Z",
+    "excerpt": "We’re nearing the end of the year!",
+    "topics": []
+  },
+  {
+    "id": "636f03b8026dc597",
+    "title": "The Homework: December 7, 2026",
+    "url": "https://cayimby.org/news-events/homework-newsletter/the-homework-december-7-2026/",
+    "author": "California YIMBY",
+    "source": "California YIMBY",
+    "published": "2026-12-07T16:42:00.000Z",
+    "excerpt": "California YIMBY-endorsed Chris Kluwe's Assembly District 72 win; new research on why city housing plans aren’t doing enough to cut climate pollution; how three words in state law decide which land get state housing incentives… and more The post The Homework: December 7, 2026…",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "6ba5d35c9ace905c",
+    "title": "Reminder: Help us help people",
+    "url": "https://www.slowboring.com/p/reminder-help-us-help-people",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-07T16:02:03.000Z",
+    "excerpt": "Join us in helping GiveDirectly deliver cash fast to those in need",
+    "topics": []
+  },
+  {
     "id": "e421fa2b9c600e16",
     "title": "How fast can a rich country grow?",
     "url": "https://mattsclancy.substack.com/p/how-fast-can-a-rich-country-grow",
@@ -1031,6 +1102,16 @@
     "topics": []
   },
   {
+    "id": "43b4653c1b6ee6cb",
+    "title": "Weekly Links, 11/27/2026",
+    "url": "https://kk.org/thetechnium/weekly-links-11-27-2026/",
+    "author": "claudia",
+    "source": "The Technium",
+    "published": "2026-11-27T17:00:00.000Z",
+    "excerpt": "Your highest point of leverage is to create a new field. Here’s what we know about how to. A great tutorial by @davidtlang The Art of Field Building by David Lang",
+    "topics": []
+  },
+  {
     "id": "ec4e1a4be053a10a",
     "title": "The Invention Algorithm",
     "url": "https://www.construction-physics.com/p/the-invention-algorithm",
@@ -1393,16 +1474,6 @@
     "topics": [
       "science-innovation"
     ]
-  },
-  {
-    "id": "43b4653c1b6ee6cb",
-    "title": "Weekly Links, 11/27/2026",
-    "url": "https://kk.org/thetechnium/weekly-links-11-27-2026/",
-    "author": "claudia",
-    "source": "The Technium",
-    "published": "2026-11-20T17:00:00.000Z",
-    "excerpt": "Your highest point of leverage is to create a new field. Here’s what we know about how to. A great tutorial by @davidtlang The Art of Field Building by David Lang",
-    "topics": []
   },
   {
     "id": "9aaca212dd03589f",
@@ -5375,75 +5446,5 @@
     "published": "2026-08-06T16:50:26.000Z",
     "excerpt": "Also, still seeking a Head of Content and a Program Manager",
     "topics": []
-  },
-  {
-    "id": "56694272bc5718ea",
-    "title": "New Interview of Me on “War on Cars” Podcast",
-    "url": "https://humantransit.org/2026/08/new-interview-of-me-on-war-on-cars-podcast.html",
-    "author": "Jarrett",
-    "source": "Human Transit",
-    "published": "2026-08-05T20:30:18.000Z",
-    "excerpt": "The post New Interview of Me on “War on Cars” Podcast appeared first on Human Transit.",
-    "topics": [
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "72ab74397d40019f",
-    "title": "Virginia Postrel on everyday ambition, everyday abundance",
-    "url": "https://brinklindsey.substack.com/p/virginia-postrel-on-everyday-ambition",
-    "author": "Brink Lindsey",
-    "source": "Brink Lindsey",
-    "person": "brink-lindsey",
-    "published": "2026-08-05T07:55:31.000Z",
-    "excerpt": "Virginia Postrel has made a career out of seeing the extraordinary in the everyday — from the growing importance of “look and feel” in the products we buy, to the power of glamour to arouse our sense of longing, to tracing the history of humanity through its production and use…",
-    "topics": []
-  },
-  {
-    "id": "71ba722567a05260",
-    "title": "The Greatest Procurement Fiascos of All",
-    "url": "https://infrastory.substack.com/p/the-greatest-procurement-fiascos",
-    "author": "Jonathan English",
-    "source": "Infrastory",
-    "published": "2026-08-04T21:22:52.000Z",
-    "excerpt": "If you think infrastructure has troubles, take a look at the military.",
-    "topics": [
-      "state-capacity",
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "d6904de63b8b3e42",
-    "title": "Did the FCC Just Ban Foreign Robots?",
-    "url": "https://policygradients.thefai.org/p/did-the-fcc-just-ban-foreign-robots",
-    "author": "Emerson Alden",
-    "source": "Policy Gradients",
-    "published": "2026-08-03T19:51:37.000Z",
-    "excerpt": "In celebration of the most consequential event in robotics policy to date.",
-    "topics": []
-  },
-  {
-    "id": "c4e0dbc7f17f7db2",
-    "title": "That Viral Photo of San Francisco NIMBYs Shows How Housing Is Winning",
-    "url": "https://inpractice.yimbyaction.org/p/that-viral-photo-of-san-francisco",
-    "author": "Laura Foote",
-    "source": "YIMBY In Practice",
-    "published": "2026-07-31T23:30:22.000Z",
-    "excerpt": "Hot take: The opposition to the Marina Safeway project shows everything that is right about housing in San Francisco.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "ad036589dcd73fdc",
-    "title": "IFP Update: July 2026",
-    "url": "https://instituteforprogress.substack.com/p/ifp-update-july-2026",
-    "author": "IFP",
-    "source": "Institute for Progress",
-    "published": "2026-07-31T10:04:01.000Z",
-    "excerpt": "We saw a major housing policy milestone in July: the 21st Century ROAD to Housing Act became law.",
-    "topics": [
-      "housing-zoning"
-    ]
   }
 ]
