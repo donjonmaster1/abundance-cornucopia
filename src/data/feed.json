@@ -1,15 +1,58 @@
 [
   {
+    "id": "4af561fdf3f5689e",
+    "title": "America needs safe subways",
+    "url": "https://www.noahpinion.blog/p/america-needs-safe-subways",
+    "author": "Noah Smith",
+    "source": "Noahpinion",
+    "published": "2026-12-09T00:36:57.000Z",
+    "excerpt": "It’s not about race, it’s about public spaces that work for everyone.",
+    "topics": [
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
+    "id": "b6db4de5e28df750",
+    "title": "Democrats should embrace a two-track approach",
+    "url": "https://www.wordsinsearchlight.org/p/democrats-should-embrace-a-two-track",
+    "author": "Will Raderman",
+    "source": "Searchlight Institute",
+    "published": "2026-12-08T23:05:08.000Z",
+    "excerpt": "Don’t just pass symbolic legislation; show voters you can actually deliver",
+    "topics": []
+  },
+  {
+    "id": "ec9d888e5a42d1fa",
+    "title": "Tuesday discussion post",
+    "url": "https://www.slowboring.com/p/tuesday-discussion-post-a2a",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-08T23:01:35.000Z",
+    "excerpt": "Who’s going to run in 2028?",
+    "topics": []
+  },
+  {
+    "id": "45ea5cf0855d7d14",
+    "title": "yes, NY and SF are still growing (sort of)",
+    "url": "https://marketurbanism.com/2026/12/08/yes-ny-and-sf-are-still-growing-sort-of/",
+    "author": "Michael Lewyn",
+    "source": "Market Urbanism",
+    "published": "2026-12-08T19:42:02.000Z",
+    "excerpt": "Every so often I see a post saying something like: “New York City lost population and yet rents went up after COVID. Doesn’t that show that something other than the law of supply and demand affects rents, or that no housing shortage exists?” This argument has one flaw that…",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
     "id": "513ea5c7f23ff32c",
     "title": "What Makes Upward Mobility Possible | Podcast Highlights",
     "url": "https://humanprogress.org/what-makes-upward-mobility-possible-podcast-highlights/",
     "author": "Saul Zimet",
     "source": "HumanProgress",
     "published": "2026-12-08T17:36:32.000Z",
-    "excerpt": "Joining me on the Human Progress Podcast today is Justin Callais. He is chief economist at the Archbridge Institute and co-editor of Profectus magazine. He has a Substack on economic prosperity called Debunking Degrowth and a podcast called From Ideas to Innovation. Before…",
-    "topics": [
-      "science-innovation"
-    ]
+    "excerpt": "Listen to the podcast or read the full transcript here. Joining me on the Human Progress Podcast today is Justin Callais. He is chief economist at the Archbridge Institute and co-editor of Profectus magazine. He has a Substack on economic prosperity called Debunking Degrowth…",
+    "topics": []
   },
   {
     "id": "81fce800c2ad9f31",
@@ -5392,54 +5435,6 @@
     "excerpt": "Actually politicians should run on cheaper homes, energy, health care, and child care.",
     "topics": [
       "energy-transmission"
-    ]
-  },
-  {
-    "id": "0a5b0abadd55dc7e",
-    "title": "Checking in on Outcomes Reviews",
-    "url": "https://www.eatingpolicy.com/p/checking-in-on-outcomes-reviews",
-    "author": "Jennifer Pahlka",
-    "source": "Eating Policy",
-    "person": "jennifer-pahlka",
-    "published": "2026-08-20T10:51:48.000Z",
-    "excerpt": "New findings in California’s experiment in shifting incentives for legislators, and I find out about program I really should have known about.",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "2e3927dbeee426c5",
-    "title": "Thinking about other industries like we think about data centers shows how impoverished the debate is",
-    "url": "https://blog.andymasley.com/p/other-large-industries-show-how-impoverished",
-    "author": "Andy Masley",
-    "source": "Andy Masley",
-    "published": "2026-08-18T19:33:50.000Z",
-    "excerpt": "Clumsy, arbitrary environmental ideas ignore the incredible complexity of the systems modern society depends on",
-    "topics": []
-  },
-  {
-    "id": "b7e2519d88e3ed06",
-    "title": "Zohran Mamdani v. Daniel Lurie",
-    "url": "https://inpractice.yimbyaction.org/p/zohran-mamdani-v-daniel-lurie",
-    "author": "Scott Alan Lucas",
-    "source": "YIMBY In Practice",
-    "published": "2026-08-18T12:48:34.000Z",
-    "excerpt": "Who's Better on Housing?",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "4b4b0f358b10ce51",
-    "title": "The zoning tax",
-    "url": "https://www.buildingabundance.ca/p/the-zoning-tax",
-    "author": "Michael Wiebe",
-    "source": "Building Abundance",
-    "published": "2026-08-17T23:04:33.000Z",
-    "excerpt": "How to detect zoning constraints in the wild",
-    "topics": [
-      "housing-zoning",
-      "transit-infrastructure-costs"
     ]
   }
 ]
