@@ -1,5 +1,51 @@
 [
   {
+    "id": "4959a2057a1af335",
+    "title": "Wednesday assorted links",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html",
+    "author": "Tyler Cowen",
+    "source": "Marginal Revolution",
+    "person": "tyler-cowen",
+    "published": "2026-12-09T16:55:56.000Z",
+    "excerpt": "1. On different corporate tax regimes. Jokey. 2. MIE: “Zhang Fei and Guan Yu, a capybara and a pony, both named after historical Chinese warlords, were recently available to rent for $75 and $120 per hour in Shenzhen.” (NYT) 3. Using AI at the thrift store to spot books. 4. The…",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "934acb0e62e06feb",
+    "title": "How Legal Reformers Broke America",
+    "url": "https://www.statecraft.pub/p/how-legal-reformers-broke-america",
+    "author": "Santi Ruiz",
+    "source": "Statecraft",
+    "person": "santi-ruiz",
+    "published": "2026-12-09T12:00:43.000Z",
+    "excerpt": "My guest sets the record for most all-time Statecraft appearances",
+    "topics": [
+      "state-capacity"
+    ]
+  },
+  {
+    "id": "25e3bca5fde98a45",
+    "title": "The good news on health care costs",
+    "url": "https://www.slowboring.com/p/the-good-news-on-health-care-costs",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-09T11:01:57.000Z",
+    "excerpt": "Technology has finally started saving us money.",
+    "topics": []
+  },
+  {
+    "id": "46c0b34d4033d811",
+    "title": "The tragedy of Emmanuel Macron",
+    "url": "https://worksinprogress.co/issue/the-tragedy-of-emmanuel-macron/",
+    "source": "Works in Progress",
+    "published": "2026-12-09T10:39:18.000Z",
+    "excerpt": "How the man who would end France’s stagnation ensured it.",
+    "topics": []
+  },
+  {
     "id": "4af561fdf3f5689e",
     "title": "America needs safe subways",
     "url": "https://www.noahpinion.blog/p/america-needs-safe-subways",
@@ -5388,53 +5434,6 @@
     "excerpt": "A quick fact check on many of the ideas that have floated around for years.",
     "topics": [
       "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "755382c4b37b4fc8",
-    "title": "Does Portland Still Care about Transit?",
-    "url": "https://humantransit.org/2026/08/does-portland-still-care-about-transit.html",
-    "author": "Jarrett",
-    "source": "Human Transit",
-    "published": "2026-08-23T18:59:37.000Z",
-    "excerpt": "The post Does Portland Still Care about Transit? appeared first on Human Transit.",
-    "topics": [
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "f2588dcb5c78548c",
-    "title": "Weekend short read: Fire is a metaphor, until its not",
-    "url": "https://www.eatingpolicy.com/p/weekend-short-read-fire-is-a-metaphor",
-    "author": "Jennifer Pahlka",
-    "source": "Eating Policy",
-    "person": "jennifer-pahlka",
-    "published": "2026-08-22T11:14:53.000Z",
-    "excerpt": "Prescribed burns and unprescribed ones, and what it means to me to be where I am",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "b158714ab33f0246",
-    "title": "AIs are companies, my friend",
-    "url": "https://www.strangeloopcanon.com/p/ais-are-companies-my-friend",
-    "author": "Rohit Krishnan",
-    "source": "Strange Loop Canon",
-    "published": "2026-08-21T17:44:26.000Z",
-    "excerpt": "on the need for liberalism for AI",
-    "topics": []
-  },
-  {
-    "id": "90998a089ea4d936",
-    "title": "In Defense of the Politics of Abundance",
-    "url": "https://theabundantfuture.substack.com/p/in-defense-of-the-politics-of-abundance",
-    "author": "Brianna Johnson",
-    "source": "The Abundant Future",
-    "published": "2026-08-21T15:31:31.000Z",
-    "excerpt": "Actually politicians should run on cheaper homes, energy, health care, and child care.",
-    "topics": [
-      "energy-transmission"
     ]
   }
 ]
