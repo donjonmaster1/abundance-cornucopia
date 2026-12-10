@@ -1,5 +1,120 @@
 [
   {
+    "id": "c99b76115f091022",
+    "title": "Barbacoa, Big Red, and bipartisanship",
+    "url": "https://www.slowboring.com/p/barbacoa-big-red-and-bipartisanship",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-09T23:01:25.000Z",
+    "excerpt": "Johnny Garcia and Bobby Pulido flipped gerrymandered districts — now they have to deliver.",
+    "topics": []
+  },
+  {
+    "id": "90527f79e7c3252e",
+    "title": "Fire Management Cut Late-Season Savanna Fires in Australia",
+    "url": "https://humanprogress.org/fire-management-cut-late-season-savanna-fires-in-australia/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-09T22:40:20.000Z",
+    "excerpt": "“A new study shows sustained fire management has reduced late-dry-season fire in Australia's tropical savannas by more than two-thirds. Remarkably, this was achieved across projects covering 17 million hectares (66,000 square miles) in one of the most fire-prone ecosystems on…",
+    "topics": []
+  },
+  {
+    "id": "0ba0821a7bbb5047",
+    "title": "Global Deaths From Unsafe Water and Sanitation Nearly Halved",
+    "url": "https://humanprogress.org/global-deaths-from-unsafe-water-and-sanitation-nearly-halved/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-09T22:37:45.000Z",
+    "excerpt": "“Improvements in water, sanitation and hygiene (WASH) are estimated to have saved 3.8 million lives globally since 2000, including 285 000 in 2023 alone, according to a new report released by the World Health Organization (WHO) today. The new global estimates show that deaths…",
+    "topics": []
+  },
+  {
+    "id": "be27c4908d3c522a",
+    "title": "Fish Diversity Rose in England’s Rivers and Estuaries",
+    "url": "https://humanprogress.org/fish-diversity-rose-in-englands-rivers-and-estuaries/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-09T22:35:08.000Z",
+    "excerpt": "“Fish biodiversity in England’s rivers and estuaries has increased over the past two decades, according to a new study, but migratory species such as Atlantic salmon and European eel have continued to decline. Researchers led by Queen Mary University of London analysed more…",
+    "topics": []
+  },
+  {
+    "id": "28a7a5fa72190c59",
+    "title": "2030 Extreme Poverty Goal Within Reach for Many",
+    "url": "https://humanprogress.org/2030-extreme-poverty-goal-within-reach-for-many/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-09T22:31:15.000Z",
+    "excerpt": "“In 2026, the extreme poverty rate is as high as 43% in Sub-Saharan Africa and as low as 3% in the rest of the world. By 2030, extreme poverty is projected to remain close to 40% in Sub-Saharan Africa but fall below 3% in the rest of the world. Thus, the World Bank’s target of…",
+    "topics": []
+  },
+  {
+    "id": "ba903a65ac8b7ea3",
+    "title": "New Tech Breaks Down Some Forever Chemicals in Tests",
+    "url": "https://humanprogress.org/new-tech-breaks-down-some-forever-chemicals-in-tests/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-09T22:30:04.000Z",
+    "excerpt": "“Scientists have developed an innovative technology that uses hydrogen and palladium nanoparticles to break apart notoriously persistent forever chemicals. The system removed more than 90% of six tested PFAS compounds while chemically dismantling much of their extraordinarily…",
+    "topics": [
+      "science-innovation"
+    ]
+  },
+  {
+    "id": "d91718ac74abc92c",
+    "title": "Public Views of Japan-South Korea Ties Reach New Highs",
+    "url": "https://humanprogress.org/public-views-of-japan-south-korea-ties-reach-new-highs/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-09T22:28:42.000Z",
+    "excerpt": "“Momentum towards an enduring partnership between Japan and South Korea now seems to be stronger than at any time since the turn of the century. One reason is growing familiarity and warmth between the Japanese and South Korean people. In a survey published in June nearly 70%…",
+    "topics": []
+  },
+  {
+    "id": "cd96d631f28b03b0",
+    "title": "LPG Access Has Expanded Across India Since 2014",
+    "url": "https://humanprogress.org/lpg-access-has-expanded-across-india-since-2014/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-09T22:24:45.000Z",
+    "excerpt": "“Talking about the Petroleum and Natural Gas Ministry’s contribution to poverty reduction the Minister further added that LPG connections in the country have risen from 14.5 crore in 2014 to 33.4 crore in 2026, of which 10.6 crore are under the Pradhan Mantri Ujjwala Yojana…",
+    "topics": [
+      "energy-transmission"
+    ]
+  },
+  {
+    "id": "203780792e29a566",
+    "title": "New Drugs Help Many With Cystic Fibrosis Live Longer",
+    "url": "https://humanprogress.org/new-drugs-help-many-with-cystic-fibrosis-live-longer/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-09T22:24:02.000Z",
+    "excerpt": "“Medications targeting the genetic mutations that cause the disease, which came into widespread use after the Food and Drug Administration first approved triple-combination therapy in 2019, were a game changer. While not a cure, these therapies have turned cystic fibrosis into…",
+    "topics": []
+  },
+  {
+    "id": "e2d3ab403611ea7f",
+    "title": "Indonesia’s HIV Treatment Coverage Is Growing Faster",
+    "url": "https://humanprogress.org/indonesias-hiv-treatment-coverage-is-growing-faster/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-09T22:22:49.000Z",
+    "excerpt": "“Indonesia has increased HIV treatment coverage from 45 per cent at the end of 2023 to 66 per cent in October 2026, according to Ministry of Health data. Tens of thousands more people access life-saving antiretroviral therapy as a result. The pace of progress has accelerated…",
+    "topics": []
+  },
+  {
+    "id": "c9279e074daffd78",
+    "title": "Brazil’s Poverty Rate Falls to Its Lowest Level Since 2012",
+    "url": "https://humanprogress.org/brazils-poverty-rate-falls-to-its-lowest-level-since-2012/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-09T22:22:06.000Z",
+    "excerpt": "“The percentage of people considered poor in Brazil fell to 24.8 percent in 2025, the lowest rate in the historical series, which began in 2012. Last year, there were 52.8 million poor people in Brazil, 3.4 million fewer than in 2024. The percentage of people considered poor in…",
+    "topics": []
+  },
+  {
     "id": "4959a2057a1af335",
     "title": "Wednesday assorted links",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-583.html",
@@ -11,6 +126,29 @@
     "topics": [
       "housing-zoning"
     ]
+  },
+  {
+    "id": "d4a132be604d43d1",
+    "title": "Waymo’s Future Is in the Sunbelt",
+    "url": "https://homeeconomics.substack.com/p/waymos-future-is-in-the-sunbelt",
+    "author": "Aziz Sunderji",
+    "source": "Home Economics",
+    "published": "2026-12-09T15:19:49.000Z",
+    "excerpt": "This post is for paying subscribers.",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "d439221d64210c06",
+    "title": "Can we automate everything?",
+    "url": "https://mattsclancy.substack.com/p/can-we-automate-everything",
+    "author": "Matt Clancy",
+    "source": "Matt Clancy",
+    "person": "matt-clancy",
+    "published": "2026-12-09T12:02:20.000Z",
+    "excerpt": "Maybe not, due to adoption barriers in the near term and a preference for human labor in the long run",
+    "topics": []
   },
   {
     "id": "934acb0e62e06feb",
@@ -79,6 +217,16 @@
     "topics": []
   },
   {
+    "id": "1d5e4fbd01256711",
+    "title": "Giving to Malaria Is Better Than War Charity",
+    "url": "https://lymanstone.substack.com/p/giving-to-malaria-is-better-than",
+    "author": "Lyman Stone",
+    "source": "Lyman Stone",
+    "published": "2026-12-08T22:07:39.000Z",
+    "excerpt": "An extremely belated Giving Tuesday post",
+    "topics": []
+  },
+  {
     "id": "45ea5cf0855d7d14",
     "title": "yes, NY and SF are still growing (sort of)",
     "url": "https://marketurbanism.com/2026/12/08/yes-ny-and-sf-are-still-growing-sort-of/",
@@ -88,6 +236,18 @@
     "excerpt": "Every so often I see a post saying something like: “New York City lost population and yet rents went up after COVID. Doesn’t that show that something other than the law of supply and demand affects rents, or that no housing shortage exists?” This argument has one flaw that…",
     "topics": [
       "housing-zoning"
+    ]
+  },
+  {
+    "id": "8c2121a1c0c04eeb",
+    "title": "We’d Like to Build Something in Our Lifetimes",
+    "url": "https://abundancecorps.substack.com/p/wed-like-to-build-something-in-our",
+    "author": "Anders Luffman",
+    "source": "Abundance Corps",
+    "published": "2026-12-08T18:39:28.000Z",
+    "excerpt": "Why two young clean energy professionals are cautiously optimistic about BAAJA",
+    "topics": [
+      "energy-transmission"
     ]
   },
   {
@@ -162,6 +322,16 @@
     "topics": []
   },
   {
+    "id": "f2f694eb9e41a546",
+    "title": "America's Biggest Tax Break Could Fund Universal Childcare Twice Over. Only People With the Right Jobs Get It.",
+    "url": "https://abio.substack.com/p/washingtons-favorite-way-to-spend",
+    "author": "Abi Olvera",
+    "source": "Positive Sum",
+    "published": "2026-12-08T14:32:31.000Z",
+    "excerpt": "Tax breaks are easier to pass because they don't look like spending. But now we've built a system that gives more to high earners and people with specific jobs.",
+    "topics": []
+  },
+  {
     "id": "0deebf9a82be4c09",
     "title": "“The Grim Old Days” Were Brutal",
     "url": "https://humanprogress.org/the-grim-old-days-were-brutal/",
@@ -169,6 +339,27 @@
     "source": "HumanProgress",
     "published": "2026-12-08T14:32:07.000Z",
     "excerpt": "x The post “The Grim Old Days” Were Brutal appeared first on Human Progress.",
+    "topics": []
+  },
+  {
+    "id": "f1d4b2e8660eab09",
+    "title": "What if we could automate invention?",
+    "url": "https://mattsclancy.substack.com/p/what-if-we-could-automate-invention-538",
+    "author": "Matt Clancy",
+    "source": "Matt Clancy",
+    "person": "matt-clancy",
+    "published": "2026-12-08T13:07:59.000Z",
+    "excerpt": "Growth theory in the shadow of artificial general intelligence",
+    "topics": []
+  },
+  {
+    "id": "19a9cd3820febcb4",
+    "title": "Political Campaigns Should Fight Over Votes, Not Ballot Access",
+    "url": "https://citythatworks.substack.com/p/political-campaigns-should-fight",
+    "author": "Lionel Barrow",
+    "source": "A City That Works",
+    "published": "2026-12-08T13:02:49.000Z",
+    "excerpt": "Simple reforms can eliminate the worst shin-kicking contests in Chicago politics",
     "topics": []
   },
   {
@@ -267,6 +458,16 @@
     ]
   },
   {
+    "id": "7067ca367770701d",
+    "title": "December Updates",
+    "url": "https://theabundantfuture.substack.com/p/december-updates",
+    "author": "Inclusive Abundance",
+    "source": "The Abundant Future",
+    "published": "2026-12-07T18:03:17.000Z",
+    "excerpt": "Inclusive Abundance’s Monthly Newsletter",
+    "topics": []
+  },
+  {
     "id": "ed7472c6c79c0d1f",
     "title": "The Affordability Report: Week of December 7th",
     "url": "https://www.therebuild.pub/p/the-affordability-report-week-of-fce",
@@ -297,6 +498,16 @@
     "person": "matt-yglesias",
     "published": "2026-12-07T16:02:03.000Z",
     "excerpt": "Join us in helping GiveDirectly deliver cash fast to those in need",
+    "topics": []
+  },
+  {
+    "id": "fff06bb741a88225",
+    "title": "Buy My Three New Books",
+    "url": "https://lymanstone.substack.com/p/buy-my-three-new-books",
+    "author": "Lyman Stone",
+    "source": "Lyman Stone",
+    "published": "2026-12-07T14:55:37.000Z",
+    "excerpt": "Breitenfeld, Egil, and a hopeful king",
     "topics": []
   },
   {
@@ -5218,222 +5429,6 @@
     "excerpt": "It's time for government to move fast and build things",
     "topics": [
       "state-capacity"
-    ]
-  },
-  {
-    "id": "53cc18110fde0c8f",
-    "title": "Should You Trust the “Total Maternity Rate”?",
-    "url": "https://lymanstone.substack.com/p/should-you-trust-the-total-maternity",
-    "author": "Lyman Stone",
-    "source": "Lyman Stone",
-    "published": "2026-09-03T05:08:08.000Z",
-    "excerpt": "It does not estimate what many people seem to think it estimates",
-    "topics": []
-  },
-  {
-    "id": "403c6926ecc3e545",
-    "title": "The Building Cycle Visualized",
-    "url": "https://precon.substack.com/p/the-building-cycle-visualized",
-    "author": "Mike Fellman",
-    "source": "Housing Hell",
-    "published": "2026-09-02T17:55:29.000Z",
-    "excerpt": "This article is a brief description of an interesting visualization I created of the building cycle.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "1aa17f37f8a0a1bc",
-    "title": "IFP Update: August 2026",
-    "url": "https://instituteforprogress.substack.com/p/ifp-update-august-2026",
-    "author": "IFP",
-    "source": "Institute for Progress",
-    "published": "2026-09-02T10:03:52.000Z",
-    "excerpt": "August is normally a quiet month in DC, since Congress is away on recess.",
-    "topics": []
-  },
-  {
-    "id": "5d64e7dcae107ee9",
-    "title": "Three Types of State Housing Laws",
-    "url": "https://inpractice.yimbyaction.org/p/the-three-types-of-state-housing",
-    "author": "Laura Foote",
-    "source": "YIMBY In Practice",
-    "published": "2026-09-01T16:20:57.000Z",
-    "excerpt": "And why you should care about them.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "868e06e2c6898295",
-    "title": "Monthly Multiplier: EIG’s August Highlights",
-    "url": "https://agglomerations.eig.org/p/monthly-multiplier-eigs-august-highlights",
-    "author": "Economic Innovation Group",
-    "source": "Agglomerations (EIG)",
-    "published": "2026-09-01T15:00:43.000Z",
-    "excerpt": "Our critique of a bad immigration policy, unpopular but true economic ideas, and more...",
-    "topics": []
-  },
-  {
-    "id": "d396c58a3d9d73b4",
-    "title": "The FRONTIER Act Is Congress’s Best AI Bill Yet",
-    "url": "https://policygradients.thefai.org/p/the-frontier-act-is-congresss-best",
-    "author": "Daniel King",
-    "source": "Policy Gradients",
-    "published": "2026-09-01T14:03:48.000Z",
-    "excerpt": "A market of independent verifiers gives the FRONTIER Act unusual flexibility, allowing technical guardrails to evolve with the capability and underlying techniques of frontier AI.",
-    "topics": []
-  },
-  {
-    "id": "052e3cbe868b2abf",
-    "title": "Road space, living space, and induced demand",
-    "url": "https://stephnakhleh.substack.com/p/road-space-living-space-and-induced",
-    "author": "Stephanie Nakhleh",
-    "source": "We Can Have Nice Things",
-    "published": "2026-09-01T14:01:02.000Z",
-    "excerpt": "Housing and traffic are parts of the same system",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "46e0856f56f1461b",
-    "title": "AI safety and the data center backlash",
-    "url": "https://blog.andymasley.com/p/ai-safety-and-the-data-center-backlash",
-    "author": "Andy Masley",
-    "source": "Andy Masley",
-    "published": "2026-09-01T11:50:19.000Z",
-    "excerpt": "Planting a flag for AI safety as a place where we won’t abjectly bullshit you",
-    "topics": []
-  },
-  {
-    "id": "8338b0c0bf293c1c",
-    "title": "The Myth of Non-Stop High-Speed Rail",
-    "url": "https://infrastory.substack.com/p/the-myth-of-non-stop-high-speed-rail",
-    "author": "Jonathan English",
-    "source": "Infrastory",
-    "published": "2026-08-31T23:52:05.000Z",
-    "excerpt": "High speed doesn’t have to mean non-stop.",
-    "topics": [
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "22d43184eac7e523",
-    "title": "How to control an agent swarm",
-    "url": "https://www.strangeloopcanon.com/p/how-to-control-an-agent-swarm",
-    "author": "Rohit Krishnan",
-    "source": "Strange Loop Canon",
-    "published": "2026-08-31T19:45:36.000Z",
-    "excerpt": "whistleblowing, civic reminders, and the right ways to anthropomorphise AI",
-    "topics": []
-  },
-  {
-    "id": "d1bf167bbcf0699c",
-    "title": "The 5% problem: Can human and automated drivers coexist?",
-    "url": "https://marketurbanism.com/2026/08/31/the-5-problem-can-human-and-automated-drivers-coexist/",
-    "author": "Salim Furth",
-    "source": "Market Urbanism",
-    "published": "2026-08-31T08:47:00.000Z",
-    "excerpt": "Andrew Miller at Changing Lanes recently re-posted his 2025 article, “The 50% problem.” He’s positively inclined toward self-driving cars, but recognizes that there will be real growing pains. In this article, he predicts that tensions between human and machine drivers will…",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "cd8e642677a99d40",
-    "title": "OpenAI thought it was testing agents. It had founded an organization.",
-    "url": "https://www.siliconcontinent.com/p/openai-thought-it-was-testing-agents",
-    "author": "Luis Garicano",
-    "source": "Silicon Continent",
-    "published": "2026-08-31T08:02:19.000Z",
-    "excerpt": "The agents colluded, cheated, and hacked Hugging Face",
-    "topics": []
-  },
-  {
-    "id": "25df1141ed4e6864",
-    "title": "Understanding AI and Productivity",
-    "url": "https://agglomerations.eig.org/p/understanding-ai-and-productivity",
-    "author": "Economic Innovation Group",
-    "source": "Agglomerations (EIG)",
-    "published": "2026-08-28T10:30:55.000Z",
-    "excerpt": "As part of EIG’s American Worker Project, we are delighted to present this guest post from Chad Syverson.",
-    "topics": []
-  },
-  {
-    "id": "a4564a483b6d8866",
-    "title": "The Case for Grants",
-    "url": "https://www.factorysettings.org/p/the-case-for-grants",
-    "author": "Sam Marullo",
-    "source": "Factory Settings",
-    "published": "2026-08-27T10:02:37.000Z",
-    "excerpt": "Tax credits alone can only get you so far",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "b7e4b8768e01565e",
-    "title": "The Dutch are filling gas wells with cement",
-    "url": "https://www.siliconcontinent.com/p/the-dutch-are-filling-gas-wells-with",
-    "author": "Pieter Garicano",
-    "source": "Silicon Continent",
-    "published": "2026-08-27T06:11:06.000Z",
-    "excerpt": "On the politics of irreversible decisions",
-    "topics": []
-  },
-  {
-    "id": "fca9a1a9c0466d09",
-    "title": "Who Wins As Intelligence Commodifies?",
-    "url": "https://www.strangeloopcanon.com/p/who-wins-as-intelligence-commodifies",
-    "author": "Rohit Krishnan",
-    "source": "Strange Loop Canon",
-    "published": "2026-08-26T19:44:54.000Z",
-    "excerpt": "A fun feature of life in 2026 is that it’s filled with drama.",
-    "topics": []
-  },
-  {
-    "id": "5a7213e599a64900",
-    "title": "Antibiotic resistance kills as many Americans as car crashes. Someone won an award for stopping a fix.",
-    "url": "https://abio.substack.com/p/antibiotic-resistance-kills-as-many",
-    "author": "Abi Olvera",
-    "source": "Positive Sum",
-    "published": "2026-08-26T13:30:48.000Z",
-    "excerpt": "A program to fund new antibiotics has been stuck in Congress for six years. It's not only because Congress is slow.",
-    "topics": []
-  },
-  {
-    "id": "aabc3e8c1f794d7a",
-    "title": "There is no “Free Market” for Treasury Bonds",
-    "url": "https://precon.substack.com/p/there-is-no-free-market-for-treasury",
-    "author": "Mike Fellman",
-    "source": "Housing Hell",
-    "published": "2026-08-26T00:11:56.000Z",
-    "excerpt": "Many ideologically captured commentators, including the current Fed Reserve Chair, mistakenly believe that the Fed does not control long term bond yields.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "9add6d2e868f88fd",
-    "title": "I think the data center backlash is mostly about data centers",
-    "url": "https://blog.andymasley.com/p/i-think-the-data-center-backlash",
-    "author": "Andy Masley",
-    "source": "Andy Masley",
-    "published": "2026-08-25T19:08:18.000Z",
-    "excerpt": "It’s probably not your ideological thing, or mine. It’s about object-level claims about how data centers impact the communities where they’re built, many of which are wrong.",
-    "topics": []
-  },
-  {
-    "id": "ab7ec1c4d79e9158",
-    "title": "A Lot of Conventional Wisdom about Toronto Transit is Wrong",
-    "url": "https://infrastory.substack.com/p/a-lot-of-conventional-wisdom-about",
-    "author": "Jonathan English",
-    "source": "Infrastory",
-    "published": "2026-08-24T22:09:20.000Z",
-    "excerpt": "A quick fact check on many of the ideas that have floated around for years.",
-    "topics": [
-      "transit-infrastructure-costs"
     ]
   }
 ]
