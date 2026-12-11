@@ -1,5 +1,232 @@
 [
   {
+    "id": "2692e0995b78af9d",
+    "title": "Thursday discussion post",
+    "url": "https://www.slowboring.com/p/thursday-discussion-post-e46",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-10T23:01:24.000Z",
+    "excerpt": "Toxic abundance bros (Obama)",
+    "topics": []
+  },
+  {
+    "id": "7f1b7ede76e38d6c",
+    "title": "Sei Whales Show Signs of Recovery",
+    "url": "https://humanprogress.org/sei-whales-show-signs-of-recovery/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-10T20:56:21.000Z",
+    "excerpt": "“The sei whale, one of the world’s largest cetaceans, is showing signs of recovery after gaining international protection, according to today’s update of The IUCN Red List of Threatened Species. In another conservation success, the status of the Arabian oryx, once extinct in…",
+    "topics": []
+  },
+  {
+    "id": "7e8ea6b157019c07",
+    "title": "Sequencing Found Clues in Many Children’s Solid Tumors",
+    "url": "https://humanprogress.org/sequencing-found-clues-in-many-childrens-solid-tumors/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-10T20:52:51.000Z",
+    "excerpt": "“Large-scale genomic analyses can provide valuable information to complement other diagnostic methods in childhood cancer. In a nationwide Swedish study of solid tumours in children, the analyses provided additional clinically relevant information in more than half of the…",
+    "topics": []
+  },
+  {
+    "id": "110ad522509cbd1b",
+    "title": "Universal School Choice Programs Rise to 24",
+    "url": "https://humanprogress.org/universal-school-choice-programs-rise-to-24/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-10T18:48:28.000Z",
+    "excerpt": "“State universal choice programs have expanded rapidly, from the first program in 2021 to 24 in 2026. These programs use public funds for private school tuition or other educational expenses. They are ‘universal’ because all or nearly all K-12 students in the state can…",
+    "topics": []
+  },
+  {
+    "id": "a8b17002d6a7821d",
+    "title": "D.C. Must Act Now to Drive Down Domestic Violence",
+    "url": "https://capitalcommonsense.com/p/dc-must-act-now-to-drive-down-domestic",
+    "source": "Capital Commonsense",
+    "published": "2026-12-10T18:30:45.000Z",
+    "excerpt": "By: Ward 2 Councilmember Brooke Pinto",
+    "topics": []
+  },
+  {
+    "id": "6ee1de0b1ddde921",
+    "title": "UK and Switzerland Sign Deal to Expand UK Services Trade",
+    "url": "https://humanprogress.org/uk-and-switzerland-sign-deal-to-expand-uk-services-trade/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-10T16:33:11.000Z",
+    "excerpt": "“Prime Minister Andy Burnham hailed a free trade agreement with Switzerland as a “huge step in the right direction” as the deal was signed Monday — four months after it was struck by Keir Starmer’s government. Announced in July, the deal will give British services firms greater…",
+    "topics": []
+  },
+  {
+    "id": "f78c8e7111bd712e",
+    "title": "Average AI Token Costs on OpenRouter Fell Sharply",
+    "url": "https://humanprogress.org/average-ai-token-costs-on-openrouter-fell-sharply/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-10T16:30:49.000Z",
+    "excerpt": "“In the first full week of January 2026, a million paid tokens on OpenRouter cost users an average of $0.88. By the week of November 23, that same million tokens cost $0.14, a drop of 84%. Blended prices hovered between $0.60 and $0.80 through the spring, then broke sharply…",
+    "topics": []
+  },
+  {
+    "id": "e516446c9c806e8c",
+    "title": "Nearly 4 Million Syrians Returned Since Syria’s Transition",
+    "url": "https://humanprogress.org/nearly-4-million-syrians-returned-since-syrias-transition/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-10T16:21:31.000Z",
+    "excerpt": "“Nearly 4 million Syrian refugees and internally displaced people have returned home since the political transition in Syria on 8 December 2024, paving the way to resolve one of the world’s largest and most protracted displacement crises. More than 13 million Syrians were…",
+    "topics": []
+  },
+  {
+    "id": "df92bdb7fc92624a",
+    "title": "Otters Are Now Widespread Across Wales, Survey Finds",
+    "url": "https://humanprogress.org/otters-are-now-widespread-across-wales-survey-finds/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-10T16:03:17.000Z",
+    "excerpt": "“A new survey has found signs of otters at 93% of sites surveyed by highly experienced surveyors across Wales, capping nearly 50 years of monitoring that has charted the species’ recovery and spread across the country. The Otter Survey of Wales, commissioned and coordinated by…",
+    "topics": []
+  },
+  {
+    "id": "986c07f3765482e4",
+    "title": "Microsoft’s Faster, More Accurate Speech Model",
+    "url": "https://humanprogress.org/microsofts-faster-more-accurate-speech-model/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-10T15:58:24.000Z",
+    "excerpt": "“Today we’re releasing MAI Transcribe 2.5. It outperforms MAI Transcribe 2, which is already one of the strongest speech recognition models available, across every dimension. It’s faster, more accurate at both transcription and diarization, supports up to 10,000 keywords, and…",
+    "topics": []
+  },
+  {
+    "id": "7442a006ba0754f5",
+    "title": "Eastern Pacific Leatherbacks Set a Nesting Record in Ecuador",
+    "url": "https://humanprogress.org/eastern-pacific-leatherbacks-set-a-nesting-record-in-ecuador/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-10T15:50:59.000Z",
+    "excerpt": "“A new study found a record-breaking number of eastern Pacific leatherback turtle nests along several beaches in Ecuador during the 2025-2026 nesting season, more than 1,000 miles from their usual nesting grounds in Mexico and Costa Rica. The findings suggest leatherbacks may…",
+    "topics": []
+  },
+  {
+    "id": "635ef5976d257e5b",
+    "title": "US Men’s Testosterone Levels Didn’t Fall by 2023",
+    "url": "https://humanprogress.org/us-mens-testosterone-levels-didnt-fall-by-2023/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-10T15:45:49.000Z",
+    "excerpt": "“Population studies have suggested secular declines in serum testosterone, but whether these declines persisted into recent years is uncertain. To compare serum total testosterone and the prevalence of testosterone < 300 ng/dL among U.S. adult men in 2011–2016 and 2021–2023……",
+    "topics": []
+  },
+  {
+    "id": "f76a0e3cab8a8923",
+    "title": "The Affordability Nice List",
+    "url": "https://www.therebuild.pub/p/the-affordability-nice-list",
+    "author": "Gary Winslett",
+    "source": "The Rebuild",
+    "published": "2026-12-10T14:14:38.000Z",
+    "excerpt": "Who Deserves Some Extra Stocking Stuffers",
+    "topics": []
+  },
+  {
+    "id": "a1844491c0b96f54",
+    "title": "How to make AI work well in poorer countries",
+    "url": "https://newsletter.deenamousa.com/p/how-to-make-ai-work-well-in-poorer",
+    "author": "Deena Mousa",
+    "source": "Under Development",
+    "published": "2026-12-10T13:40:32.000Z",
+    "excerpt": "Lessons from soybeans, spindles, and SIM cards",
+    "topics": []
+  },
+  {
+    "id": "2393bb4e70777fc3",
+    "title": "The Structure of Technological Search",
+    "url": "https://www.construction-physics.com/p/the-structure-of-technological-search",
+    "author": "Brian Potter",
+    "source": "Construction Physics",
+    "published": "2026-12-10T13:01:59.000Z",
+    "excerpt": "In several recent essays, as well as my Progress Conference talk, we’ve considered various angles on what I call “technological search” — looking at the process of creating some new technology as a search problem, a problem that’s efficiently solved by gathering information to…",
+    "topics": []
+  },
+  {
+    "id": "a2fc7f650afcfcfc",
+    "title": "Law Enforcement on Tribal Lands Face Staffing Woes",
+    "url": "https://www.gao.gov/blog/law-enforcement-tribal-lands-face-staffing-woes",
+    "source": "WatchBlog (GAO)",
+    "published": "2026-12-10T13:00:00.000Z",
+    "excerpt": "Violent crime rates in tribal communities are estimated to be more than twice as high as the national average. For years, these communities have faced a shortage of law enforcement—struggling to recruit and retain officers for these jobs. This has...",
+    "topics": [
+      "state-capacity"
+    ]
+  },
+  {
+    "id": "e271995508846e05",
+    "title": "No Need to Worry About “So-so” Automation",
+    "url": "https://agglomerations.eig.org/p/no-need-to-worry-about-so-so-automation",
+    "author": "Adam Ozimek",
+    "source": "Agglomerations (EIG)",
+    "published": "2026-12-10T11:31:14.000Z",
+    "excerpt": "A deep misreading of technological history has emerged as a threat to a better future.",
+    "topics": []
+  },
+  {
+    "id": "50c39fa570df0c5c",
+    "title": "No Need to Worry About “So-so” Automation",
+    "url": "https://eig.org/so-so-automation/",
+    "author": "Reuben Francis",
+    "source": "Economic Innovation Group",
+    "published": "2026-12-10T11:30:31.000Z",
+    "excerpt": "By Adam Ozimek Consider two very different futures: Artificial Intelligence is overhyped as a technology, and the trillions of dollars invested in AI thus represent a giant bubble that will someday pop, potentially dragging the economy into recession. But the nature of the jobs…",
+    "topics": []
+  },
+  {
+    "id": "17eb57c896db2f8b",
+    "title": "Macron greenbelted all of France",
+    "url": "https://www.worksinprogress.news/p/the-green-undoing-of-emmanuel-macron",
+    "author": "Pieter Garicano",
+    "source": "The Works in Progress Newsletter",
+    "published": "2026-12-10T11:11:21.000Z",
+    "excerpt": "How the man who would end France’s stagnation ensured it.",
+    "topics": []
+  },
+  {
+    "id": "709899a68a7c589a",
+    "title": "We won’t make safe cities by “stopping hate”",
+    "url": "https://www.slowboring.com/p/we-wont-make-safe-cities-by-stopping",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-10T11:02:47.000Z",
+    "excerpt": "Mass transit needs normal crime control, not woke platitudes.",
+    "topics": [
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
+    "id": "9f805144b6ab3873",
+    "title": "“The Argument” podcast, ad free: Semiconductors and a sex scandal",
+    "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-semiconductors",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-10T11:02:43.000Z",
+    "excerpt": "Stream this week’s episode without ads and get the transcript and show notes.",
+    "topics": []
+  },
+  {
+    "id": "2d69f8a27925f573",
+    "title": "An Interview with Joshua Bernstein on the Crisis in the District’s Housing Market",
+    "url": "https://capitalcommonsense.com/p/an-interview-with-joshua-bernstein",
+    "author": "Ashley Schapitl",
+    "source": "Capital Commonsense",
+    "published": "2026-12-10T11:02:18.000Z",
+    "excerpt": "Joshua Bernstein serves on the Board of Directors for Bernstein Management Corporation (BMC), Bernstein Development Corporation (BDC) and is Chairman of the Advisory Board for BMC's investment affiliate, BDC Properties LLC (BDCP).",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
     "id": "c99b76115f091022",
     "title": "Barbacoa, Big Red, and bipartisanship",
     "url": "https://www.slowboring.com/p/barbacoa-big-red-and-bipartisanship",
@@ -5189,246 +5416,6 @@
     "excerpt": "Many center-left/centrist abundance types are dismayed by the decline in multifamily construction starts in the Washington DC.",
     "topics": [
       "housing-zoning"
-    ]
-  },
-  {
-    "id": "69f35e46e88de1b4",
-    "title": "Legislators: the money isn’t turning into houses",
-    "url": "https://stephnakhleh.substack.com/p/legislators-the-money-isnt-turning",
-    "author": "Stephanie Nakhleh",
-    "source": "We Can Have Nice Things",
-    "published": "2026-09-15T15:00:51.000Z",
-    "excerpt": "A recap of Thursday’s “From the Roundhouse” panel in Santa Fe, and a preview of the 2027 session",
-    "topics": []
-  },
-  {
-    "id": "f1a81185a4263222",
-    "title": "Liberalism hasn’t failed, but many liberals sure have",
-    "url": "https://brinklindsey.substack.com/p/liberalism-hasnt-failed-but-many",
-    "author": "Brink Lindsey",
-    "source": "Brink Lindsey",
-    "person": "brink-lindsey",
-    "published": "2026-09-15T07:02:17.000Z",
-    "excerpt": "In my most recent podcast, Jonathan Rauch and I discussed the internal division among liberals regarding how to respond to the stern challenges now being mounted from the extremes of right and left.",
-    "topics": []
-  },
-  {
-    "id": "e3539f5dd81a714c",
-    "title": "The Real Transit Map",
-    "url": "https://infrastory.substack.com/p/the-real-transit-map",
-    "author": "Jonathan English",
-    "source": "Infrastory",
-    "published": "2026-09-14T20:54:48.000Z",
-    "excerpt": "Just because a route is on the map doesn’t mean that it’s useful.",
-    "topics": [
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "53ef6e8b70993a2a",
-    "title": "The non-material consequences of growth",
-    "url": "https://mattsclancy.substack.com/p/the-non-material-consequences-of",
-    "author": "Matt Clancy",
-    "source": "Matt Clancy",
-    "person": "matt-clancy",
-    "published": "2026-09-14T11:01:51.000Z",
-    "excerpt": "When growth slows, people rate their system of government more poorly and become a bit more zero sum",
-    "topics": []
-  },
-  {
-    "id": "3930c0f0dd5b5d8a",
-    "title": "Announcing Making Progress",
-    "url": "https://abundancecorps.substack.com/p/announcing-making-progress",
-    "author": "Victoria Ren",
-    "source": "Abundance Corps",
-    "published": "2026-09-11T22:47:50.000Z",
-    "excerpt": "Join us in the Bay Area on October 10-11! Apply by September 16th.",
-    "topics": []
-  },
-  {
-    "id": "c5db68ae7846f2f7",
-    "title": "Goldfish Abundance",
-    "url": "https://galepooley.substack.com/p/goldfish-abundance",
-    "author": "Gale Pooley",
-    "source": "Gale Winds",
-    "published": "2026-09-11T16:01:52.000Z",
-    "excerpt": "187.6 billion crackers annually. That's 22.6 crackers for each person on the planet.",
-    "topics": []
-  },
-  {
-    "id": "587ab85c75cf9332",
-    "title": "How Poor People Buy Cars",
-    "url": "https://abio.substack.com/p/how-poor-people-buy-cars",
-    "author": "Abi Olvera",
-    "source": "Positive Sum",
-    "published": "2026-09-10T13:21:38.000Z",
-    "excerpt": "Elite circles have their own cultural knowledge. So does the bottom 40%. Here's some of mine.",
-    "topics": []
-  },
-  {
-    "id": "0e86f0403c02b072",
-    "title": "How to Build an Authoritarian Regime",
-    "url": "https://www.statecraft.pub/p/how-to-build-an-authoritarian-regime",
-    "author": "Santi Ruiz",
-    "source": "Statecraft",
-    "person": "santi-ruiz",
-    "published": "2026-09-10T11:31:52.000Z",
-    "excerpt": "“We write as if democracy is super common. It’s really not.”",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "eb3b24a41c28f925",
-    "title": "Quality of Life Comes at a Cost",
-    "url": "https://homeeconomics.substack.com/p/quality-of-life-comes-at-a-cost",
-    "author": "Aziz Sunderji",
-    "source": "Home Economics",
-    "published": "2026-09-09T18:10:43.000Z",
-    "excerpt": "The most desirable cities are the least affordable",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "1e4d9f4f3807fb8c",
-    "title": "England’s Model Should Have Been Merseyrail",
-    "url": "https://infrastory.substack.com/p/englands-model-should-have-been-merseyrail",
-    "author": "Jonathan English",
-    "source": "Infrastory",
-    "published": "2026-09-08T16:18:56.000Z",
-    "excerpt": "A wrong turn in the 80s can still be corrected.",
-    "topics": [
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "57821ec64e46d62f",
-    "title": "The Robot Boom Has a Magnet Problem",
-    "url": "https://policygradients.thefai.org/p/the-robot-boom-has-a-magnet-problem",
-    "author": "Emerson Alden",
-    "source": "Policy Gradients",
-    "published": "2026-09-08T14:02:14.000Z",
-    "excerpt": "Humanoid robots will have to outbid electric vehicles for access to rare earth magnets.",
-    "topics": []
-  },
-  {
-    "id": "de2891ccad349738",
-    "title": "September Updates",
-    "url": "https://theabundantfuture.substack.com/p/september-updates",
-    "author": "Inclusive Abundance",
-    "source": "The Abundant Future",
-    "published": "2026-09-08T13:36:23.000Z",
-    "excerpt": "Inclusive Abundance’s Monthly Newsletter",
-    "topics": []
-  },
-  {
-    "id": "ef281e1dac3005b2",
-    "title": "How you can help make ‘Plan Los Alamos’ serious about housing",
-    "url": "https://stephnakhleh.substack.com/p/how-you-can-help-make-plan-los-alamos",
-    "author": "Stephanie Nakhleh",
-    "source": "We Can Have Nice Things",
-    "published": "2026-09-07T14:35:50.000Z",
-    "excerpt": "Send your comments to improve the draft before Wednesday.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "cf2e980c2b8a7184",
-    "title": "Los Alamos police defended license plate cameras to a skeptical room on Aug. 27",
-    "url": "https://stephnakhleh.substack.com/p/los-alamos-police-defended-license",
-    "author": "Stephanie Nakhleh",
-    "source": "We Can Have Nice Things",
-    "published": "2026-09-05T22:15:44.000Z",
-    "excerpt": "What residents learned, what officials didn’t answer, and what to watch for on Tuesday",
-    "topics": []
-  },
-  {
-    "id": "1a1a57ba314adab2",
-    "title": "I Didn’t Take Away His Keys",
-    "url": "https://inpractice.yimbyaction.org/p/i-didnt-take-away-his-keys",
-    "author": "Laura Foote",
-    "source": "YIMBY In Practice",
-    "published": "2026-09-05T00:08:25.000Z",
-    "excerpt": "Cars, parents, and when it’s time to stop driving.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "96344be36fa6d987",
-    "title": "Soap Abundance",
-    "url": "https://galepooley.substack.com/p/soap-abundance",
-    "author": "Gale Pooley",
-    "source": "Gale Winds",
-    "published": "2026-09-04T20:14:12.000Z",
-    "excerpt": "Washing your hands has never been more affordable.",
-    "topics": []
-  },
-  {
-    "id": "bbe9722d120b214b",
-    "title": "3 Reasons Higher Rates Aren’t an Imminent Problem",
-    "url": "https://homeeconomics.substack.com/p/3-reasons-higher-rates-arent-an-imminent",
-    "author": "Aziz Sunderji",
-    "source": "Home Economics",
-    "published": "2026-09-04T15:21:48.000Z",
-    "excerpt": "The selloff is slow, the US is not the most exposed, and the reasons for it matter",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "8dd5b73b61d60cf3",
-    "title": "We’re hiring: Event Manager & Education Program Operations Manager",
-    "url": "https://newsletter.rootsofprogress.org/p/were-hiring-event-manager-and-education",
-    "author": "Heike Larson",
-    "source": "The Roots of Progress",
-    "published": "2026-09-03T16:22:22.000Z",
-    "excerpt": "Help us inspire young people to build an ambitious future, or create events that bring together the progress community",
-    "topics": []
-  },
-  {
-    "id": "ca9cc64847c7a541",
-    "title": "Your Startup Can’t Reindustrialize America",
-    "url": "https://lukechen.substack.com/p/your-startup-cant-reindustrialize",
-    "author": "Luke Chen",
-    "source": "Abundant Defense (Luke Chen)",
-    "published": "2026-09-03T14:05:10.000Z",
-    "excerpt": "Why rebuilding America’s defense industrial base is a political project, not a startup strategy",
-    "topics": []
-  },
-  {
-    "id": "94cdb1d8c09f8723",
-    "title": "A No-Regrets AI Agenda for Workers and Low-Income People",
-    "url": "https://abio.substack.com/p/a-no-regrets-ai-agenda-for-workers",
-    "author": "Abi Olvera",
-    "source": "Positive Sum",
-    "published": "2026-09-03T13:19:11.000Z",
-    "excerpt": "Thirteen things worth doing to make Americans’ lives more resilient regardless of how AI impacts labor.",
-    "topics": []
-  },
-  {
-    "id": "44e5b695d5beee70",
-    "title": "New Polling: Voters Want a Government That Delivers.",
-    "url": "https://theabundantfuture.substack.com/p/new-polling-voters-want-a-government",
-    "author": "Brianna Johnson",
-    "source": "The Abundant Future",
-    "published": "2026-09-03T13:12:58.000Z",
-    "excerpt": "Here’s How to Talk About It.",
-    "topics": []
-  },
-  {
-    "id": "0eb49e9de90e867e",
-    "title": "The Crisis We've Been Waiting For",
-    "url": "https://www.eatingpolicy.com/p/the-crisis-weve-been-waiting-for",
-    "author": "Aaron Lemon-Strauss",
-    "source": "Eating Policy",
-    "person": "jennifer-pahlka",
-    "published": "2026-09-03T12:31:42.000Z",
-    "excerpt": "It's time for government to move fast and build things",
-    "topics": [
-      "state-capacity"
     ]
   }
 ]
