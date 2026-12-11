@@ -1,5 +1,148 @@
 [
   {
+    "id": "8ccecce0746b96f9",
+    "title": "Friday discussion post",
+    "url": "https://www.slowboring.com/p/friday-discussion-post-8f6",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-11T23:01:09.000Z",
+    "excerpt": "Takes to start your weekend",
+    "topics": []
+  },
+  {
+    "id": "a37dd2151a853886",
+    "title": "Incentive-Aligned Expertise",
+    "url": "https://policygradients.thefai.org/p/incentive-aligned-expertise",
+    "author": "Blaine Dillingham",
+    "source": "Policy Gradients",
+    "published": "2026-12-11T20:36:11.000Z",
+    "excerpt": "An Insurance Mandate for Frontier Labs",
+    "topics": []
+  },
+  {
+    "id": "3a2e4cd8c396dc50",
+    "title": "Right of Way Ep. 12: BAAJA the Law",
+    "url": "https://www.greentape.pub/p/right-of-way-ep-12-baaja-the-law",
+    "author": "Thomas Hochman",
+    "source": "Green Tape",
+    "published": "2026-12-11T18:08:13.000Z",
+    "excerpt": "w/ Joshua Siegel, Liam Donovan, & Daniel Palken",
+    "topics": [
+      "permitting-nepa"
+    ]
+  },
+  {
+    "id": "03ce6e4a356f76b5",
+    "title": "Gigawatts for Europe",
+    "url": "https://www.worksinprogress.news/p/gigawatts-for-europe",
+    "author": "Simon Grimm",
+    "source": "The Works in Progress Newsletter",
+    "published": "2026-12-11T17:48:47.000Z",
+    "excerpt": "How Europe’s nations can break the gridlock and unleash an AI infrastructure boom",
+    "topics": [
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
+    "id": "6682ef59f4788e3e",
+    "title": "Waymo Cars Had Fewer Claims Than Humans in 5 US Metros",
+    "url": "https://humanprogress.org/waymo-cars-had-fewer-claims-than-humans-in-5-us-metros/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-11T15:57:53.000Z",
+    "excerpt": "“Building on several years of research examining autonomous vehicle safety, Swiss Re has published its third and largest study of the Waymo Driver, analyzing third-party auto liability claims across 220.7 million fully autonomous miles driven in five major U.S. metropolitan…",
+    "topics": []
+  },
+  {
+    "id": "7c0b62ccc95045d6",
+    "title": "Retatrutide Beats Zepbound in Obesity Trial",
+    "url": "https://humanprogress.org/retatrutide-beats-zepbound-in-obesity-trial/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-11T14:43:40.000Z",
+    "excerpt": "“Eli Lilly said its next-generation weight-loss drug, retatrutide, outperformed its blockbuster Zepbound in a late-stage, head-to-head study. Eli Lilly on Monday said the Phase 3 study of retatrutide met its primary and all key secondary endpoints at 80 weeks, delivering…",
+    "topics": []
+  },
+  {
+    "id": "8f85df431c685c56",
+    "title": "Enjoy Your Free Time? Thank Capitalism",
+    "url": "https://humanprogress.org/enjoy-your-free-time-thank-capitalism/",
+    "author": "Saul Zimet",
+    "source": "HumanProgress",
+    "published": "2026-12-11T14:41:37.000Z",
+    "excerpt": "This article originally appeared in the Free Expression newsletter from the Wall Street Journal on 7/27/2026. Summary: People in many industrialized countries spend far fewer hours working than they once did. Preindustrial life demanded long days of farm and household labor…",
+    "topics": []
+  },
+  {
+    "id": "04b3820401d8e1c9",
+    "title": "Chicago (and Illinois) should follow Connecticut’s lead on pensions",
+    "url": "https://citythatworks.substack.com/p/chicago-and-illinois-should-follow",
+    "author": "Conor Durkin",
+    "source": "A City That Works",
+    "published": "2026-12-11T13:15:29.000Z",
+    "excerpt": "Walking through the mechanics of a ‘pension lockbox’",
+    "topics": []
+  },
+  {
+    "id": "5d83212c8400ac19",
+    "title": "Home Alone: A Christmas Lesson in Superabundance",
+    "url": "https://galepooley.substack.com/p/home-alone-a-christmas-lesson-in",
+    "author": "Gale Pooley",
+    "source": "Gale Winds",
+    "published": "2026-12-11T13:02:15.000Z",
+    "excerpt": "What a Christmas classic teaches us about inflation, innovation, and the purchasing power of our time.",
+    "topics": [
+      "science-innovation"
+    ]
+  },
+  {
+    "id": "23564a6b74190bc0",
+    "title": "Growth with incomplete automation",
+    "url": "https://mattsclancy.substack.com/p/growth-with-incomplete-automation",
+    "author": "Matt Clancy",
+    "source": "Matt Clancy",
+    "person": "matt-clancy",
+    "published": "2026-12-11T12:02:27.000Z",
+    "excerpt": "How much do assumptions about substitutability and long-run automation affect the rate of progress",
+    "topics": []
+  },
+  {
+    "id": "946f6f5b348e6f0a",
+    "title": "The case for Yglesias-bashing",
+    "url": "https://www.slowboring.com/p/the-case-for-yglesias-bashing",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-11T11:02:15.000Z",
+    "excerpt": "Plus New York factionalism and the prospects for comprehensive immigration reform",
+    "topics": []
+  },
+  {
+    "id": "a9c0519eac6682ea",
+    "title": "The Regret Economy",
+    "url": "https://www.derekthompson.org/p/the-regret-economy",
+    "author": "Derek Thompson",
+    "source": "Derek Thompson",
+    "person": "derek-thompson",
+    "published": "2026-12-11T11:02:08.000Z",
+    "excerpt": "Something is rotten in the state of 21st century leisure",
+    "topics": []
+  },
+  {
+    "id": "ca5f988df7c1e8db",
+    "title": "Types of AI-driven disempowerment, good and bad",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/types-of-ai-driven-disempowerment-good-and-bad.html",
+    "author": "Tyler Cowen",
+    "source": "Marginal Revolution",
+    "person": "tyler-cowen",
+    "published": "2026-12-11T05:54:16.000Z",
+    "excerpt": "When I ponder the notion of disempowerment in this context, various ideas pop into my mind: 1. The AI takes over enough infrastructure that it then threatens us, and demands complete political control of everything. We accede to that demand. To be clear, I consider that…",
+    "topics": [
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
     "id": "2692e0995b78af9d",
     "title": "Thursday discussion post",
     "url": "https://www.slowboring.com/p/thursday-discussion-post-e46",
@@ -29,6 +172,18 @@
     "published": "2026-12-10T20:52:51.000Z",
     "excerpt": "“Large-scale genomic analyses can provide valuable information to complement other diagnostic methods in childhood cancer. In a nationwide Swedish study of solid tumours in children, the analyses provided additional clinically relevant information in more than half of the…",
     "topics": []
+  },
+  {
+    "id": "d84161e6cb3ab1c5",
+    "title": "Did Auckland’s Upzoning Help Families?",
+    "url": "https://lymanstone.substack.com/p/did-aucklands-upzoning-help-families",
+    "author": "Lyman Stone",
+    "source": "Lyman Stone",
+    "published": "2026-12-10T20:01:12.000Z",
+    "excerpt": "It built a lot of townhouses... and fertility maybe got a little better?",
+    "topics": [
+      "housing-zoning"
+    ]
   },
   {
     "id": "110ad522509cbd1b",
@@ -80,6 +235,16 @@
     "topics": []
   },
   {
+    "id": "dc56dbb584e4baa9",
+    "title": "The Federalist’s Notable Books of 2026",
+    "url": "https://humanprogress.org/the-federalists-notable-books-of-2026/",
+    "author": "Saul Zimet",
+    "source": "HumanProgress",
+    "published": "2026-12-10T16:19:40.000Z",
+    "excerpt": "x The post The Federalist’s Notable Books of 2026 appeared first on Human Progress.",
+    "topics": []
+  },
+  {
     "id": "df92bdb7fc92624a",
     "title": "Otters Are Now Widespread Across Wales, Survey Finds",
     "url": "https://humanprogress.org/otters-are-now-widespread-across-wales-survey-finds/",
@@ -117,6 +282,16 @@
     "source": "HumanProgress",
     "published": "2026-12-10T15:45:49.000Z",
     "excerpt": "“Population studies have suggested secular declines in serum testosterone, but whether these declines persisted into recent years is uncertain. To compare serum total testosterone and the prevalence of testosterone < 300 ng/dL among U.S. adult men in 2011–2016 and 2021–2023……",
+    "topics": []
+  },
+  {
+    "id": "0c229f75ef89f20b",
+    "title": "New Paper: US Citizens Were 81% of Convicted Drug Traffickers in 2025",
+    "url": "https://www.alexnowrasteh.com/p/new-paper-us-citizens-were-81-of",
+    "author": "David J. Bier",
+    "source": "Alex Nowrasteh",
+    "published": "2026-12-10T15:05:31.000Z",
+    "excerpt": "Eliminating immigration won’t end fentanyl smuggling.",
     "topics": []
   },
   {
@@ -159,6 +334,17 @@
     "topics": [
       "state-capacity"
     ]
+  },
+  {
+    "id": "1a4058f4d8fa6eaf",
+    "title": "How easy is it to do x instead of y?",
+    "url": "https://mattsclancy.substack.com/p/how-easy-is-it-to-do-x-instead-of",
+    "author": "Matt Clancy",
+    "source": "Matt Clancy",
+    "person": "matt-clancy",
+    "published": "2026-12-10T12:02:30.000Z",
+    "excerpt": "Why the elasticity of substitution matters",
+    "topics": []
   },
   {
     "id": "e271995508846e05",
@@ -5226,196 +5412,6 @@
     "excerpt": "Making the plugs plug, and the elevators lift.",
     "topics": [
       "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "d0c81eb54512495a",
-    "title": "How to Peel a Banana",
-    "url": "https://www.eatingpolicy.com/p/how-to-peel-a-banana",
-    "author": "Marina Nitze",
-    "source": "Eating Policy",
-    "person": "jennifer-pahlka",
-    "published": "2026-09-21T10:00:24.000Z",
-    "excerpt": "Riding the cascade of rigidity to the third horizon",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "a11fb6152d770c9b",
-    "title": "This Week in Abundance",
-    "url": "https://georgetownabundance.substack.com/p/this-week-in-abundance-21a",
-    "author": "Thomas Shepard",
-    "source": "Georgetown Abundance",
-    "published": "2026-09-21T03:39:55.000Z",
-    "excerpt": "September 20th, 2026",
-    "topics": []
-  },
-  {
-    "id": "fc987ab2579bdd67",
-    "title": "Don’t treat surface-level metaphors about AI as if they describe fundamental reality",
-    "url": "https://blog.andymasley.com/p/dont-treat-surface-level-metaphors",
-    "author": "Andy Masley",
-    "source": "Andy Masley",
-    "published": "2026-09-19T03:17:20.000Z",
-    "excerpt": "Debates about whether AI is a “tool” or whether it’s wrong to “anthropomorphize” it often seem confused about what reality is made of",
-    "topics": []
-  },
-  {
-    "id": "9bce98b0c62dde10",
-    "title": "I’m Going to Tons of Events This Fall",
-    "url": "https://inpractice.yimbyaction.org/p/im-going-to-tons-of-events-this-fall",
-    "author": "Laura Foote",
-    "source": "YIMBY In Practice",
-    "published": "2026-09-18T22:34:01.000Z",
-    "excerpt": "And I hope you will join me.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "fd545b9ea79c7bd6",
-    "title": "Blue Cities Are Dense Cities",
-    "url": "https://homeeconomics.substack.com/p/blue-cities-are-dense-cities",
-    "author": "Aziz Sunderji",
-    "source": "Home Economics",
-    "published": "2026-09-18T19:25:41.000Z",
-    "excerpt": "Their challenges have more to do with the ‘dense’ part than the ‘blue’ part",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "f3e288307bd89b2a",
-    "title": "Knowledge “Abundifies” Soap",
-    "url": "https://galepooley.substack.com/p/knowledge-abundifies-soap",
-    "author": "Gale Pooley",
-    "source": "Gale Winds",
-    "published": "2026-09-18T16:03:31.000Z",
-    "excerpt": "Making soap smarter with air.",
-    "topics": []
-  },
-  {
-    "id": "8c986c16ca064dc8",
-    "title": "Is Toys R Us a Canonical Example of the Ills of Leveraged Buyouts?",
-    "url": "https://precon.substack.com/p/is-toys-r-us-a-canonical-example",
-    "author": "Mike Fellman",
-    "source": "Housing Hell",
-    "published": "2026-09-17T23:38:00.000Z",
-    "excerpt": "The downfall Toys R Us is frequently used as a canonical example of the social ills of leveraged buyouts.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "d7c18c44e68fe052",
-    "title": "Housing ladder spillovers",
-    "url": "https://www.buildingabundance.ca/p/housing-ladder-spillovers",
-    "author": "Michael Wiebe",
-    "source": "Building Abundance",
-    "published": "2026-09-17T19:13:16.000Z",
-    "excerpt": "Rich newcomers can raise low-end rents, and adding high-end homes can lower them",
-    "topics": [
-      "housing-zoning",
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "8a12573e88897467",
-    "title": "Speculation: Longevity Threatens Democracy",
-    "url": "https://lymanstone.substack.com/p/speculation-longevity-threatens-democracy",
-    "author": "Lyman Stone",
-    "source": "Lyman Stone",
-    "published": "2026-09-17T17:41:20.000Z",
-    "excerpt": "It's hard to believe, but dictators used to just die sometimes!",
-    "topics": []
-  },
-  {
-    "id": "d48c0b842afadb2f",
-    "title": "Product Launch: Housing at Noon",
-    "url": "https://homeeconomics.substack.com/p/product-launch-housing-at-noon",
-    "author": "Aziz Sunderji",
-    "source": "Home Economics",
-    "published": "2026-09-17T17:16:22.000Z",
-    "excerpt": "Wherein I make sense of the housing news, data, social media, and research through a Home Economics lens",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "ab6c5bc27ad32677",
-    "title": "A $100,000 tax on foreign students means fewer opportunities for American workers",
-    "url": "https://agglomerations.eig.org/p/a-100000-tax-on-foreign-students",
-    "author": "Sam Peak",
-    "source": "Agglomerations (EIG)",
-    "published": "2026-09-17T16:03:22.000Z",
-    "excerpt": "The Department of Homeland Security is proposing a $100,000 fee on Optional Practical Training (OPT), a program that allows international students to work in the United States.",
-    "topics": []
-  },
-  {
-    "id": "97a250dfc1dedfc1",
-    "title": "The working class has its own pride. Not everyone wants to enter elite circles.",
-    "url": "https://abio.substack.com/p/working-class-pride-is-real-leaving",
-    "author": "Abi Olvera",
-    "source": "Positive Sum",
-    "published": "2026-09-17T12:24:22.000Z",
-    "excerpt": "I wanted into elite circles badly enough to take being looked down on, and to leave home for good. Many people wouldn't.",
-    "topics": []
-  },
-  {
-    "id": "a474aa4b66faeb32",
-    "title": "The “Waymo Will Make Transit Obsolete” Argument",
-    "url": "https://humantransit.org/2026/09/the-waymo-will-make-transit-obsolete-argument.html",
-    "author": "Jarrett",
-    "source": "Human Transit",
-    "published": "2026-09-16T19:15:31.000Z",
-    "excerpt": "The post The “Waymo Will Make Transit Obsolete” Argument appeared first on Human Transit.",
-    "topics": [
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "dfcffdbd4dc3a496",
-    "title": "Walk and Chew Gum",
-    "url": "https://theabundantfuture.substack.com/p/walk-and-chew-gum",
-    "author": "Jackson Gode",
-    "source": "The Abundant Future",
-    "published": "2026-09-16T15:55:41.000Z",
-    "excerpt": "Investigating corruption is critical, but it won’t fix what’s broken in government. Democrats can do both.",
-    "topics": []
-  },
-  {
-    "id": "77daa2625781732f",
-    "title": "Some Recent Fertility News",
-    "url": "https://lymanstone.substack.com/p/some-recent-fertility-news",
-    "author": "Lyman Stone",
-    "source": "Lyman Stone",
-    "published": "2026-09-16T02:49:26.000Z",
-    "excerpt": "Never gamble against Vietnam, India still can’t say the word, Korea and Japan pivoting?",
-    "topics": []
-  },
-  {
-    "id": "b82df2ee0eb75efc",
-    "title": "Cities are for the Young",
-    "url": "https://homeeconomics.substack.com/p/cities-are-for-the-young",
-    "author": "Aziz Sunderji",
-    "source": "Home Economics",
-    "published": "2026-09-15T16:48:08.000Z",
-    "excerpt": "My housing map, ProMap, is now live: thepromap.com. One of its layers maps median age across the U.S.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "2e14287254eb271d",
-    "title": "Washington DC is just the Building Cycle",
-    "url": "https://precon.substack.com/p/washington-dc-is-just-the-building",
-    "author": "Mike Fellman",
-    "source": "Housing Hell",
-    "published": "2026-09-15T16:45:37.000Z",
-    "excerpt": "Many center-left/centrist abundance types are dismayed by the decline in multifamily construction starts in the Washington DC.",
-    "topics": [
-      "housing-zoning"
     ]
   }
 ]
