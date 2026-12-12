@@ -1,5 +1,37 @@
 [
   {
+    "id": "ba045055b56fbd40",
+    "title": "Today’s millennials, tomorrow’s boomers",
+    "url": "https://www.slowboring.com/p/todays-millennials-tomorrows-boomers",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-12T14:01:46.000Z",
+    "excerpt": "Congress isn’t really getting younger. Everyone is getting older.",
+    "topics": []
+  },
+  {
+    "id": "55763efa8f8853fc",
+    "title": "Reading List 12/12/26",
+    "url": "https://www.construction-physics.com/p/reading-list-121226",
+    "author": "Brian Potter",
+    "source": "Construction Physics",
+    "published": "2026-12-12T13:02:22.000Z",
+    "excerpt": "Single stair opposition, the cost of maintaining old houses, the US’s compute advantage over China, Blue Origin’s fundraising, and more.",
+    "topics": []
+  },
+  {
+    "id": "db076a455e610e7b",
+    "title": "When the Robots Take Your Job",
+    "url": "https://mattsclancy.substack.com/p/when-the-robots-take-your-job-962",
+    "author": "Matt Clancy",
+    "source": "Matt Clancy",
+    "person": "matt-clancy",
+    "published": "2026-12-12T12:00:38.000Z",
+    "excerpt": "Some Intuitions From Recent Models of Automation",
+    "topics": []
+  },
+  {
     "id": "8ccecce0746b96f9",
     "title": "Friday discussion post",
     "url": "https://www.slowboring.com/p/friday-discussion-post-8f6",
@@ -5380,38 +5412,6 @@
     "excerpt": "YIMBY Action’s formula for building political power",
     "topics": [
       "housing-zoning"
-    ]
-  },
-  {
-    "id": "7d865c80adf335d2",
-    "title": "The Business of Building God",
-    "url": "https://www.strangeloopcanon.com/p/the-business-of-building-god",
-    "author": "Rohit Krishnan",
-    "source": "Strange Loop Canon",
-    "published": "2026-09-21T19:07:03.000Z",
-    "excerpt": "a look at the changing economics of AI labs",
-    "topics": []
-  },
-  {
-    "id": "db78d939f8064c3d",
-    "title": "What I get out of effective altruism",
-    "url": "https://blog.andymasley.com/p/what-i-get-out-of-effective-altruism",
-    "author": "Andy Masley",
-    "source": "Andy Masley",
-    "published": "2026-09-21T13:44:14.000Z",
-    "excerpt": "Part 1: The EA story of the world",
-    "topics": []
-  },
-  {
-    "id": "117bb21b7b18bb79",
-    "title": "The Standardization Revolution",
-    "url": "https://infrastory.substack.com/p/the-standardization-revolution",
-    "author": "Jonathan English",
-    "source": "Infrastory",
-    "published": "2026-09-21T13:01:41.000Z",
-    "excerpt": "Making the plugs plug, and the elevators lift.",
-    "topics": [
-      "transit-infrastructure-costs"
     ]
   }
 ]
