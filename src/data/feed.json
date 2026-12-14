@@ -1,5 +1,48 @@
 [
   {
+    "id": "ddf901f7bdc080c2",
+    "title": "What beliefs do we owe humanism?",
+    "url": "https://blog.andymasley.com/p/what-beliefs-do-we-owe-humanism",
+    "author": "Andy Masley",
+    "source": "Andy Masley",
+    "published": "2026-12-14T13:47:40.000Z",
+    "excerpt": "Humanism is best defended by holding specific complex values, not believing specific facts about philosophy of mind",
+    "topics": []
+  },
+  {
+    "id": "c9ef27d88b1abbe2",
+    "title": "The left’s Bernie succession crisis",
+    "url": "https://www.slowboring.com/p/the-lefts-bernie-succession-crisis",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-14T11:02:42.000Z",
+    "excerpt": "What happens to the 2028 field without Alexandria Ocasio-Cortez",
+    "topics": []
+  },
+  {
+    "id": "b10080831277fd04",
+    "title": "Family-friendly cities and suburbs",
+    "url": "https://marketurbanism.com/2026/12/14/family-friendly-cities-and-suburbs/",
+    "author": "Salim Furth",
+    "source": "Market Urbanism",
+    "published": "2026-12-14T09:11:00.000Z",
+    "excerpt": "Over at the Metropolitan Abundance Substack, Nolan Gray has seven specific steps your city can take to be more family-friendly, such as legalizing ADUs and exempting certain apartment amenities from Floor-Area Ratio caps. He’s not the first to take a stab at making cities good…",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "6f43a3fe211f1a90",
+    "title": "The Anthropic tax",
+    "url": "https://www.siliconcontinent.com/p/the-anthropic-tax",
+    "author": "Luis Garicano",
+    "source": "Silicon Continent",
+    "published": "2026-12-14T08:02:09.000Z",
+    "excerpt": "Value Capture without Value Creation",
+    "topics": []
+  },
+  {
     "id": "495e1f81bc19a5ce",
     "title": "Sunday Thread + Mailbag",
     "url": "https://www.slowboring.com/p/sunday-thread-mailbag-acb",
@@ -5364,49 +5407,5 @@
     "published": "2026-09-25T16:03:02.000Z",
     "excerpt": "Bernie and AOC don’t like financial democracy.",
     "topics": []
-  },
-  {
-    "id": "98c1698dba000058",
-    "title": "Politics Is About Spirituality, Not Just Materiality",
-    "url": "https://modernpower.substack.com/p/politics-is-about-spirituality-not",
-    "author": "Misha David Chellam",
-    "source": "Modern Power",
-    "published": "2026-09-24T19:43:24.000Z",
-    "excerpt": "For Abundance to succeed as a political program it needs both moral and material ambition.",
-    "topics": []
-  },
-  {
-    "id": "548614a6d4c6bc48",
-    "title": "What Decides How Much AI Changes the World",
-    "url": "https://abio.substack.com/p/what-decides-how-much-ai-changes",
-    "author": "Abi Olvera",
-    "source": "Positive Sum",
-    "published": "2026-09-24T14:59:49.000Z",
-    "excerpt": "Incentive systems and entrenched interests keep making AI forecasts wrong.",
-    "topics": []
-  },
-  {
-    "id": "bc920766b17f0e1e",
-    "title": "The Build Now Act Could Affect Just 15% of Major Cities and Counties",
-    "url": "https://georgetownabundance.substack.com/p/the-build-now-act-could-affect-just",
-    "author": "James Nichols-Worley",
-    "source": "Georgetown Abundance",
-    "published": "2026-09-23T17:31:21.000Z",
-    "excerpt": "Section 213 of the 21st Century ROAD to Housing Act has large exemption categories, diluting its impact",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "0570e2798201915f",
-    "title": "After-Action Report: Permitting Explained",
-    "url": "https://georgetownabundance.substack.com/p/after-action-report-permitting-explained",
-    "author": "Andrew Egorin",
-    "source": "Georgetown Abundance",
-    "published": "2026-09-22T18:45:11.000Z",
-    "excerpt": "Brent Effron at DC Abundance",
-    "topics": [
-      "permitting-nepa"
-    ]
   }
 ]
