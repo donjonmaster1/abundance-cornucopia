@@ -1,5 +1,63 @@
 [
   {
+    "id": "b150cd76034a8959",
+    "title": "Yes, the Industrial Revolution raised living standards",
+    "url": "https://www.slowboring.com/p/yes-the-industrial-revolution-raised",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-15T11:02:22.000Z",
+    "excerpt": "Early factory work was awful — but still better than the alternative.",
+    "topics": []
+  },
+  {
+    "id": "10154dec8d4dfa81",
+    "title": "Tracking the Impact of the Youth Rehabilitation Act",
+    "url": "https://capitalcommonsense.com/p/tracking-the-impact-of-the-youth",
+    "author": "Ashley Schapitl",
+    "source": "Capital Commonsense",
+    "published": "2026-12-15T11:02:01.000Z",
+    "excerpt": "A third of Youth Rehabilitation Act sentences were carrying a pistol without a license",
+    "topics": []
+  },
+  {
+    "id": "c0b34bf635fce8d0",
+    "title": "How to make your suburb more family-friendly",
+    "url": "https://marketurbanism.com/2026/12/15/how-to-make-your-suburb-more-family-friendly/",
+    "author": "Salim Furth",
+    "source": "Market Urbanism",
+    "published": "2026-12-15T09:10:00.000Z",
+    "excerpt": "Yesterday, I argued that safety, schools, and affordability are the basic needs that determine where families live: Today, I’ll explore the next step on the pyramid of family-friendliness: the public realm. In particular, I’d like to ask whether suburbs can become…",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "5e54626e928a2c5e",
+    "title": "2026 was a terrible year for the housing market",
+    "url": "https://www.slowboring.com/p/2026-was-a-terrible-year-for-the",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-14T23:01:30.000Z",
+    "excerpt": "Many local governments are trying to boost housing, but the macro headwinds are severe.",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "d6e445ba99c49576",
+    "title": "Weighing the Evidence on Lower-Risk Tobacco Products: Public Health Advocacy, Adults Who Smoke and FDA Regulation, 2007–2026",
+    "url": "https://www.progressivepolicy.org/weighing-the-evidence-on-lower-risk-tobacco-products-public-health-advocacy-adults-who-smoke-and-fda-regulation-2007-2026/",
+    "author": "Alex Terr",
+    "source": "Progressive Policy Institute",
+    "published": "2026-12-14T16:03:29.000Z",
+    "excerpt": "A new peer-reviewed study by Jeff Willett, Director of PPI's Project to End Smoking, has been published in the International Journal of Drug Policy. The study examines how leading national tobacco control organizations engaged with FDA's tobacco regulatory decision making, from…",
+    "topics": [
+      "science-innovation"
+    ]
+  },
+  {
     "id": "ddf901f7bdc080c2",
     "title": "What beliefs do we owe humanism?",
     "url": "https://blog.andymasley.com/p/what-beliefs-do-we-owe-humanism",
@@ -19,6 +77,18 @@
     "published": "2026-12-14T11:02:42.000Z",
     "excerpt": "What happens to the 2028 field without Alexandria Ocasio-Cortez",
     "topics": []
+  },
+  {
+    "id": "9afffb09c457b6ec",
+    "title": "Tokens as Commodities",
+    "url": "https://kk.org/thetechnium/tokens-as-commodities/",
+    "author": "Kevin Kelly",
+    "source": "The Technium",
+    "published": "2026-12-14T11:00:00.000Z",
+    "excerpt": "Starting about 20 years ago, I began predicting that AI would become a commodity like electricity, something you would get from a utility, buying as much intelligence as you needed. You would no more produce your own AI than you … Continue reading →",
+    "topics": [
+      "energy-transmission"
+    ]
   },
   {
     "id": "b10080831277fd04",
@@ -5341,71 +5411,6 @@
     "source": "Andy Masley",
     "published": "2026-09-30T02:36:47.000Z",
     "excerpt": "How the human mind is different from our conception of it",
-    "topics": []
-  },
-  {
-    "id": "1692d979109c3077",
-    "title": "The Biblical Censuses Are Correct Demographic Records",
-    "url": "https://lymanstone.substack.com/p/the-biblical-censuses-are-correct",
-    "author": "Lyman Stone",
-    "source": "Lyman Stone",
-    "published": "2026-09-29T19:38:05.000Z",
-    "excerpt": "They’ve been egregiously misunderstood and it’s time to Make Numbers Great Again",
-    "topics": []
-  },
-  {
-    "id": "dfff83febf742432",
-    "title": "‘My daughter is not worth more than any other child’",
-    "url": "https://stephnakhleh.substack.com/p/my-daughter-is-not-worth-more-than",
-    "author": "Stephanie Nakhleh",
-    "source": "We Can Have Nice Things",
-    "published": "2026-09-29T13:23:37.000Z",
-    "excerpt": "Nikole Hannah-Jones, systemic problems, and the limits of individual virtue",
-    "topics": []
-  },
-  {
-    "id": "151e468489e90c68",
-    "title": "How to Build a Policy School",
-    "url": "https://www.statecraft.pub/p/how-to-build-a-policy-school",
-    "author": "Santi Ruiz",
-    "source": "Statecraft",
-    "person": "santi-ruiz",
-    "published": "2026-09-29T10:11:53.000Z",
-    "excerpt": "“We’re not reading the IKEA instructions.”",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "b455b69028387a9d",
-    "title": "This Week in Abundance",
-    "url": "https://georgetownabundance.substack.com/p/this-week-in-abundance-db1",
-    "author": "Thomas Shepard",
-    "source": "Georgetown Abundance",
-    "published": "2026-09-28T14:56:26.000Z",
-    "excerpt": "September 28, 2026",
-    "topics": []
-  },
-  {
-    "id": "5a3094aa473a62ca",
-    "title": "Milwaukee: Transit Options for the “Fiscal Cliff”",
-    "url": "https://humantransit.org/2026/09/milwaukee-smart-preparations-for-a-fiscal-cliff.html",
-    "author": "Jarrett",
-    "source": "Human Transit",
-    "published": "2026-09-27T21:40:18.000Z",
-    "excerpt": "The post Milwaukee: Transit Options for the “Fiscal Cliff” appeared first on Human Transit.",
-    "topics": [
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "a38d8c61751125bc",
-    "title": "We Voted To Make Elon A Trillionaire",
-    "url": "https://galepooley.substack.com/p/we-voted-to-make-elon-a-trillionaire",
-    "author": "Gale Pooley",
-    "source": "Gale Winds",
-    "published": "2026-09-25T16:03:02.000Z",
-    "excerpt": "Bernie and AOC don’t like financial democracy.",
     "topics": []
   }
 ]
