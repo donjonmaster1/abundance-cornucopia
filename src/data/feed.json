@@ -1,5 +1,69 @@
 [
   {
+    "id": "0dc3492f4f44a11f",
+    "title": "Tuesday discussion post",
+    "url": "https://www.slowboring.com/p/tuesday-discussion-post-f2e",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-15T23:01:30.000Z",
+    "excerpt": "Tuesday takes",
+    "topics": []
+  },
+  {
+    "id": "7e10726378979408",
+    "title": "Our Firm is 15 Years Old, and Amazed",
+    "url": "https://humantransit.org/2026/12/our-firm-is-15-years-old-and-amazed.html",
+    "author": "Jarrett",
+    "source": "Human Transit",
+    "published": "2026-12-15T18:36:33.000Z",
+    "excerpt": "The post Our Firm is 15 Years Old, and Amazed appeared first on Human Transit.",
+    "topics": [
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
+    "id": "966f3dd263b5f946",
+    "title": "The Psychology of Win–Win Denial: Why People Struggle to Grasp Basic Economic Exchanges",
+    "url": "https://humanprogress.org/the-psychology-of-win-win-denial-why-people-struggle-to-grasp-basic-economic-exchanges/",
+    "author": "Saul Zimet",
+    "source": "HumanProgress",
+    "published": "2026-12-15T17:05:01.000Z",
+    "excerpt": "Summary: Even when a voluntary trade benefits both sides, people often assume that one person’s gain must be the other’s loss. This intuition may have roots in how humans adapted to scarcity. Experiments suggest that people more readily see the gains from trade when a price is…",
+    "topics": []
+  },
+  {
+    "id": "889e619d6ee722ad",
+    "title": "How to Get a Home by 30",
+    "url": "https://www.therebuild.pub/p/how-to-get-a-home-by-30",
+    "author": "Tahra Hoops",
+    "source": "The Rebuild",
+    "published": "2026-12-15T15:30:59.000Z",
+    "excerpt": "A promise Democrats are making to young Americans.",
+    "topics": []
+  },
+  {
+    "id": "1b7db801013cfbfa",
+    "title": "Some U.S. Airports Are Powering Up with Renewable Energy as Electricity Needs Grow",
+    "url": "https://www.gao.gov/blog/some-u.s.-airports-are-powering-renewable-energy-electricity-needs-grow",
+    "source": "WatchBlog (GAO)",
+    "published": "2026-12-15T13:00:00.000Z",
+    "excerpt": "Across the United States, demand for electricity is high at airports and is only expected to increase. Terminals, airfields, parking structures, and ground facilities need continuous energy to operate. So, to meet this growing need for electricity...",
+    "topics": [
+      "energy-transmission",
+      "state-capacity"
+    ]
+  },
+  {
+    "id": "f8e4ee5d6222e099",
+    "title": "Cycles of taste",
+    "url": "https://worksinprogress.co/issue/cycles-of-taste/",
+    "source": "Works in Progress",
+    "published": "2026-12-15T12:03:15.000Z",
+    "excerpt": "Cycles of taste cannot explain the unpopularity of postwar building.",
+    "topics": []
+  },
+  {
     "id": "b150cd76034a8959",
     "title": "Yes, the Industrial Revolution raised living standards",
     "url": "https://www.slowboring.com/p/yes-the-industrial-revolution-raised",
@@ -5344,73 +5408,5 @@
     "topics": [
       "housing-zoning"
     ]
-  },
-  {
-    "id": "3596c54c4f92c1e7",
-    "title": "Why Did New Homes Stop Getting Bigger?",
-    "url": "https://homeeconomics.substack.com/p/why-did-new-homes-stop-getting-bigger",
-    "author": "Aziz Sunderji",
-    "source": "Home Economics",
-    "published": "2026-09-30T19:07:35.000Z",
-    "excerpt": "New houses grew for forty years, then began shrinking in 2015",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "7500093ab6913dee",
-    "title": "The Permitting Grand Bargain Is Here",
-    "url": "https://www.greentape.pub/p/the-permitting-grand-bargain-is-here",
-    "author": "Thomas Hochman",
-    "source": "Green Tape",
-    "published": "2026-09-30T17:27:07.000Z",
-    "excerpt": "And it’s BAAJA fresh",
-    "topics": [
-      "permitting-nepa"
-    ]
-  },
-  {
-    "id": "048de2c736055a0b",
-    "title": "AI and Entrepreneurship: What is Really Happening?",
-    "url": "https://agglomerations.eig.org/p/ai-and-entrepreneurship-what-is-really",
-    "author": "Nathan Goldschlag",
-    "source": "Agglomerations (EIG)",
-    "published": "2026-09-30T10:31:14.000Z",
-    "excerpt": "A wonky investigation",
-    "topics": []
-  },
-  {
-    "id": "1f264c5ab27409e1",
-    "title": "Unprofessionalism",
-    "url": "https://alethios.substack.com/p/unprofessionalism",
-    "author": "Adam Jarvis",
-    "source": "Public Service",
-    "published": "2026-09-30T10:13:26.000Z",
-    "excerpt": "How professional authority gave way to fragmented assurance and chronic failure",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "8b461e224acc21aa",
-    "title": "TOPA is Bad Policy",
-    "url": "https://precon.substack.com/p/topa-is-bad-policy",
-    "author": "Mike Fellman",
-    "source": "Housing Hell",
-    "published": "2026-09-30T03:48:36.000Z",
-    "excerpt": "Introduction",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "9ad57d9a2f819d26",
-    "title": "Why I believe current AI models can really think and understand - Part 1 of 3",
-    "url": "https://blog.andymasley.com/p/why-i-believe-current-ai-models-can",
-    "author": "Andy Masley",
-    "source": "Andy Masley",
-    "published": "2026-09-30T02:36:47.000Z",
-    "excerpt": "How the human mind is different from our conception of it",
-    "topics": []
   }
 ]
