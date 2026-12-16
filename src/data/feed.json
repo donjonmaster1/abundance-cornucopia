@@ -1,5 +1,68 @@
 [
   {
+    "id": "3455b3b38bd7cbb1",
+    "title": "The DoW Has a Compute Shortage. Congress Can Fix It.",
+    "url": "https://policygradients.thefai.org/p/the-dow-has-a-compute-shortage-congress",
+    "author": "Liam Robins",
+    "source": "Policy Gradients",
+    "published": "2026-12-16T15:26:13.000Z",
+    "excerpt": "Liam Robins is an independent researcher and guest author for Policy Gradients, and Vinny Pimpale is a research fellow on the Super Intelligence team at the Foundation for American Innovation.",
+    "topics": [
+      "science-innovation"
+    ]
+  },
+  {
+    "id": "141627e02de90bad",
+    "title": "Our buildings really have grown uglier",
+    "url": "https://www.worksinprogress.news/p/will-we-ever-love-modern-architecture",
+    "author": "Samuel Hughes",
+    "source": "The Works in Progress Newsletter",
+    "published": "2026-12-16T11:13:52.000Z",
+    "excerpt": "Cycles of taste cannot explain the unpopularity of postwar building.",
+    "topics": []
+  },
+  {
+    "id": "29d5fcd69049200b",
+    "title": "Kids should do homework",
+    "url": "https://www.slowboring.com/p/kids-should-do-homework",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-16T11:02:19.000Z",
+    "excerpt": "Leveling down in the name of “equity” is a bad bet.",
+    "topics": []
+  },
+  {
+    "id": "fccfc1ed75b5fabc",
+    "title": "Who Killed the AI Trade?",
+    "url": "https://www.derekthompson.org/p/everything-is-going-wrong-for-ai",
+    "author": "Derek Thompson",
+    "source": "Derek Thompson",
+    "person": "derek-thompson",
+    "published": "2026-12-16T11:02:02.000Z",
+    "excerpt": "Everything is going wrong at once ... with one very big exception.",
+    "topics": []
+  },
+  {
+    "id": "26e56c9ece6f5f56",
+    "title": "Few States Offer 'Youth' Sentences to 24-Year-Olds. DC Offers Them for Almost Any Crime.",
+    "url": "https://capitalcommonsense.com/p/few-places-offer-youth-sentences",
+    "author": "Ashley Schapitl",
+    "source": "Capital Commonsense",
+    "published": "2026-12-16T11:01:33.000Z",
+    "excerpt": "After reading a recent Atlantic article on gun violence in the District, I wondered how our laws compare to other jurisdictions.",
+    "topics": []
+  },
+  {
+    "id": "c9403006126c873d",
+    "title": "Why won’t California burn?",
+    "url": "https://worksinprogress.co/issue/why-wont-california-burn/",
+    "source": "Works in Progress",
+    "published": "2026-12-16T10:34:29.000Z",
+    "excerpt": "The only way to have fewer catastrophic fires is to start many more small ones, but the state won’t do it.",
+    "topics": []
+  },
+  {
     "id": "0dc3492f4f44a11f",
     "title": "Tuesday discussion post",
     "url": "https://www.slowboring.com/p/tuesday-discussion-post-f2e",
@@ -5342,69 +5405,6 @@
     "source": "Agglomerations (EIG)",
     "published": "2026-10-05T10:31:07.000Z",
     "excerpt": "Housing is still affordable there, but only if the region keeps building.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "4da2966d485e96d6",
-    "title": "What is the True Price of Traveling a Mile?",
-    "url": "https://galepooley.substack.com/p/what-is-the-true-price-of-traveling",
-    "author": "Gale Pooley",
-    "source": "Gale Winds",
-    "published": "2026-10-02T16:00:24.000Z",
-    "excerpt": "It's time per mile that counts.",
-    "topics": []
-  },
-  {
-    "id": "c0f607406882fce9",
-    "title": "Newspapers and Think Tanks Are Slowly Losing Their Informal Monopoly on Credible Research",
-    "url": "https://abio.substack.com/p/newspapers-and-think-tanks-are-slowly",
-    "author": "Abi Olvera",
-    "source": "Positive Sum",
-    "published": "2026-10-02T12:42:52.000Z",
-    "excerpt": "Government and institutions used to ignore blogs. Now they cite them. That's great news for good writers, and for conspiracy theorists.",
-    "topics": []
-  },
-  {
-    "id": "451d82ed11a6c379",
-    "title": "If demography is destiny, can communities change their fate?",
-    "url": "https://agglomerations.eig.org/p/if-demography-is-destiny-can-communities",
-    "author": "Jiaxin (Jason) He",
-    "source": "Agglomerations (EIG)",
-    "published": "2026-10-02T10:30:47.000Z",
-    "excerpt": "Rural counties return to growth, but it’s a complicated story.",
-    "topics": []
-  },
-  {
-    "id": "bbc8b2f67dabf08f",
-    "title": "We’re Missing a Key Reason Why Americans Hate AI",
-    "url": "https://www.derekthompson.org/p/were-missing-a-key-reason-why-americans",
-    "author": "Derek Thompson",
-    "source": "Derek Thompson",
-    "person": "derek-thompson",
-    "published": "2026-10-02T10:03:36.000Z",
-    "excerpt": "AI’s prophets predicted cheap abundance. The AI buildout has delivered the opposite.",
-    "topics": []
-  },
-  {
-    "id": "3348e05bf19e67ae",
-    "title": "Monthly Multiplier: EIG's September Highlights",
-    "url": "https://agglomerations.eig.org/p/monthly-multiplier-eigs-september",
-    "author": "Economic Innovation Group",
-    "source": "Agglomerations (EIG)",
-    "published": "2026-10-01T18:39:33.000Z",
-    "excerpt": "One Big Thing",
-    "topics": []
-  },
-  {
-    "id": "f9adfd93436fcda5",
-    "title": "Disaster Declarations Alone Can’t Tell You Where Housing is Destroyed",
-    "url": "https://georgetownabundance.substack.com/p/disaster-declarations-alone-cant",
-    "author": "James Nichols-Worley",
-    "source": "Georgetown Abundance",
-    "published": "2026-09-30T22:34:06.000Z",
-    "excerpt": "FEMA disaster declarations apply to 95% of the country in the average decade",
     "topics": [
       "housing-zoning"
     ]
