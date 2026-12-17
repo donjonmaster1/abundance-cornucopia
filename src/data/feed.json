@@ -1,5 +1,71 @@
 [
   {
+    "id": "7777aa4548dcffe3",
+    "title": "Some notes on the Spanish Election",
+    "url": "https://www.siliconcontinent.com/p/some-notes-on-the-spanish-election",
+    "author": "Tano Santos",
+    "source": "Silicon Continent",
+    "published": "2026-12-17T12:50:46.000Z",
+    "excerpt": "The Spanish elections are a crucial event for Europe.",
+    "topics": []
+  },
+  {
+    "id": "87944224af1aaed6",
+    "title": "The Affordability Naughty List",
+    "url": "https://www.therebuild.pub/p/the-affordability-naughty-list",
+    "author": "Gary Winslett",
+    "source": "The Rebuild",
+    "published": "2026-12-17T12:44:12.000Z",
+    "excerpt": "Who’s Getting Coal in Their Stocking",
+    "topics": []
+  },
+  {
+    "id": "c19e272efa7cd8ba",
+    "title": "Ideation is getting harder to find",
+    "url": "https://www.abundanceandgrowth.org/p/ideation-is-getting-harder-to-find",
+    "author": "Jordan Dworkin",
+    "source": "The Abundance and Growth Blog",
+    "published": "2026-12-17T12:04:10.000Z",
+    "excerpt": "The fall, and uncertain future, of idle thinking in science",
+    "topics": [
+      "science-innovation"
+    ]
+  },
+  {
+    "id": "50b678b47f71b89b",
+    "title": "Worth Your Time: We Talkin’ Transpo?",
+    "url": "https://capitalcommonsense.com/p/worth-your-time-we-talkin-transpo",
+    "author": "Ashley Schapitl",
+    "source": "Capital Commonsense",
+    "published": "2026-12-17T11:02:49.000Z",
+    "excerpt": "Weigh in on the Gold Line Bus Rapid Transit Plan",
+    "topics": [
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
+    "id": "78c8edbbc82ed08f",
+    "title": "Writers, just say what you mean",
+    "url": "https://www.slowboring.com/p/writers-just-say-what-you-mean",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-17T11:02:43.000Z",
+    "excerpt": "The case for proper opinion columns",
+    "topics": []
+  },
+  {
+    "id": "3414ccf738821ad1",
+    "title": "“The Argument” podcast, ad free: What Marx got wrong about capitalism",
+    "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-what-947",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-17T11:02:37.000Z",
+    "excerpt": "Stream this week’s episode without ads and get the transcript and show notes.",
+    "topics": []
+  },
+  {
     "id": "27f118275542ce85",
     "title": "59 Countries Cut Fossil CO2 as Economies Grew",
     "url": "https://humanprogress.org/59-countries-cut-fossil-co2-as-economies-grew/",
@@ -5329,75 +5395,5 @@
     "published": "2026-10-09T01:54:30.000Z",
     "excerpt": "You probably don’t know this structural advantage of being small",
     "topics": []
-  },
-  {
-    "id": "20cad99ab5022f67",
-    "title": "Effective Altruism is about asking questions. It’s being judged by its loudest minority.",
-    "url": "https://abio.substack.com/p/effective-altruism-is-about-asking",
-    "author": "Abi Olvera",
-    "source": "Positive Sum",
-    "published": "2026-10-08T19:49:07.000Z",
-    "excerpt": "The movement that funded bednets and cheap housing is now known for saying AI will kill us all. Many of its members, even in AI safety, don’t share that view.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "2e084b19fb0fc5b4",
-    "title": "Can We Fast-Track New York City Out of the Housing Crisis?",
-    "url": "https://homeeconomics.substack.com/p/can-we-fast-track-new-york-city-out",
-    "author": "Aziz Sunderji",
-    "source": "Home Economics",
-    "published": "2026-10-08T19:29:53.000Z",
-    "excerpt": "Mamdani’s fast track speeds up the kind of rezoning that has rarely produced homes, in the districts where the economics work least.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "022ee7f285ca7dee",
-    "title": "Link: Atlas of Data Center Politics",
-    "url": "https://marketurbanism.com/2026/10/08/link-atlas-of-data-center-politics/",
-    "author": "Salim Furth",
-    "source": "Market Urbanism",
-    "published": "2026-10-08T14:41:31.000Z",
-    "excerpt": "Thanks to Infrastructure Lab at the National University of Singapore, there’s now a global atlas of every (??) data center built or proposed, as well as a catalog of active legislation, including across US states. Check it out.",
-    "topics": [
-      "housing-zoning",
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "d7eedeb43129023b",
-    "title": "The Rise and Fall of the Plasma Screen",
-    "url": "https://www.construction-physics.com/p/the-rise-and-fall-of-the-plasma-screen",
-    "author": "Brian Potter",
-    "source": "Construction Physics",
-    "published": "2026-10-08T12:02:36.000Z",
-    "excerpt": "In 1960, a team at the University of Illinois released the first version of their PLATO “computerized instruction system,” a network of what would eventually be thousands of computer terminals connected to large mainframe computers.",
-    "topics": []
-  },
-  {
-    "id": "c4ffd1a02121ca29",
-    "title": "The 26 Most Important Facts About AI and the Economy",
-    "url": "https://www.derekthompson.org/p/the-state-of-ai-in-2026in-26-charts",
-    "author": "Derek Thompson",
-    "source": "Derek Thompson",
-    "person": "derek-thompson",
-    "published": "2026-10-08T11:25:46.000Z",
-    "excerpt": "News about artificial intelligence feels both overwhelming and starving for context.",
-    "topics": []
-  },
-  {
-    "id": "f9835aa43c18a007",
-    "title": "Statutory Authorities Are Mere Table Stakes",
-    "url": "https://www.factorysettings.org/p/statutory-authorities-are-mere-table",
-    "author": "Factory Settings",
-    "source": "Factory Settings",
-    "published": "2026-10-08T10:04:58.000Z",
-    "excerpt": "What good are authorities if you can’t use them?",
-    "topics": [
-      "state-capacity"
-    ]
   }
 ]
