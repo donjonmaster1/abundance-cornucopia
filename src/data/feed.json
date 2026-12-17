@@ -1,5 +1,51 @@
 [
   {
+    "id": "c8dac4fae7b8d74a",
+    "title": "Wednesday discussion post",
+    "url": "https://www.slowboring.com/p/wednesday-discussion-post-e0c",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-16T23:01:47.000Z",
+    "excerpt": "Rent control is bad.",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "be604c860c964dc4",
+    "title": "2028 doesn’t need any ‘lanes’",
+    "url": "https://www.wordsinsearchlight.org/p/2028-doesnt-need-any-lanes",
+    "author": "Tré Easton",
+    "source": "Searchlight Institute",
+    "published": "2026-12-16T22:59:20.000Z",
+    "excerpt": "Most voters don’t neatly identify with one faction, candidates shouldn’t either",
+    "topics": []
+  },
+  {
+    "id": "c9dfc67f7bd7b408",
+    "title": "AI in science: early insights",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/ai-in-science-early-insights.html",
+    "author": "Tyler Cowen",
+    "source": "Marginal Revolution",
+    "person": "tyler-cowen",
+    "published": "2026-12-16T19:58:32.000Z",
+    "excerpt": "Scientific progress is a key driver of economic growth and prosperity. There is great excitement- but also concerns- about how science could be transformed by AI, but, so far, limited data. We seek to address this with insights from four large data sources: about 1 million…",
+    "topics": [
+      "science-innovation"
+    ]
+  },
+  {
+    "id": "72c28b355b0a3b27",
+    "title": "The Best Books of 2026",
+    "url": "https://humanprogress.org/the-best-books-of-2026-part-i/",
+    "author": "Saul Zimet",
+    "source": "HumanProgress",
+    "published": "2026-12-16T17:41:07.000Z",
+    "excerpt": "x The post The Best Books of 2026 appeared first on Human Progress.",
+    "topics": []
+  },
+  {
     "id": "3455b3b38bd7cbb1",
     "title": "The DoW Has a Compute Shortage. Congress Can Fix It.",
     "url": "https://policygradients.thefai.org/p/the-dow-has-a-compute-shortage-congress",
@@ -5361,52 +5407,6 @@
     "excerpt": "Gates, turbines, and locks.",
     "topics": [
       "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "eda08944516b8a2d",
-    "title": "This Week in Abundance",
-    "url": "https://georgetownabundance.substack.com/p/this-week-in-abundance-0e5",
-    "author": "Thomas Shepard",
-    "source": "Georgetown Abundance",
-    "published": "2026-10-05T17:42:27.000Z",
-    "excerpt": "October 5, 2026",
-    "topics": []
-  },
-  {
-    "id": "56a3c3af6741dd67",
-    "title": "The Senate Permitting Deal Is Abundance Policymaking",
-    "url": "https://theabundantfuture.substack.com/p/the-senate-permitting-deal-is-abundance",
-    "author": "Baillee Brown",
-    "source": "The Abundant Future",
-    "published": "2026-10-05T17:27:34.000Z",
-    "excerpt": "Congress needs to pass it in the lame duck.",
-    "topics": [
-      "permitting-nepa"
-    ]
-  },
-  {
-    "id": "9d19814e199d1c00",
-    "title": "Re: How to Run A YIMBY Action Chapter",
-    "url": "https://inpractice.yimbyaction.org/p/re-how-to-run-a-yimby-action-chapter",
-    "author": "Laura Foote",
-    "source": "YIMBY In Practice",
-    "published": "2026-10-05T13:03:19.000Z",
-    "excerpt": "Answering some good questions that the last post raised.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "68673da709e2a033",
-    "title": "The American Dream Is Alive in the Midwest. For Now.",
-    "url": "https://agglomerations.eig.org/p/the-american-dream-is-alive",
-    "author": "Jess Remington",
-    "source": "Agglomerations (EIG)",
-    "published": "2026-10-05T10:31:07.000Z",
-    "excerpt": "Housing is still affordable there, but only if the region keeps building.",
-    "topics": [
-      "housing-zoning"
     ]
   }
 ]
