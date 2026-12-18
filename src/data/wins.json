@@ -1,5 +1,23 @@
 [
   {
+    "id": "legiscan:2005260",
+    "title": "Establish a universal regulatory sandbox program",
+    "url": "https://legiscan.com/OH/bill/HB176/2025",
+    "level": "state",
+    "source": "legiscan",
+    "sourceLabel": "LegiScan (state legislature)",
+    "jurisdiction": "OH",
+    "date": "2026-12-16",
+    "status": "Enrolled",
+    "summary": "Ohio enacted HB 176, creating a universal regulatory sandbox program and a new regulatory relief division within the state's Common Sense Initiative office, giving businesses and innovators a formal mechanism to seek temporary waivers from state regulations to test new products or business models. The bill also adds new rules and a tax regime targeting data centers, including restrictions on certain owners operating them in Ohio. This pairs a pro-experimentation regulatory reform with new oversight of a fast-growing energy-intensive industry.",
+    "significance": "A notable structural reform that gives Ohio a standing institutional pathway to reduce regulatory friction for innovators, though its data center restrictions could cut against energy/infrastructure buildout.",
+    "topics": [
+      "state-capacity"
+    ],
+    "digestDate": "2026-12-18",
+    "items": []
+  },
+  {
     "id": "fedreg:2026-25056",
     "title": "Notice of Final Guidance for Preferred Loan Sizing for Transit-Oriented Development Projects Under the Railroad Rehabilitation and Improvement Financing Program and Transportation Infrastructure Finance and Innovation Act Program",
     "url": "https://www.federalregister.gov/documents/2026/12/10/2026-25056/notice-of-final-guidance-for-preferred-loan-sizing-for-transit-oriented-development-projects-under",
