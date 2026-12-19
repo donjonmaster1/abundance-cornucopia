@@ -1,5 +1,39 @@
 [
   {
+    "id": "4b0e9305c0b80f49",
+    "title": "The federal government should run more on cigs, beer, and weed",
+    "url": "https://www.wordsinsearchlight.org/p/the-federal-government-should-run",
+    "author": "Will Raderman",
+    "source": "Searchlight Institute",
+    "published": "2026-12-19T15:03:56.000Z",
+    "excerpt": "It’s time to tax vices",
+    "topics": []
+  },
+  {
+    "id": "e4d572db8176ad25",
+    "title": "Saturday discussion post",
+    "url": "https://www.slowboring.com/p/saturday-discussion-post-d8e",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-19T14:01:49.000Z",
+    "excerpt": "Slow Boring is on vacation!",
+    "topics": []
+  },
+  {
+    "id": "52e56d843181aebb",
+    "title": "Reading List 12/19/26",
+    "url": "https://www.construction-physics.com/p/reading-list-121926",
+    "author": "Brian Potter",
+    "source": "Construction Physics",
+    "published": "2026-12-19T13:02:24.000Z",
+    "excerpt": "US housing recession, China’s car manufacturing capacity glut, future oil and gas demand, Fervo’s $4.8 billion in geothermal financing, and more",
+    "topics": [
+      "energy-transmission",
+      "housing-zoning"
+    ]
+  },
+  {
     "id": "fec2f4adf31248ad",
     "title": "Friday discussion post",
     "url": "https://www.slowboring.com/p/friday-discussion-post-085",
@@ -5356,35 +5390,5 @@
     "published": "2026-10-19T21:49:09.000Z",
     "excerpt": "Yes-- but the data you’ve seen to show that may not be credible",
     "topics": []
-  },
-  {
-    "id": "0f9f70047dad1500",
-    "title": "Roman love",
-    "url": "https://worksinprogress.co/issue/were-the-romans-tolerant-about-sex/",
-    "source": "Works in Progress",
-    "published": "2026-10-19T19:42:31.000Z",
-    "excerpt": "Samuel Hughes reviews From Shame to Sin by Kyle Harper",
-    "topics": []
-  },
-  {
-    "id": "f3de2d3ec4fc7add",
-    "title": "Great powers have many great cities",
-    "url": "https://worksinprogress.co/issue/sichuan-and-the-sun-belt/",
-    "source": "Works in Progress",
-    "published": "2026-10-19T19:04:31.000Z",
-    "excerpt": "Dan Wang’s lessons from Sichuan and the Sun Belt.",
-    "topics": []
-  },
-  {
-    "id": "14420c8bfd2227ce",
-    "title": "We Make Rivers Flow Backwards",
-    "url": "https://infrastory.substack.com/p/we-make-rivers-flow-backwards",
-    "author": "Jonathan English",
-    "source": "Infrastory",
-    "published": "2026-10-19T15:10:57.000Z",
-    "excerpt": "The flows in and out of the Great Lakes.",
-    "topics": [
-      "transit-infrastructure-costs"
-    ]
   }
 ]
