@@ -1,5 +1,29 @@
 [
   {
+    "id": "759a74943bfbdd96",
+    "title": "Sunday discussion post",
+    "url": "https://www.slowboring.com/p/sunday-discussion-post-110",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-20T18:01:07.000Z",
+    "excerpt": "We’ve already selected questions for Friday’s mailbag.",
+    "topics": []
+  },
+  {
+    "id": "d31e46aa32017fcc",
+    "title": "Sunday assorted links",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/sunday-assorted-links-595.html",
+    "author": "Tyler Cowen",
+    "source": "Marginal Revolution",
+    "person": "tyler-cowen",
+    "published": "2026-12-20T17:21:40.000Z",
+    "excerpt": "1. Coby Lefkowitz favorite recent buildings (my picks would differ). 2. What does literature add to social science? 3. Amazon drone delivery in the Cleveland area. 4. Improving robot security. 5. Major grants to Chinese universities. 6. Andrew Batson best books he read this…",
+    "topics": [
+      "science-innovation"
+    ]
+  },
+  {
     "id": "6a58f15eb3a1574b",
     "title": "How Many Turtles Is One Train Worth?",
     "url": "https://inpractice.yimbyaction.org/p/how-many-turtles-is-one-train-worth",
@@ -10,6 +34,18 @@
     "topics": [
       "housing-zoning",
       "state-capacity"
+    ]
+  },
+  {
+    "id": "ee4d235cf6dced27",
+    "title": "Doomslayer: Fewer Fires, Cheaper Toys, AI-Assisted Science",
+    "url": "https://humanprogress.org/doomslayer-fewer-fires-cheaper-toys-ai-assisted-science/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-20T05:00:00.000Z",
+    "excerpt": "Sign up for our newsletter to receive these posts in your inbox. Economics & Development India continues to negotiate new free trade agreements. In September, we noted that India had signed seven free trade agreements covering 10 countries since 2021. Since September, India has…",
+    "topics": [
+      "science-innovation"
     ]
   },
   {
@@ -5360,38 +5396,5 @@
     "topics": [
       "housing-zoning"
     ]
-  },
-  {
-    "id": "4911f6ef2a6078a0",
-    "title": "Babies Are Not For Cowards",
-    "url": "https://lymanstone.substack.com/p/babies-are-not-for-cowards",
-    "author": "Lyman Stone",
-    "source": "Lyman Stone",
-    "published": "2026-10-20T13:46:32.000Z",
-    "excerpt": "And other findings from IFS’ new international survey!",
-    "topics": []
-  },
-  {
-    "id": "f66d5bd965da8fee",
-    "title": "It doesn’t have to be this hard to finance affordable housing",
-    "url": "https://citythatworks.substack.com/p/it-doesnt-have-to-be-this-hard-to",
-    "author": "Adam Drakulic",
-    "source": "A City That Works",
-    "published": "2026-10-20T13:32:29.000Z",
-    "excerpt": "A partial solution to complex capital stacks",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "14c5b7e5573f835c",
-    "title": "Everything Is Changing, and Nothing Is Changing",
-    "url": "https://www.derekthompson.org/p/everything-is-changing-and-nothing",
-    "author": "Derek Thompson",
-    "source": "Derek Thompson",
-    "person": "derek-thompson",
-    "published": "2026-10-20T11:38:45.000Z",
-    "excerpt": "Ethan Mollick, Wharton professor and AI analyst extraordinaire, on how to use and think about AI—without losing your agency, intelligence, or sanity",
-    "topics": []
   }
 ]
