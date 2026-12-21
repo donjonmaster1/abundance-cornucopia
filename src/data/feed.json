@@ -1,5 +1,32 @@
 [
   {
+    "id": "6c7dbc2a6841af0c",
+    "title": "Who Benefits from U.S. Permitting Reform?",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html",
+    "author": "Tyler Cowen",
+    "source": "Marginal Revolution",
+    "person": "tyler-cowen",
+    "published": "2026-12-21T19:50:48.000Z",
+    "excerpt": "The Bipartisan American Affordability and Jobs Act of 2026 (BAAJA) aims to accelerate U.S. energy infrastructure through sweeping reforms to federal permitting. The breadth and complexity of these reforms make their net energy and climate con-sequences difficult to assess. This…",
+    "topics": [
+      "energy-transmission",
+      "permitting-nepa",
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
+    "id": "929e9a412239e15e",
+    "title": "When did you peak?",
+    "url": "https://marketurbanism.com/2026/12/21/when-did-you-peak/",
+    "author": "Salim Furth",
+    "source": "Market Urbanism",
+    "published": "2026-12-21T17:55:07.000Z",
+    "excerpt": "Places, like families, are always rising or falling in America. With Claude Code, I’ve computed the Census year in which each US county reached its population peak relative to the entire US. The visual is embedded, and can also be found here. Some highlights: Thanks to IPUMS…",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
     "id": "0cb987198469f932",
     "title": "Why does England have green belts?",
     "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
@@ -5370,27 +5397,5 @@
     "published": "2026-10-21T15:52:25.000Z",
     "excerpt": "Hotlines with China have a poor track record. Can we do better?",
     "topics": []
-  },
-  {
-    "id": "7d47f7be0924be81",
-    "title": "Our favorite parts of the Build More Agenda",
-    "url": "https://www.abundanceandgrowth.org/p/our-favorite-parts-of-the-build-more",
-    "author": "Nisha Austin",
-    "source": "The Abundance and Growth Blog",
-    "published": "2026-10-21T12:42:17.000Z",
-    "excerpt": "A special edition of What we’re reading, October 21, 2026",
-    "topics": []
-  },
-  {
-    "id": "e83a16e7f3b482eb",
-    "title": "What Do Your Local Stores Say About Your Neighborhood?",
-    "url": "https://homeeconomics.substack.com/p/what-do-your-local-stores-say-about",
-    "author": "Aziz Sunderji",
-    "source": "Home Economics",
-    "published": "2026-10-21T10:06:33.000Z",
-    "excerpt": "My housing map, ProMap, is now live: thepromap.com. One of its layers maps violent crime reported to police in the cities and towns that publish it.",
-    "topics": [
-      "housing-zoning"
-    ]
   }
 ]
