@@ -1,5 +1,46 @@
 [
   {
+    "id": "0cb987198469f932",
+    "title": "Why does England have green belts?",
+    "url": "https://worksinprogress.co/issue/why-does-england-have-green-belts/",
+    "source": "Works in Progress",
+    "published": "2026-12-21T12:29:50.000Z",
+    "excerpt": "Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.",
+    "topics": []
+  },
+  {
+    "id": "377fb68b84e074ac",
+    "title": "The fall and rise of the American boarding house",
+    "url": "https://worksinprogress.co/issue/the-fall-and-rise-of-the-american-boarding-house/",
+    "source": "Works in Progress",
+    "published": "2026-12-21T11:13:50.000Z",
+    "excerpt": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
+    "topics": []
+  },
+  {
+    "id": "789cd5eeddecca54",
+    "title": "My five favorite papers about land use",
+    "url": "https://www.slowboring.com/p/my-five-favorite-papers-about-land",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-21T11:01:41.000Z",
+    "excerpt": "The Christmas gift everyone will enjoy",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "d996650628788cc4",
+    "title": "Mayor Muriel Bowser’s Report Card",
+    "url": "https://capitalcommonsense.com/p/mayor-muriel-bowsers-report-card",
+    "author": "Ashley Schapitl",
+    "source": "Capital Commonsense",
+    "published": "2026-12-21T10:01:43.000Z",
+    "excerpt": "B is for Bowser and That is Generally How We Grade Her Tenure",
+    "topics": []
+  },
+  {
     "id": "759a74943bfbdd96",
     "title": "Sunday discussion post",
     "url": "https://www.slowboring.com/p/sunday-discussion-post-110",
@@ -728,6 +769,15 @@
     "source": "The Rebuild",
     "published": "2026-12-15T15:30:59.000Z",
     "excerpt": "A promise Democrats are making to young Americans.",
+    "topics": []
+  },
+  {
+    "id": "6ce290a27bfc60b3",
+    "title": "We’re looking for editors",
+    "url": "https://worksinprogress.co/issue/editor-role/",
+    "source": "Works in Progress",
+    "published": "2026-12-15T14:57:21.000Z",
+    "excerpt": "Works in Progress is hiring.",
     "topics": []
   },
   {
@@ -5339,60 +5389,6 @@
     "source": "Home Economics",
     "published": "2026-10-21T10:06:33.000Z",
     "excerpt": "My housing map, ProMap, is now live: thepromap.com. One of its layers maps violent crime reported to police in the cities and towns that publish it.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "fc556cdabc52466d",
-    "title": "Thinking about the future of AI shouldn’t feel like choosing from a buffet",
-    "url": "https://blog.andymasley.com/p/thinking-about-the-future-of-ai-shouldnt",
-    "author": "Andy Masley",
-    "source": "Andy Masley",
-    "published": "2026-10-20T22:18:12.000Z",
-    "excerpt": "The world doesn’t react to the vibes we want to give off",
-    "topics": []
-  },
-  {
-    "id": "2c850137ee04125b",
-    "title": "Congress has a golden opportunity to act against data centers",
-    "url": "https://www.wordsinsearchlight.org/p/congress-has-a-golden-opportunity",
-    "author": "Ben Krauss",
-    "source": "Searchlight Institute",
-    "published": "2026-10-20T21:45:56.000Z",
-    "excerpt": "They shouldn’t miss it",
-    "topics": []
-  },
-  {
-    "id": "76abf93eb20fbb09",
-    "title": "Hot takes & pensées #UEA2026",
-    "url": "https://marketurbanism.com/2026/10/20/hot-takes-pensees-uea2026/",
-    "author": "Salim Furth",
-    "source": "Market Urbanism",
-    "published": "2026-10-20T15:54:00.000Z",
-    "excerpt": "My favorite conference of the year is always the Urban Economics Association annual meeting, which is small, collegial, and technical. In 2024 and 2025, I published my notes on interesting papers. I think I went a little overboard this year and included virtually every paper I…",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "7ffe2a5155232a03",
-    "title": "5 Questions with Joshua Achiam",
-    "url": "https://policygradients.thefai.org/p/5-questions-with-joshua-achiam",
-    "author": "Geneva Kirk Drayson",
-    "source": "Policy Gradients",
-    "published": "2026-10-20T15:35:21.000Z",
-    "excerpt": "An Interview with FAI’s Newest Non-resident Senior Fellow",
-    "topics": []
-  },
-  {
-    "id": "9363e1553adcfc96",
-    "title": "A housing news roundup: national with New Mexico flavors",
-    "url": "https://stephnakhleh.substack.com/p/a-housing-news-roundup-national-with",
-    "author": "Stephanie Nakhleh",
-    "source": "We Can Have Nice Things",
-    "published": "2026-10-20T14:30:11.000Z",
-    "excerpt": "If you were forced to remodel your kitchen by mailing checks to five contractors who never talked to each other, never sent you any photos, and who refused to tell you what you’re getting for your money, you would probably protest.",
     "topics": [
       "housing-zoning"
     ]
