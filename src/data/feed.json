@@ -1,5 +1,28 @@
 [
   {
+    "id": "56e71556a7448c62",
+    "title": "In Praise of Inefficiency",
+    "url": "https://kk.org/thetechnium/in-praise-of-inefficiency/",
+    "author": "Kevin Kelly",
+    "source": "The Technium",
+    "published": "2026-12-22T00:16:15.000Z",
+    "excerpt": "Engineers worship efficiency. It is the north star in their designs. Efficiency is also something ordinary people strive to attain in their own lives. We all want to waste less of our energy and make better use of our time. … Continue reading →",
+    "topics": [
+      "energy-transmission"
+    ]
+  },
+  {
+    "id": "656d8673d7924d05",
+    "title": "Monday discussion post",
+    "url": "https://www.slowboring.com/p/monday-discussion-post-abd",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-21T23:00:59.000Z",
+    "excerpt": "Slow Boring is on vacation!",
+    "topics": []
+  },
+  {
     "id": "6c7dbc2a6841af0c",
     "title": "Who Benefits from U.S. Permitting Reform?",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/who-benefits-from-u-s-permitting-reform.html",
@@ -5374,28 +5397,6 @@
     "source": "The Rebuild",
     "published": "2026-10-22T12:30:37.000Z",
     "excerpt": "Subpoenas are not a substitute for supply",
-    "topics": []
-  },
-  {
-    "id": "e22e732582860f65",
-    "title": "Introducing our housing dashboard",
-    "url": "https://citythatworks.substack.com/p/introducing-our-housing-dashboard",
-    "author": "Conor Durkin",
-    "source": "A City That Works",
-    "published": "2026-10-22T12:00:46.000Z",
-    "excerpt": "Chicago’s housing shortage: now in a visual format",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "9fe9f826781bcabd",
-    "title": "The US-China Hotline for Super Intelligence is a great step forward.",
-    "url": "https://policygradients.thefai.org/p/the-us-china-hotline-for-super-intelligence",
-    "author": "Chris Harig",
-    "source": "Policy Gradients",
-    "published": "2026-10-21T15:52:25.000Z",
-    "excerpt": "Hotlines with China have a poor track record. Can we do better?",
     "topics": []
   }
 ]
