@@ -1,5 +1,47 @@
 [
   {
+    "id": "bdfff98795b35583",
+    "title": "Bring back the boarding house",
+    "url": "https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american",
+    "author": "Virginia Postrel",
+    "source": "The Works in Progress Newsletter",
+    "published": "2026-12-22T11:16:08.000Z",
+    "excerpt": "Rooming houses helped millions of Americans move to opportunity. After decades of decline, technology and some ingenious lawyering may give them another chance.",
+    "topics": []
+  },
+  {
+    "id": "0ed15e03ddb81d4f",
+    "title": "The Greatest Story on Earth Is Missing a First Chapter",
+    "url": "https://www.derekthompson.org/p/nobody-knows-what-life-is",
+    "author": "Derek Thompson",
+    "source": "Derek Thompson",
+    "person": "derek-thompson",
+    "published": "2026-12-22T11:02:15.000Z",
+    "excerpt": "What is the origin of life?",
+    "topics": []
+  },
+  {
+    "id": "ea5f471662c6b5c2",
+    "title": "The seven biggest myths about American politics",
+    "url": "https://www.slowboring.com/p/the-seven-biggest-myths-about-american",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-22T11:02:08.000Z",
+    "excerpt": "Getting this right is core to my worldview",
+    "topics": []
+  },
+  {
+    "id": "6bb4913be3eb654c",
+    "title": "Part 2 of Our Interview with Councilmember Christina Henderson",
+    "url": "https://capitalcommonsense.com/p/part-2-of-our-interview-with-councilmember",
+    "author": "Ashley Schapitl",
+    "source": "Capital Commonsense",
+    "published": "2026-12-22T11:02:01.000Z",
+    "excerpt": "Today we are running part 2 of our conversation with Councilmember Henderson, which covered the District’s broader economic challenges and stagnant population, following a robust discussion of health care and how to combat Medicaid provider fraud.",
+    "topics": []
+  },
+  {
     "id": "56e71556a7448c62",
     "title": "In Praise of Inefficiency",
     "url": "https://kk.org/thetechnium/in-praise-of-inefficiency/",
@@ -5355,48 +5397,6 @@
     "source": "The Abundance and Growth Blog",
     "published": "2026-10-23T13:04:13.000Z",
     "excerpt": "A quarterly update on Abundance and Growth",
-    "topics": []
-  },
-  {
-    "id": "4763c17aff0168cf",
-    "title": "The AI Story Wall Street Doesn’t Want to Hear",
-    "url": "https://www.derekthompson.org/p/the-ai-story-wall-street-doesnt-want",
-    "author": "Derek Thompson",
-    "source": "Derek Thompson",
-    "person": "derek-thompson",
-    "published": "2026-10-23T10:56:29.000Z",
-    "excerpt": "How much money is AI actually making? “The market is panicking right now,” one analyst said, “because the market is saying, ‘We don’t know.’”",
-    "topics": []
-  },
-  {
-    "id": "560b61da114253ef",
-    "title": "Against supplements",
-    "url": "https://worksinprogress.co/issue/against-supplements/",
-    "source": "Works in Progress",
-    "published": "2026-10-23T10:15:44.000Z",
-    "excerpt": "My methods and my madness.",
-    "topics": []
-  },
-  {
-    "id": "59fc6801d64baf3e",
-    "title": "Right of Way Ep. 10: A Song of Pipes and Wires",
-    "url": "https://www.greentape.pub/p/right-of-way-ep-10-a-song-of-pipes",
-    "author": "Thomas Hochman",
-    "source": "Green Tape",
-    "published": "2026-10-22T20:55:58.000Z",
-    "excerpt": "w/ Senator Alan Armstrong",
-    "topics": [
-      "permitting-nepa"
-    ]
-  },
-  {
-    "id": "edf7d7f8b3d1241e",
-    "title": "Trump’s Corruption Is a Scandal, Not a Cost Strategy",
-    "url": "https://www.therebuild.pub/p/trumps-corruption-is-a-scandal-not",
-    "author": "Gary Winslett",
-    "source": "The Rebuild",
-    "published": "2026-10-22T12:30:37.000Z",
-    "excerpt": "Subpoenas are not a substitute for supply",
     "topics": []
   }
 ]
