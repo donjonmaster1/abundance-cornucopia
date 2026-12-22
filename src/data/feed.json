@@ -1,5 +1,38 @@
 [
   {
+    "id": "4be7774b063a7d8e",
+    "title": "Tuesday discussion post",
+    "url": "https://www.slowboring.com/p/tuesday-discussion-post-7e6",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-22T23:00:53.000Z",
+    "excerpt": "Slow Boring is on vacation!",
+    "topics": []
+  },
+  {
+    "id": "41c95c13afc8096b",
+    "title": "Critiques of Progress, Pt. 3: The Destruction of Community and the Thinning Out of Relationships",
+    "url": "https://humanprogress.org/critiques-of-progress-pt-3-the-destruction-of-community-and-the-thinning-out-of-relationships/",
+    "author": "Saul Zimet",
+    "source": "HumanProgress",
+    "published": "2026-12-22T17:20:35.000Z",
+    "excerpt": "Summary: Today marks the third installment of a new series of essays on HumanProgress.org written by Dr. Stephen Davies titled “Critiques of Progress.” Each of the fifteen essays in this monthly series will examine the origins, nature, and validity of recurring critiques of the…",
+    "topics": []
+  },
+  {
+    "id": "34f127b1399e134c",
+    "title": "Living in the past",
+    "url": "https://marketurbanism.com/2026/12/22/living-in-the-past/",
+    "author": "Salim Furth",
+    "source": "Market Urbanism",
+    "published": "2026-12-22T17:08:34.000Z",
+    "excerpt": "In the previous post, we got to explore when each US county was at its peak of the US population. Here, Claude and I use the same data to identify counties that peaked within a few years of their founding and then went into decline. In the northern plains, along the ridges of…",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
     "id": "bdfff98795b35583",
     "title": "Bring back the boarding house",
     "url": "https://www.worksinprogress.news/p/the-fall-and-rise-of-the-american",
@@ -5367,36 +5400,6 @@
     "source": "The Technium",
     "published": "2026-10-23T17:00:00.000Z",
     "excerpt": "The internet archive’s Wayback Machine library is a planetary treasure. It preserves the archive of the web. Don’t let publishers take it down. Why the Internet Needs a Memory PDOOM is a great music video slopcore with a very SILO … Continue reading →",
-    "topics": []
-  },
-  {
-    "id": "c565b357afd4f808",
-    "title": "Why Sweden has no minimum wage and so many billionaires",
-    "url": "https://abio.substack.com/p/why-sweden-has-no-minimum-wage-and",
-    "author": "Abi Olvera",
-    "source": "Positive Sum",
-    "published": "2026-10-23T16:47:10.000Z",
-    "excerpt": "Sweden’s universal safety net relies on saying no to programs that target small groups.",
-    "topics": []
-  },
-  {
-    "id": "dd22713d08d2ddee",
-    "title": "Newly Discovered Knowledge Abundifies Diamonds",
-    "url": "https://galepooley.substack.com/p/newly-discovered-knowledge-abundifies",
-    "author": "Gale Pooley",
-    "source": "Gale Winds",
-    "published": "2026-10-23T16:01:25.000Z",
-    "excerpt": "It’s better to make, rather than mine diamonds.",
-    "topics": []
-  },
-  {
-    "id": "a69a6d6f4a58546c",
-    "title": "Progress Report Q326",
-    "url": "https://www.abundanceandgrowth.org/p/progress-report-q326",
-    "author": "Matt Clancy",
-    "source": "The Abundance and Growth Blog",
-    "published": "2026-10-23T13:04:13.000Z",
-    "excerpt": "A quarterly update on Abundance and Growth",
     "topics": []
   }
 ]
