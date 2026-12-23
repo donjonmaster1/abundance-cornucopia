@@ -1,5 +1,57 @@
 [
   {
+    "id": "5a4c085880f21f10",
+    "title": "Happy Holidays and Farewell!",
+    "url": "https://www.therebuild.pub/p/happy-holidays-and-farewell",
+    "author": "Tahra Hoops",
+    "source": "The Rebuild",
+    "published": "2026-12-23T12:08:34.000Z",
+    "excerpt": "I’m moving on but the Rebuild will continue!",
+    "topics": []
+  },
+  {
+    "id": "ba31030b175de780",
+    "title": "EIG’s Year in Review 2026",
+    "url": "https://agglomerations.eig.org/p/eigs-year-in-review-2026",
+    "author": "Economic Innovation Group",
+    "source": "Agglomerations (EIG)",
+    "published": "2026-12-23T11:31:12.000Z",
+    "excerpt": "Policy wins, highlights from our research, charts of the year, and more…",
+    "topics": []
+  },
+  {
+    "id": "66843a370f82aff0",
+    "title": "Sports and other parenting rackets",
+    "url": "https://www.slowboring.com/p/sports-and-other-parenting-rackets",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-23T11:02:06.000Z",
+    "excerpt": "Trying and only somewhat succeeding at avoiding the youth sports escalator",
+    "topics": []
+  },
+  {
+    "id": "418df9eefa43a31e",
+    "title": "Why Nobody Can Find a New Job",
+    "url": "https://www.derekthompson.org/p/why-nobody-you-know-can-find-a-new",
+    "author": "Derek Thompson",
+    "source": "Derek Thompson",
+    "person": "derek-thompson",
+    "published": "2026-12-23T11:02:02.000Z",
+    "excerpt": "New research shows AI is reducing hiring—in the strangest way possible",
+    "topics": []
+  },
+  {
+    "id": "4e06d230118d7a88",
+    "title": "Why does England have green belts?",
+    "url": "https://www.worksinprogress.news/p/why-does-england-have-green-belts",
+    "author": "Samuel Hughes",
+    "source": "The Works in Progress Newsletter",
+    "published": "2026-12-23T10:17:35.000Z",
+    "excerpt": "Urban England’s strangest feature is often attributed to a love of the countryside. But much of Europe shares its feelings without copying it.",
+    "topics": []
+  },
+  {
     "id": "4be7774b063a7d8e",
     "title": "Tuesday discussion post",
     "url": "https://www.slowboring.com/p/tuesday-discussion-post-7e6",
@@ -5348,58 +5400,6 @@
     "source": "Searchlight Institute",
     "published": "2026-10-25T22:52:00.000Z",
     "excerpt": "But voters don’t think the C-word is just about Trump",
-    "topics": []
-  },
-  {
-    "id": "75411549400656a1",
-    "title": "Theranos Was a Defense Tech Company",
-    "url": "https://lukechen.substack.com/p/theranos-was-a-defense-company",
-    "author": "Luke Chen",
-    "source": "Abundant Defense (Luke Chen)",
-    "published": "2026-10-25T21:01:42.000Z",
-    "excerpt": "Is defense tech headed for a Theranos moment?",
-    "topics": []
-  },
-  {
-    "id": "083bf1a650789a19",
-    "title": "3 thoughts on effective altruist comms",
-    "url": "https://blog.andymasley.com/p/3-thoughts-on-effective-altruist",
-    "author": "Andy Masley",
-    "source": "Andy Masley",
-    "published": "2026-10-25T12:41:33.000Z",
-    "excerpt": "A poke for more people to try communicating about the high-level ideas",
-    "topics": []
-  },
-  {
-    "id": "47722f7757ac3b71",
-    "title": "Reading List 10/24/26",
-    "url": "https://www.construction-physics.com/p/reading-list-102426",
-    "author": "Brian Potter",
-    "source": "Construction Physics",
-    "published": "2026-10-24T12:01:24.000Z",
-    "excerpt": "Minimum lot sizes, Boeing’s next 737 MAX, Fervo short sellers, Figure AI’s training data, and more.",
-    "topics": []
-  },
-  {
-    "id": "5c69db93dd299efc",
-    "title": "Housing on the Ballot: Here Are the Pro-Housing Progressives Ready to Win in November",
-    "url": "https://inpractice.yimbyaction.org/p/housing-on-the-ballot-here-are-the",
-    "author": "Laura Foote",
-    "source": "YIMBY In Practice",
-    "published": "2026-10-23T22:49:13.000Z",
-    "excerpt": "Around the country, progressives are building the case for more housing.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "1673d67b8faa09c5",
-    "title": "Weekly Links, 10/23/2026",
-    "url": "https://kk.org/thetechnium/weekly-links-10-23-2026/",
-    "author": "claudia",
-    "source": "The Technium",
-    "published": "2026-10-23T17:00:00.000Z",
-    "excerpt": "The internet archive’s Wayback Machine library is a planetary treasure. It preserves the archive of the web. Don’t let publishers take it down. Why the Internet Needs a Memory PDOOM is a great music video slopcore with a very SILO … Continue reading →",
     "topics": []
   }
 ]
