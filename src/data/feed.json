@@ -1,5 +1,62 @@
 [
   {
+    "id": "4cd6fab0ea6b5417",
+    "title": "Picking the quadruple lock: The case for a new civil service reform commission",
+    "url": "https://www.niskanencenter.org/picking-the-quadruple-lock-the-case-for-a-newcivil-service-reform-commission/",
+    "author": "Jacob Mitchell",
+    "source": "Niskanen Center",
+    "published": "2026-12-23T17:21:55.000Z",
+    "excerpt": "Reform of the civil service via statute is one of the hardest political activities a Congress can undertake. The post Picking the quadruple lock: The case for a new appeared first on Niskanen Center.",
+    "topics": [
+      "state-capacity"
+    ]
+  },
+  {
+    "id": "1b009aa6308811e5",
+    "title": "Wednesday assorted links",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/wednesday-assorted-links-585.html",
+    "author": "Tyler Cowen",
+    "source": "Marginal Revolution",
+    "person": "tyler-cowen",
+    "published": "2026-12-23T16:48:47.000Z",
+    "excerpt": "1. Does using AI in recruitment favor women? 2. Progress with respect to U.S. clinical trials. 3. Tariffs and the missing trade collapse? 4. From Engelsberg Ideas, a very good books of the year set of lists. Truly excellent, I am now subscribed (for free). Here is GPT on them…",
+    "topics": [
+      "science-innovation"
+    ]
+  },
+  {
+    "id": "089840b90f8af20f",
+    "title": "Zoning Fiefdoms: Euclid’s Ironic Legacy of Municipal Fragmentation",
+    "url": "https://marketurbanism.com/2026/12/23/zoning-fiefdoms-euclids-ironic-legacy-of-municipal-fragmentation/",
+    "author": "Charles Gardner",
+    "source": "Market Urbanism",
+    "published": "2026-12-23T16:26:07.000Z",
+    "excerpt": "It was a century ago last month that Justice George Sutherland of the United States Supreme Court, in conjunction with five other justices, formally issued the 6-3 majority opinion in Euclid v. Ambler that has been the cause of so much grief and spilled ink in the decades…",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "af360c2f18e3ee58",
+    "title": "Progress content to read, watch, and listen to over the break",
+    "url": "https://newsletter.rootsofprogress.org/p/progress-content-to-read-watch-and",
+    "author": "Jason Crawford",
+    "source": "The Roots of Progress",
+    "published": "2026-12-23T15:31:02.000Z",
+    "excerpt": "Claude proves the Riemann Hypothesis, BAAJA becomes law, 500 papers with fake data, the coffin-torpedo, and much more",
+    "topics": []
+  },
+  {
+    "id": "60f947eb134246f4",
+    "title": "Is Technological Stagnation Behind Construction’s Poor Productivity?",
+    "url": "https://www.construction-physics.com/p/is-technological-stagnation-behind",
+    "author": "Brian Potter",
+    "source": "Construction Physics",
+    "published": "2026-12-23T14:03:49.000Z",
+    "excerpt": "A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.",
+    "topics": []
+  },
+  {
     "id": "5a4c085880f21f10",
     "title": "Happy Holidays and Farewell!",
     "url": "https://www.therebuild.pub/p/happy-holidays-and-farewell",
@@ -5348,58 +5405,6 @@
     "source": "Lyman Stone",
     "published": "2026-10-26T18:02:58.000Z",
     "excerpt": "An Inquiry into the “Census of Quirinius”",
-    "topics": []
-  },
-  {
-    "id": "da3e2f7e320dc52e",
-    "title": "The Affordability Report: Week of October 26th",
-    "url": "https://www.therebuild.pub/p/the-affordability-report-week-of-d00",
-    "author": "Tahra Hoops",
-    "source": "The Rebuild",
-    "published": "2026-10-26T16:50:56.000Z",
-    "excerpt": "The midterms are mere days away!",
-    "topics": []
-  },
-  {
-    "id": "7067b7619feb0eb0",
-    "title": "The end of casual sex",
-    "url": "https://worksinprogress.co/issue/young-prudes/",
-    "source": "Works in Progress",
-    "published": "2026-10-26T11:23:34.000Z",
-    "excerpt": "The baby bust is bringing back the prude.",
-    "topics": []
-  },
-  {
-    "id": "3cfd45c5d91561c5",
-    "title": "Do Not Remove This Tag",
-    "url": "https://www.eatingpolicy.com/p/do-not-remove-this-tag",
-    "author": "Marina Nitze",
-    "source": "Eating Policy",
-    "person": "jennifer-pahlka",
-    "published": "2026-10-26T11:04:00.000Z",
-    "excerpt": "Why agency mythos around the Paperwork Reduction Act has ultimately doomed it",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "93c219b95de5575a",
-    "title": "Immigrants Aren’t Coming to Blow You Up in a Terrorist Attack",
-    "url": "https://www.alexnowrasteh.com/p/immigrants-arent-coming-to-blow-you",
-    "author": "Alex Nowrasteh",
-    "source": "Alex Nowrasteh",
-    "published": "2026-10-26T09:20:38.000Z",
-    "excerpt": "Part 5 of What People Really Care About When They’re Mad About Immigration",
-    "topics": []
-  },
-  {
-    "id": "5d6ebdc7680170ec",
-    "title": "It’s the corruption, stupid",
-    "url": "https://www.wordsinsearchlight.org/p/its-the-corruption-stupid",
-    "author": "Henry White",
-    "source": "Searchlight Institute",
-    "published": "2026-10-25T22:52:00.000Z",
-    "excerpt": "But voters don’t think the C-word is just about Trump",
     "topics": []
   }
 ]
