@@ -1,5 +1,18 @@
 [
   {
+    "id": "5aada252b24b70e7",
+    "title": "Economic Development and the Production of Eminent Individuals",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html",
+    "author": "Tyler Cowen",
+    "source": "Marginal Revolution",
+    "person": "tyler-cowen",
+    "published": "2026-12-24T07:08:45.000Z",
+    "excerpt": "Why do some societies produce far more remembered scientists, writers, entrepreneurs, and leaders than others? We link the cross-verified database of notable people to the Maddison Project Database, building a panel of 77 countries and 594 birth-decade cells holding roughly…",
+    "topics": [
+      "science-innovation"
+    ]
+  },
+  {
     "id": "ee58bf5adcfcd2a1",
     "title": "Wednesday discussion post",
     "url": "https://www.slowboring.com/p/wednesday-discussion-post-1ae",
@@ -5397,18 +5410,6 @@
     "excerpt": "[Update: Lyman Stone’s analyses (by Claude) make the program look potentially more impactful than we initially thought. It’s first-cut work and the standard errors are big, but it’s possible that the New Homes Bonus was a significant contributor to homebuilding in…",
     "topics": [
       "housing-zoning"
-    ]
-  },
-  {
-    "id": "e7e59dd1d3915d16",
-    "title": "We Need Rosie from the Jetsons, Not Another Chatbot",
-    "url": "https://infrastory.substack.com/p/we-need-rosie-from-the-jetsons-not",
-    "author": "Jonathan English",
-    "source": "Infrastory",
-    "published": "2026-10-27T20:05:03.000Z",
-    "excerpt": "The inventions that did the most for ordinary people took over unpaid work. We are overdue for another.",
-    "topics": [
-      "transit-infrastructure-costs"
     ]
   }
 ]
