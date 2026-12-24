@@ -1,5 +1,48 @@
 [
   {
+    "id": "2a65a898b6926929",
+    "title": "I’m giving what I can and you should too",
+    "url": "https://www.slowboring.com/p/im-giving-what-i-can-and-you-should",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-24T16:01:01.000Z",
+    "excerpt": "Committing yourself to helping others",
+    "topics": []
+  },
+  {
+    "id": "0b56b33fde2ddb3e",
+    "title": "Ten Facts about the Job Market for Twenty-Somethings",
+    "url": "https://agglomerations.eig.org/p/ten-facts-about-the-job-market-for",
+    "author": "Ben Glasner",
+    "source": "Agglomerations (EIG)",
+    "published": "2026-12-24T14:02:29.000Z",
+    "excerpt": "The labor market is tough for young adults right now. Women in their twenties without college degrees have been hit the hardest.",
+    "topics": []
+  },
+  {
+    "id": "064f66563b500d32",
+    "title": "“The Argument” podcast, ad free: Gov. Kathy Hochul joins us LIVE",
+    "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-gov",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-24T11:01:09.000Z",
+    "excerpt": "Stream this week’s episode without ads and get the transcript and show notes.",
+    "topics": []
+  },
+  {
+    "id": "73fd9ecdab9e9259",
+    "title": "The case for a “hardwired” A.I. pause",
+    "url": "https://www.slowboring.com/p/the-case-for-a-hardwired-ai-pause",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-24T11:01:01.000Z",
+    "excerpt": "Plus digital ID, some movie recommendations, and an abundance agenda for pharmaceuticals",
+    "topics": []
+  },
+  {
     "id": "5aada252b24b70e7",
     "title": "Economic Development and the Production of Eminent Individuals",
     "url": "https://marginalrevolution.com/marginalrevolution/2026/12/economic-development-and-the-production-of-eminent-individuals.html",
@@ -5367,49 +5410,5 @@
     "published": "2026-10-28T13:40:52.000Z",
     "excerpt": "Illegal immigrants reduce government deficits",
     "topics": []
-  },
-  {
-    "id": "b348dde1703e1ce8",
-    "title": "Some favorite lesser-known books",
-    "url": "https://blog.andymasley.com/p/some-favorite-lesser-known-books",
-    "author": "Andy Masley",
-    "source": "Andy Masley",
-    "published": "2026-10-28T12:09:32.000Z",
-    "excerpt": "Which aren't Parfit or Borges or Orwell",
-    "topics": []
-  },
-  {
-    "id": "6c22c5676b7e7154",
-    "title": "Tentative agreement on how science should be supported?",
-    "url": "https://www.abundanceandgrowth.org/p/tentative-agreement-on-how-science",
-    "author": "Matt Clancy",
-    "source": "The Abundance and Growth Blog",
-    "published": "2026-10-28T11:04:15.000Z",
-    "excerpt": "A “what we’re reading” spotlight",
-    "topics": [
-      "science-innovation"
-    ]
-  },
-  {
-    "id": "be8aba821edafa31",
-    "title": "Young prudes",
-    "url": "https://www.worksinprogress.news/p/young-prudes",
-    "author": "Aria Schrecker",
-    "source": "The Works in Progress Newsletter",
-    "published": "2026-10-28T10:47:16.000Z",
-    "excerpt": "The end of casual sex",
-    "topics": []
-  },
-  {
-    "id": "3acbe48150ca9ebc",
-    "title": "Paying for results",
-    "url": "https://marketurbanism.com/2026/10/28/paying-for-results/",
-    "author": "Salim Furth",
-    "source": "Market Urbanism",
-    "published": "2026-10-28T07:11:00.000Z",
-    "excerpt": "[Update: Lyman Stone’s analyses (by Claude) make the program look potentially more impactful than we initially thought. It’s first-cut work and the standard errors are big, but it’s possible that the New Homes Bonus was a significant contributor to homebuilding in…",
-    "topics": [
-      "housing-zoning"
-    ]
   }
 ]
