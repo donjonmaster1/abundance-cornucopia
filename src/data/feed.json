@@ -1,5 +1,16 @@
 [
   {
+    "id": "ee58bf5adcfcd2a1",
+    "title": "Wednesday discussion post",
+    "url": "https://www.slowboring.com/p/wednesday-discussion-post-1ae",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-23T23:01:19.000Z",
+    "excerpt": "Slow Boring is on vacation!",
+    "topics": []
+  },
+  {
     "id": "4cd6fab0ea6b5417",
     "title": "Picking the quadruple lock: The case for a new civil service reform commission",
     "url": "https://www.niskanencenter.org/picking-the-quadruple-lock-the-case-for-a-newcivil-service-reform-commission/",
@@ -54,6 +65,16 @@
     "source": "Construction Physics",
     "published": "2026-12-23T14:03:49.000Z",
     "excerpt": "A claim you often see when construction’s poor productivity record comes up is that construction technology is stagnant: that the tools and methods we use to put up buildings doesn’t seem to have changed much in decades.",
+    "topics": []
+  },
+  {
+    "id": "eb8b43c708e6ba8a",
+    "title": "Walmart vs. the FED: A Christmas Dinner Story",
+    "url": "https://galepooley.substack.com/p/walmart-vs-the-fed-a-christmas-dinner",
+    "author": "Gale Pooley",
+    "source": "Gale Winds",
+    "published": "2026-12-23T13:01:53.000Z",
+    "excerpt": "The FED inflates while Walmart innovates.",
     "topics": []
   },
   {
@@ -117,6 +138,38 @@
     "person": "matt-yglesias",
     "published": "2026-12-22T23:00:53.000Z",
     "excerpt": "Slow Boring is on vacation!",
+    "topics": []
+  },
+  {
+    "id": "801d224f65c73147",
+    "title": "Abundance Wins in 2026",
+    "url": "https://theabundantfuture.substack.com/p/abundance-wins-in-2026",
+    "author": "Derek Kaufman",
+    "source": "The Abundant Future",
+    "published": "2026-12-22T19:52:59.000Z",
+    "excerpt": "In January, we laid out what this movement needed to do. Here’s how it went, and what comes next.",
+    "topics": []
+  },
+  {
+    "id": "157454113f70cb95",
+    "title": "All I Want for Christmas is Single-Family Housing",
+    "url": "https://lymanstone.substack.com/p/all-i-want-for-christmas-is-single",
+    "author": "Lyman Stone",
+    "source": "Lyman Stone",
+    "published": "2026-12-22T18:42:16.000Z",
+    "excerpt": "Unwrap a new SFH and inside you’ll find a baby",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "f55ab49ceea7190f",
+    "title": "A promising budget update",
+    "url": "https://citythatworks.substack.com/p/a-promising-budget-update",
+    "author": "Richard Day",
+    "source": "A City That Works",
+    "published": "2026-12-22T18:34:18.000Z",
+    "excerpt": "Yikes. Slightly Better. Much Better?",
     "topics": []
   },
   {
@@ -184,6 +237,18 @@
     "topics": []
   },
   {
+    "id": "a83e6c84d33c401b",
+    "title": "Housing “Supply Shock” Articles Are Correct but not Interesting",
+    "url": "https://precon.substack.com/p/housing-supply-shock-articles-are",
+    "author": "Mike Fellman",
+    "source": "Housing Hell",
+    "published": "2026-12-22T02:16:32.000Z",
+    "excerpt": "What would happen to housing prices and rents if housing magically appeared out of thin air?",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
     "id": "56e71556a7448c62",
     "title": "In Praise of Inefficiency",
     "url": "https://kk.org/thetechnium/in-praise-of-inefficiency/",
@@ -222,6 +287,18 @@
     ]
   },
   {
+    "id": "171fc9bb5725f522",
+    "title": "The World of 2009",
+    "url": "https://infrastory.substack.com/p/the-world-of-2009",
+    "author": "Jonathan English",
+    "source": "Infrastory",
+    "published": "2026-12-21T19:44:10.000Z",
+    "excerpt": "How quickly the conventional wisdom changes",
+    "topics": [
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
     "id": "929e9a412239e15e",
     "title": "When did you peak?",
     "url": "https://marketurbanism.com/2026/12/21/when-did-you-peak/",
@@ -232,6 +309,16 @@
     "topics": [
       "housing-zoning"
     ]
+  },
+  {
+    "id": "3d02a59ef01057c1",
+    "title": "Deer whistles don’t work to stop animal-vehicle crashes, so why is the County recommending them?",
+    "url": "https://stephnakhleh.substack.com/p/deer-whistles-dont-work-to-stop-animal",
+    "author": "Stephanie Nakhleh",
+    "source": "We Can Have Nice Things",
+    "published": "2026-12-21T16:27:45.000Z",
+    "excerpt": "Earlier this month, the Los Alamos Police Department issued a road-safety press release letting the public know it had about 100 “deer alert whistles” to give away.",
+    "topics": []
   },
   {
     "id": "0cb987198469f932",
@@ -5323,88 +5410,5 @@
     "topics": [
       "transit-infrastructure-costs"
     ]
-  },
-  {
-    "id": "5bc8e0ca8308a5a3",
-    "title": "Never vote for a millenarian",
-    "url": "https://stephnakhleh.substack.com/p/never-vote-for-a-millenarian",
-    "author": "Stephanie Nakhleh",
-    "source": "We Can Have Nice Things",
-    "published": "2026-10-27T14:03:24.000Z",
-    "excerpt": "Distrust any candidate who assumes there will be no future",
-    "topics": []
-  },
-  {
-    "id": "97a91b74b5c8547f",
-    "title": "The State of Affordability: What Democrats Got Right on Raising Kids",
-    "url": "https://www.therebuild.pub/p/the-state-of-affordability-what-democrats-981",
-    "author": "Tahra Hoops",
-    "source": "The Rebuild",
-    "published": "2026-10-27T13:50:58.000Z",
-    "excerpt": "We are exactly one week away from the Midterms, and nearing the end of our series on the State of Affordability!",
-    "topics": []
-  },
-  {
-    "id": "544add4b5939134a",
-    "title": "Right of Way Ep. 11: Nearing the Goal Line",
-    "url": "https://www.greentape.pub/p/right-of-way-ep-11-nearing-the-goal",
-    "author": "Thomas Hochman",
-    "source": "Green Tape",
-    "published": "2026-10-27T13:06:29.000Z",
-    "excerpt": "w/ Chairman Bruce Westerman",
-    "topics": [
-      "permitting-nepa"
-    ]
-  },
-  {
-    "id": "07874f57a55a0d28",
-    "title": "Solutions for Chicago’s crisis response program",
-    "url": "https://citythatworks.substack.com/p/solutions-for-chicagos-crisis-response",
-    "author": "Michael Kaiser-Nyman",
-    "source": "A City That Works",
-    "published": "2026-10-27T12:03:32.000Z",
-    "excerpt": "A promising program with knotty implementation challenges",
-    "topics": []
-  },
-  {
-    "id": "7172c032a0499e8c",
-    "title": "A Proposal for Universal National Service",
-    "url": "https://kk.org/thetechnium/a-proposal-for-universal-national-service/",
-    "author": "Kevin Kelly",
-    "source": "The Technium",
-    "published": "2026-10-27T11:00:00.000Z",
-    "excerpt": "Every young person between the ages of 18 and 21 should provide 2 years of mandatory national service. Accepted service goes beyond military service and includes civilian service like teaching, or construction, or emergency response. Everyone serves. There are no … Continue…",
-    "topics": []
-  },
-  {
-    "id": "10716521c1f97744",
-    "title": "What Is 'You Can See Everything' Really About?",
-    "url": "https://www.derekthompson.org/p/what-is-you-can-see-everything-actually",
-    "author": "Derek Thompson",
-    "source": "Derek Thompson",
-    "person": "derek-thompson",
-    "published": "2026-10-27T09:03:26.000Z",
-    "excerpt": "Three theories",
-    "topics": []
-  },
-  {
-    "id": "f4a2c045189352ba",
-    "title": "How to counter the bipartisan tax revolt",
-    "url": "https://www.wordsinsearchlight.org/p/how-to-counter-the-bipartisan-tax",
-    "author": "Ashley Schapitl",
-    "source": "Searchlight Institute",
-    "published": "2026-10-26T22:01:49.000Z",
-    "excerpt": "Fund the tax police",
-    "topics": []
-  },
-  {
-    "id": "43305e89e7d6266d",
-    "title": "What Census Was Luke Talking About?",
-    "url": "https://lymanstone.substack.com/p/what-census-was-luke-talking-about",
-    "author": "Lyman Stone",
-    "source": "Lyman Stone",
-    "published": "2026-10-26T18:02:58.000Z",
-    "excerpt": "An Inquiry into the “Census of Quirinius”",
-    "topics": []
   }
 ]
