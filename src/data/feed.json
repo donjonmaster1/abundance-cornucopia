@@ -1,5 +1,36 @@
 [
   {
+    "id": "6e1ebdbb792c00c1",
+    "title": "Friday discussion post",
+    "url": "https://www.slowboring.com/p/friday-discussion-post-e46",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-25T23:00:53.000Z",
+    "excerpt": "Slow Boring is on vacation!",
+    "topics": []
+  },
+  {
+    "id": "80cea61e3113bb9f",
+    "title": "How the Great Enrichment Began | Podcast Highlights",
+    "url": "https://humanprogress.org/how-the-great-enrichment-began-podcast-highlights/",
+    "author": "Saul Zimet",
+    "source": "HumanProgress",
+    "published": "2026-12-25T19:44:02.000Z",
+    "excerpt": "Listen to the podcast or read the full transcript here. My name is Marian Tupy. I’m the founder and editor of HumanProgress.org and a senior fellow at the Cato Institute in Washington, DC. Joining me today is Stephen Davies, an economic and intellectual historian at the…",
+    "topics": []
+  },
+  {
+    "id": "3cd4545f32c6f6e9",
+    "title": "Stephen Davies: How the Great Enrichment Began",
+    "url": "https://humanprogress.org/stephen-davies-how-the-great-enrichment-began/",
+    "author": "Saul Zimet",
+    "source": "HumanProgress",
+    "published": "2026-12-25T19:33:03.000Z",
+    "excerpt": "The post Stephen Davies: How the Great Enrichment Began appeared first on Human Progress.",
+    "topics": []
+  },
+  {
     "id": "4dc4199e8a37fda7",
     "title": "Thursday discussion post",
     "url": "https://www.slowboring.com/p/thursday-discussion-post-341",
@@ -5381,35 +5412,5 @@
       "housing-zoning",
       "permitting-nepa"
     ]
-  },
-  {
-    "id": "478f0859fc2fae33",
-    "title": "Nobody wants to pay for incompetence",
-    "url": "https://www.wordsinsearchlight.org/p/nobody-wants-to-pay-for-incompetence",
-    "author": "Marc J. Dunkelman",
-    "source": "Searchlight Institute",
-    "published": "2026-10-28T22:12:09.000Z",
-    "excerpt": "Americans just want their tax dollars spent wisely",
-    "topics": []
-  },
-  {
-    "id": "399a4178976a60fa",
-    "title": "The facts that matter about retiring in America",
-    "url": "https://agglomerations.eig.org/p/the-facts-that-matter-about-retiring",
-    "author": "Ben Glasner",
-    "source": "Agglomerations (EIG)",
-    "published": "2026-10-28T17:00:17.000Z",
-    "excerpt": "Too many workers lack access to retirement plans.",
-    "topics": []
-  },
-  {
-    "id": "e21613234c00cc84",
-    "title": "Why Young People Are Organizing Around Abundance",
-    "url": "https://theabundantfuture.substack.com/p/why-young-people-are-organizing-around",
-    "author": "Victoria Ren",
-    "source": "The Abundant Future",
-    "published": "2026-10-28T16:39:26.000Z",
-    "excerpt": "A guest piece from the founders of Abundance Corps",
-    "topics": []
   }
 ]
