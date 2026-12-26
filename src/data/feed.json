@@ -1,5 +1,36 @@
 [
   {
+    "id": "c9cf5b7909fb64f4",
+    "title": "How to be human",
+    "url": "https://www.siliconcontinent.com/p/how-to-be-human",
+    "author": "Luis Garicano",
+    "source": "Silicon Continent",
+    "published": "2026-12-26T14:09:32.000Z",
+    "excerpt": "Some nuggets from Ezra Klein, Meghan O’Gieblyn and Ross Douthat on the good life in the age of AI.",
+    "topics": []
+  },
+  {
+    "id": "e64cccc31595a9ac",
+    "title": "Saturday discussion post",
+    "url": "https://www.slowboring.com/p/saturday-discussion-post-866",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-26T14:01:53.000Z",
+    "excerpt": "Slow Boring is on vacation!",
+    "topics": []
+  },
+  {
+    "id": "9e228c6ac4fbd053",
+    "title": "Top Construction Physics Posts of 2026, and Suggest a Post Idea",
+    "url": "https://www.construction-physics.com/p/top-construction-physics-posts-of",
+    "author": "Brian Potter",
+    "source": "Construction Physics",
+    "published": "2026-12-26T13:37:13.000Z",
+    "excerpt": "Construction Physics is taking a brief holiday break from the normal reading list this week.",
+    "topics": []
+  },
+  {
     "id": "6e1ebdbb792c00c1",
     "title": "Friday discussion post",
     "url": "https://www.slowboring.com/p/friday-discussion-post-e46",
@@ -31,6 +62,16 @@
     "topics": []
   },
   {
+    "id": "0479f058af41daa6",
+    "title": "Costcobundance",
+    "url": "https://galepooley.substack.com/p/costcobundance",
+    "author": "Gale Pooley",
+    "source": "Gale Winds",
+    "published": "2026-12-25T13:01:52.000Z",
+    "excerpt": "Since 1985, Costco’s hot dog and soda combo has become almost 4 to 10 times more abundant, its stock has delivered an 898-fold return, and its employee turnover rate is just one-tenth that of Walmart.",
+    "topics": []
+  },
+  {
     "id": "4dc4199e8a37fda7",
     "title": "Thursday discussion post",
     "url": "https://www.slowboring.com/p/thursday-discussion-post-341",
@@ -39,6 +80,16 @@
     "person": "matt-yglesias",
     "published": "2026-12-24T23:00:49.000Z",
     "excerpt": "Slow Boring is on vacation!",
+    "topics": []
+  },
+  {
+    "id": "ae8d8f900556b24b",
+    "title": "Make it easier for delivery drivers to park safely - and pocket $10 million in the process",
+    "url": "https://citythatworks.substack.com/p/make-it-easier-for-delivery-drivers",
+    "author": "John Lankford",
+    "source": "A City That Works",
+    "published": "2026-12-24T16:47:19.000Z",
+    "excerpt": "Smart Loading Zones can reduce double parking by commercial delivery vehicles and raise $10 million in revenue.",
     "topics": []
   },
   {
@@ -60,6 +111,16 @@
     "source": "Agglomerations (EIG)",
     "published": "2026-12-24T14:02:29.000Z",
     "excerpt": "The labor market is tough for young adults right now. Women in their twenties without college degrees have been hit the hardest.",
+    "topics": []
+  },
+  {
+    "id": "2435b86c95900a04",
+    "title": "The sneakily bad procedural rule tucked inside this budget",
+    "url": "https://citythatworks.substack.com/p/the-sneakily-bad-procedural-rule",
+    "author": "Richard Day",
+    "source": "A City That Works",
+    "published": "2026-12-24T13:02:21.000Z",
+    "excerpt": "Commissioners change. Agency rulemaking is forever.",
     "topics": []
   },
   {
@@ -5343,74 +5404,5 @@
     "published": "2026-10-29T12:04:35.000Z",
     "excerpt": "Life at the bottom isn’t a middle-class life with less money. It’s a different set of problems.",
     "topics": []
-  },
-  {
-    "id": "3b83b7498b006d13",
-    "title": "A higher lease tax is a bad idea",
-    "url": "https://citythatworks.substack.com/p/a-higher-lease-tax-is-a-bad-idea",
-    "author": "Conor Durkin",
-    "source": "A City That Works",
-    "published": "2026-10-29T12:04:06.000Z",
-    "excerpt": "Last week, Mayor Johnson released his proposed 2027 budget for the City of Chicago, which he has referred to as his “Fair Share Budget.” A few of the major centerpieces of this budget are significant tax hikes which the administration posits will force corporations to pay their…",
-    "topics": []
-  },
-  {
-    "id": "0311d11169a22d08",
-    "title": "Orphaned problems, panic procurement, and playable policy models",
-    "url": "https://www.abundanceandgrowth.org/p/orphaned-problems-panic-procurement",
-    "author": "Nisha Austin",
-    "source": "The Abundance and Growth Blog",
-    "published": "2026-10-29T11:02:18.000Z",
-    "excerpt": "What we’re reading, October 29, 2026",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "573f08f118e0ebfe",
-    "title": "I joined Scott Galloway on the Prof G Pod",
-    "url": "https://homeeconomics.substack.com/p/i-joined-scott-galloway-on-the-prof",
-    "author": "Aziz Sunderji",
-    "source": "Home Economics",
-    "published": "2026-10-29T10:03:10.000Z",
-    "excerpt": "My conversation with Scott Galloway and Kyla Scanlon about the housing crisis",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "a06b1ac37379b728",
-    "title": "This Week in Abundance",
-    "url": "https://georgetownabundance.substack.com/p/this-week-in-abundance-558",
-    "author": "Andrew Egorin",
-    "source": "Georgetown Abundance",
-    "published": "2026-10-29T01:42:35.000Z",
-    "excerpt": "October 28, 2026",
-    "topics": []
-  },
-  {
-    "id": "b661a6c221fc807d",
-    "title": "California’s Rules for Starter Homes are a Fixer-Upper",
-    "url": "https://cayimby.org/blog/californias-rules-for-starter-homes-are-a-fixer-upper/",
-    "author": "California YIMBY",
-    "source": "California YIMBY",
-    "published": "2026-10-28T23:25:58.000Z",
-    "excerpt": "Over the past decade, California home building has remained stuck at the lowest levels since World War II. A January 2026 report commissioned by UC Berkeley’s Possibility Lab attributes much of that slowdown to rules that forbid or delay housing… The post California’s Rules for…",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "6d14feb280ccef61",
-    "title": "Rent Too Damn High? Blame City Permitting Delays",
-    "url": "https://cayimby.org/blog/rent-too-damn-high-blame-city-permitting-delays/",
-    "author": "California YIMBY",
-    "source": "California YIMBY",
-    "published": "2026-10-28T23:19:13.000Z",
-    "excerpt": "A new study of 60 U.S. cities finds that cities that take longer to issue building permits for new homes tend to have higher rents. In “Where Is Housing Slow to Build, And Is It Getting Slower?” researchers found that… The post Rent Too Damn High? Blame City Permitting Delays…",
-    "topics": [
-      "housing-zoning",
-      "permitting-nepa"
-    ]
   }
 ]
