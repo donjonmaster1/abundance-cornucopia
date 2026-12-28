@@ -1,5 +1,16 @@
 [
   {
+    "id": "8c7691da861c48ed",
+    "title": "The 2028 Democratic presidential primary tiers",
+    "url": "https://www.slowboring.com/p/the-2028-democratic-presidential",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-28T11:01:50.000Z",
+    "excerpt": "It’s too soon — but actually not too soon — to figure out who’s going to win.",
+    "topics": []
+  },
+  {
     "id": "01411690749c26d4",
     "title": "Sunday Thread + Mailbag",
     "url": "https://www.slowboring.com/p/sunday-thread-mailbag-88d",
@@ -5393,17 +5404,5 @@
     "published": "2026-10-29T15:01:21.000Z",
     "excerpt": "Very Blue metros are the only ones that have outright lost jobs in the Trump second term.",
     "topics": []
-  },
-  {
-    "id": "0e9759b715678109",
-    "title": "Join us at Building Abundance: How Britain can flourish in the age of AI",
-    "url": "https://www.worksinprogress.news/p/join-us-at-building-abundance-how",
-    "author": "Sam Bowman",
-    "source": "The Works in Progress Newsletter",
-    "published": "2026-10-29T13:25:37.000Z",
-    "excerpt": "A Works in Progress conference on growth, state capacity and AI at the London School of Economics on December 3rd.",
-    "topics": [
-      "state-capacity"
-    ]
   }
 ]
