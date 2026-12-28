@@ -1,5 +1,39 @@
 [
   {
+    "id": "8438dbe6385caa68",
+    "title": "Come to Armenia",
+    "url": "https://worksinprogress.co/issue/come-to-armenia/",
+    "source": "Works in Progress",
+    "published": "2026-12-28T20:07:35.000Z",
+    "excerpt": "Restaurants that look good are often very good.",
+    "topics": []
+  },
+  {
+    "id": "669783225317ee9d",
+    "title": "17 thoughts on Trump’s war with Cuba",
+    "url": "https://www.slowboring.com/p/17-thoughts-on-trumps-war-with-cuba",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-28T15:30:46.000Z",
+    "excerpt": "Democrats are going to have to confront a rogue president",
+    "topics": []
+  },
+  {
+    "id": "7da0205c10f4684f",
+    "title": "Why AI Permitting Isn’t Speeding Up Construction (Yet)",
+    "url": "https://marginalrevolution.com/marginalrevolution/2026/12/why-ai-permitting-isnt-speeding-up-construction-yet.html",
+    "author": "Alex Tabarrok",
+    "source": "Marginal Revolution",
+    "person": "tyler-cowen",
+    "published": "2026-12-28T12:17:24.000Z",
+    "excerpt": "In a recent New York Times piece, Housing Is Expensive. Red Tape Makes It Worse. Could A.I. Help?, Conor Dougherty writes: Around the country, in tiny towns and the largest cities, local governments are looking to A.I. to bring a bit of order to the permit office. The idea has…",
+    "topics": [
+      "housing-zoning",
+      "permitting-nepa"
+    ]
+  },
+  {
     "id": "8c7691da861c48ed",
     "title": "The 2028 Democratic presidential primary tiers",
     "url": "https://www.slowboring.com/p/the-2028-democratic-presidential",
@@ -5372,37 +5406,5 @@
     "topics": [
       "housing-zoning"
     ]
-  },
-  {
-    "id": "2ba8a7682a9afdce",
-    "title": "A New Kind of Chemistry",
-    "url": "https://www.construction-physics.com/p/a-new-kind-of-chemistry",
-    "author": "Brian Potter",
-    "source": "Construction Physics",
-    "published": "2026-10-29T15:45:10.000Z",
-    "excerpt": "Thanks to Kyle Schiller at Marathon Fusion for conversations and information that informed this essay.",
-    "topics": []
-  },
-  {
-    "id": "c66c61a852004a1d",
-    "title": "The Homework: October 29, 2026",
-    "url": "https://cayimby.org/news-events/homework-newsletter/the-homework-october-29-2026/",
-    "author": "California YIMBY",
-    "source": "California YIMBY",
-    "published": "2026-10-29T15:45:00.000Z",
-    "excerpt": "Our November 2026 endorsements cover statewide races and six ballot measures; new research finds that cities with longer permit waits tend to have higher rents… and more The post The Homework: October 29, 2026 appeared first on California YIMBY.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "01ed4c30e997ddad",
-    "title": "The fastest-growing metros are also electoral tossups",
-    "url": "https://agglomerations.eig.org/p/the-fastest-growing-metros-are-also",
-    "author": "Kenan Fikri",
-    "source": "Agglomerations (EIG)",
-    "published": "2026-10-29T15:01:21.000Z",
-    "excerpt": "Very Blue metros are the only ones that have outright lost jobs in the Trump second term.",
-    "topics": []
   }
 ]
