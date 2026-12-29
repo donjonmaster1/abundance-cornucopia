@@ -1,5 +1,26 @@
 [
   {
+    "id": "1cde745bc083f5a6",
+    "title": "Ridiculous Predictions",
+    "url": "https://kk.org/thetechnium/ridiculous-predictions/",
+    "author": "Kevin Kelly",
+    "source": "The Technium",
+    "published": "2026-12-28T23:22:43.000Z",
+    "excerpt": "As a general rule, all predictions are wrong. The tiny fraction that are right are a rounding error. But some predictions are more productive than others. In the hope that some of my wrong predictions might be productive, I list … Continue reading →",
+    "topics": []
+  },
+  {
+    "id": "64f2d18c27558173",
+    "title": "Monday discussion post",
+    "url": "https://www.slowboring.com/p/monday-discussion-post-26f",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-28T23:00:59.000Z",
+    "excerpt": "Slow Boring is on vacation!",
+    "topics": []
+  },
+  {
     "id": "8438dbe6385caa68",
     "title": "Come to Armenia",
     "url": "https://worksinprogress.co/issue/come-to-armenia/",
@@ -5381,30 +5402,5 @@
     "published": "2026-10-30T16:02:43.000Z",
     "excerpt": "“I didn’t sell a thing for seven years”",
     "topics": []
-  },
-  {
-    "id": "9862fbf610cbefc4",
-    "title": "How to Give Money + Should You Quit Your Job?",
-    "url": "https://www.statecraft.pub/p/how-to-give-money-should-you-quit",
-    "author": "Santi Ruiz",
-    "source": "Statecraft",
-    "person": "santi-ruiz",
-    "published": "2026-10-30T12:03:33.000Z",
-    "excerpt": "“Now is the time to get in the game”",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "e0dff67873ce91dc",
-    "title": "Housing as Public Utility (Rent Control Done “Right”)",
-    "url": "https://precon.substack.com/p/housing-as-public-utility-rent-control",
-    "author": "Mike Fellman",
-    "source": "Housing Hell",
-    "published": "2026-10-30T05:05:42.000Z",
-    "excerpt": "Introduction",
-    "topics": [
-      "housing-zoning"
-    ]
   }
 ]
