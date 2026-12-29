@@ -1,5 +1,38 @@
 [
   {
+    "id": "1b085d75f4c77d76",
+    "title": "Tuesday discussion post",
+    "url": "https://www.slowboring.com/p/tuesday-discussion-post-1d5",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-29T23:00:45.000Z",
+    "excerpt": "Slow Boring is on vacation!",
+    "topics": []
+  },
+  {
+    "id": "45dda56663c6ef31",
+    "title": "For Most of History, Night Was a Time of Terror. Cheap, Abundant Light Changed That.",
+    "url": "https://humanprogress.org/for-most-of-history-night-was-a-time-of-terror-cheap-abundant-light-changed-that-2/",
+    "author": "Saul Zimet",
+    "source": "HumanProgress",
+    "published": "2026-12-29T19:01:42.000Z",
+    "excerpt": "Summary: For most of human history, nightfall brought widespread fear, as darkness concealed criminals, made travel hazardous, and fueled supernatural superstitions. Artificial light was expensive, scarce, and often dangerous. Innovations in lighting gradually made the night…",
+    "topics": []
+  },
+  {
+    "id": "3d915455ca0ef930",
+    "title": "My ten favorite Works in Progress essays from 2026",
+    "url": "https://www.worksinprogress.news/p/ten-favorites-from-2026",
+    "author": "Sam Bowman",
+    "source": "The Works in Progress Newsletter",
+    "published": "2026-12-29T18:36:03.000Z",
+    "excerpt": "Some of the Works in Progress essays I enjoyed the most this year: quicker buses, how Europe can grow, democracy’s next magic trick, and more.",
+    "topics": [
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
     "id": "33b5b9d61d0e3901",
     "title": "Your Brain Is Hiding Something From You",
     "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from",
@@ -1512,6 +1545,17 @@
     "published": "2026-12-14T13:47:40.000Z",
     "excerpt": "Humanism is best defended by holding specific complex values, not believing specific facts about philosophy of mind",
     "topics": []
+  },
+  {
+    "id": "c1eaad6ad278084a",
+    "title": "An environmentalist codes with Claude",
+    "url": "https://worksinprogress.co/issue/power-users/",
+    "source": "Works in Progress",
+    "published": "2026-12-14T12:06:59.000Z",
+    "excerpt": "How much energy does AI really need?",
+    "topics": [
+      "energy-transmission"
+    ]
   },
   {
     "id": "a420ccd2cd340194",
@@ -5356,53 +5400,6 @@
     "source": "The Abundant Future",
     "published": "2026-10-31T13:30:52.000Z",
     "excerpt": "Here’s what we’re watching for Tuesday.",
-    "topics": []
-  },
-  {
-    "id": "9c87eb38739640e0",
-    "title": "Reading List 10/31/26",
-    "url": "https://www.construction-physics.com/p/reading-list-103126",
-    "author": "Brian Potter",
-    "source": "Construction Physics",
-    "published": "2026-10-31T12:34:23.000Z",
-    "excerpt": "Space fiber optic cable manufacturing, nuclear district heating, Spain’s high-speed rail crash, China’s spaceplane, and more.",
-    "topics": [
-      "energy-transmission",
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "38fc141e2c6d32f9",
-    "title": "Pro-Housing Moderate & Conservatives Round Up",
-    "url": "https://inpractice.yimbyaction.org/p/pro-housing-moderate-and-conservatives",
-    "author": "Laura Foote",
-    "source": "YIMBY In Practice",
-    "published": "2026-10-31T11:31:14.000Z",
-    "excerpt": "They aren’t the same, but maybe they are?",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "1256a7dc37ccec29",
-    "title": "Washington DC: Our Two-Day Course in Transit Network Design",
-    "url": "https://humantransit.org/2026/10/washington-dc-our-two-day-course-in-transit-network-design.html",
-    "author": "Jarrett",
-    "source": "Human Transit",
-    "published": "2026-10-30T19:26:11.000Z",
-    "excerpt": "The post Washington DC: Our Two-Day Course in Transit Network Design appeared first on Human Transit.",
-    "topics": [
-      "transit-infrastructure-costs"
-    ]
-  },
-  {
-    "id": "5716dbef69bb6f78",
-    "title": "US Immigrant Share Growing at the Slowest Pace Since the 1960s",
-    "url": "https://www.alexnowrasteh.com/p/us-immigrant-share-growing-at-the",
-    "author": "David J. Bier",
-    "source": "Alex Nowrasteh",
-    "published": "2026-10-30T18:43:23.000Z",
-    "excerpt": "The Census Bureau’s most recent data released on October 29 shows the US population will decline without high rates of immigration.",
     "topics": []
   }
 ]
