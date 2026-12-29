@@ -1,5 +1,27 @@
 [
   {
+    "id": "33b5b9d61d0e3901",
+    "title": "Your Brain Is Hiding Something From You",
+    "url": "https://www.derekthompson.org/p/your-brain-is-hiding-something-from",
+    "author": "Derek Thompson",
+    "source": "Derek Thompson",
+    "person": "derek-thompson",
+    "published": "2026-12-29T11:02:24.000Z",
+    "excerpt": "The greatest mystery in the universe is inside your head",
+    "topics": []
+  },
+  {
+    "id": "116d87394dcf996c",
+    "title": "Reviewing my 2026 predictions",
+    "url": "https://www.slowboring.com/p/reviewing-my-2026-predictions",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-29T11:01:47.000Z",
+    "excerpt": "How I did (pretty well!) and why I’m not making predictions for 2027",
+    "topics": []
+  },
+  {
     "id": "1cde745bc083f5a6",
     "title": "Ridiculous Predictions",
     "url": "https://kk.org/thetechnium/ridiculous-predictions/",
@@ -5381,26 +5403,6 @@
     "source": "Alex Nowrasteh",
     "published": "2026-10-30T18:43:23.000Z",
     "excerpt": "The Census Bureau’s most recent data released on October 29 shows the US population will decline without high rates of immigration.",
-    "topics": []
-  },
-  {
-    "id": "ad2ac6fbea591994",
-    "title": "Weekly Links, 10/30/2026",
-    "url": "https://kk.org/thetechnium/weekly-links-10-30-2026/",
-    "author": "claudia",
-    "source": "The Technium",
-    "published": "2026-10-30T17:00:00.000Z",
-    "excerpt": "We now have a genuine world model in Google’s Genie4. Real time generation, volumetric, 3D navigation, language prompts. Awesome! Genie 4: A new generation of world simulation",
-    "topics": []
-  },
-  {
-    "id": "29850843b4acc530",
-    "title": "Leatherman Perseverance Creates Multi-Tool Abundance",
-    "url": "https://galepooley.substack.com/p/leatherman-perseverance-creates-multi",
-    "author": "Gale Pooley",
-    "source": "Gale Winds",
-    "published": "2026-10-30T16:02:43.000Z",
-    "excerpt": "“I didn’t sell a thing for seven years”",
     "topics": []
   }
 ]
