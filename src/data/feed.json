@@ -1,5 +1,109 @@
 [
   {
+    "id": "e69334833087f1ac",
+    "title": "OpenAI Says AI May Have Solved a Math Conjecture",
+    "url": "https://humanprogress.org/openai-says-ai-may-have-solved-a-math-conjecture/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-31T20:10:48.000Z",
+    "excerpt": "“OpenAI said on Saturday that it solved yet another of math’s Millennium Problems, a set of seven famously tough conjectures formalized by leading mathematicians in 2000. This time, OpenAI said it has proven the Birch and Swinnerton-Dyer conjecture, which concerns elliptic…",
+    "topics": []
+  },
+  {
+    "id": "bdd6688f9145024a",
+    "title": "Our Editor’s 2026 End-of-Year Missive",
+    "url": "https://humanprogress.org/our-editors-2026-end-of-year-missive/",
+    "author": "Saul Zimet",
+    "source": "HumanProgress",
+    "published": "2026-12-31T17:25:41.000Z",
+    "excerpt": "This year, the United States celebrated its 250th birthday. Since the Declaration of Independence on July 4, 1776, U.S. inflation-adjusted GDP per capita has risen by between 4,500 percent and 6,400 percent (depending on whether one counts fringe benefits). Life expectancy has…",
+    "topics": []
+  },
+  {
+    "id": "4b395e4b2d8db52c",
+    "title": "Apollo 8 Photos May Show a Nuclear Blast Over China",
+    "url": "https://humanprogress.org/apollo-8-photos-may-show-a-nuclear-blast-over-china/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-31T17:11:13.000Z",
+    "excerpt": "“When NASA’s Apollo 8 spacecraft splashed down on December 27, 1968, the three astronauts aboard had just made history as the first humans to loop around the moon. Nearly 60 years later, we may have just discovered another groundbreaking first accomplished during that…",
+    "topics": [
+      "energy-transmission"
+    ]
+  },
+  {
+    "id": "9a430248c3609efb",
+    "title": "Global Nuclear Capacity Under Construction Hits a 35-Year High",
+    "url": "https://humanprogress.org/global-nuclear-capacity-under-construction-hits-a-35-year-high/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-31T16:46:02.000Z",
+    "excerpt": "“The energy market impacts of the conflicts in the Middle East and the resulting disruptions to shipping through the Strait of Hormuz echo the oil crises of the 1970s. According to the World Energy Outlook 2026, issued on November 19, the current global moment should reinforce…",
+    "topics": [
+      "energy-transmission"
+    ]
+  },
+  {
+    "id": "471e1d2e551e2c96",
+    "title": "Thousands of Works Enter US Public Domain in 2027",
+    "url": "https://humanprogress.org/thousands-of-works-enter-us-public-domain-in-2027/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-31T16:44:58.000Z",
+    "excerpt": "“On January 1, 2027, thousands of copyrighted works from 1931 enter the US public domain, along with sound recordings from 1926. They will be free for all to copy, share, and build upon. It will be a monster year for films, with iconic renditions of Dracula, Frankenstein, and…",
+    "topics": []
+  },
+  {
+    "id": "602c6ad52a4d7bfe",
+    "title": "More Countries Report Multi-Hazard Warning Systems",
+    "url": "https://humanprogress.org/more-countries-report-multi-hazard-warning-systems/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-31T16:43:57.000Z",
+    "excerpt": "“The first half of 2026 brought major earthquakes, flash floods, wildfires and heat extremes, while an intensifying El Niño raises the odds of further extremes. Countries with more comprehensive multi-hazard early warning systems experience significantly lower disaster…",
+    "topics": []
+  },
+  {
+    "id": "bcb5135e2282c348",
+    "title": "BYD Rolls Out Free City Driving Assistance to Entry-Level Cars",
+    "url": "https://humanprogress.org/byd-rolls-out-free-city-driving-assistance-to-entry-level-cars/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-31T16:43:13.000Z",
+    "excerpt": "“BYD announced the launch of an over-the-air (OTA) update for its God’s Eye C system, bringing city navigation-assisted driving similar to Tesla’s Full Self-Driving (FSD) to entry-level vehicles. At a vehicle intelligence launch event on Sunday, BYD unveiled the God’s Eye C…",
+    "topics": []
+  },
+  {
+    "id": "a4322d42d66ad451",
+    "title": "PadSplit Adds Affordable Rentals in Spare Rooms",
+    "url": "https://humanprogress.org/padsplit-adds-affordable-rentals-in-spare-rooms/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-31T16:42:30.000Z",
+    "excerpt": "“If the American rooming house enjoys a genuine revival, I believe Atlanta will mark the place where it began, with a startup called PadSplit that eschewed glamour, focused on low-income workers, and didn’t wait for regulatory reform. Founded in 2017, the company has so far…",
+    "topics": []
+  },
+  {
+    "id": "e27e487f171ae5c0",
+    "title": "Argentina Passes Bill Easing Port-to-Port Rules for Foreign Ships",
+    "url": "https://humanprogress.org/argentina-passes-bill-easing-port-to-port-rules-for-foreign-ships/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-31T16:42:00.000Z",
+    "excerpt": "“Argentina’s congress has passed a major rollback of the nation’s cabotage laws, which date back to WWII. Under existing law, only Argentine-flagged vessels can move cargo between Argentine ports – much like the Jones Act in the United States or similar cabotage restrictions…",
+    "topics": []
+  },
+  {
+    "id": "10c602a7fbc78a83",
+    "title": "China Sets Records for Total and Commercial Space Launches",
+    "url": "https://humanprogress.org/china-sets-records-for-total-and-commercial-space-launches/",
+    "author": "Malcolm Cochran",
+    "source": "HumanProgress",
+    "published": "2026-12-31T16:40:58.000Z",
+    "excerpt": "“In 2026, China’s space launches 99 times, the number of launches hit a new high. Among them, commercial space launches reached a record 66, accounting for two-thirds of the number of space launches in the year. Shan Zhongde, director of the National Space Administration, said…",
+    "topics": []
+  },
+  {
     "id": "7ef40638f075c21d",
     "title": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
     "url": "https://www.construction-physics.com/p/the-federal-government-should-do",
@@ -5300,111 +5404,6 @@
     "source": "The Technium",
     "published": "2026-11-06T17:42:00.000Z",
     "excerpt": "Another reason it’s unlikely there’ll ever be a third generation Martian native: Dust. Fine and ultrafine Martian dust presents additional risks for future crewed missions to Mars I love Bob Dylan, in part because he’s from another planet and doing … Continue reading →",
-    "topics": []
-  },
-  {
-    "id": "87f6b7e9302e23ee",
-    "title": "Salmon Abundance",
-    "url": "https://galepooley.substack.com/p/salmon-abundance",
-    "author": "Gale Pooley",
-    "source": "Gale Winds",
-    "published": "2026-11-06T17:03:29.000Z",
-    "excerpt": "Democratizing Abundance",
-    "topics": []
-  },
-  {
-    "id": "9bd5189412211cd6",
-    "title": "Democrats Won HUGE On Affordability",
-    "url": "https://www.therebuild.pub/p/democrats-won-huge-on-affordability",
-    "author": "Tahra Hoops",
-    "source": "The Rebuild",
-    "published": "2026-11-06T16:00:14.000Z",
-    "excerpt": "Tuesday was a political earthquake.",
-    "topics": []
-  },
-  {
-    "id": "9f691147669cdafd",
-    "title": "Communism killed the Soviet Union",
-    "url": "https://worksinprogress.co/issue/soviet-disunion/",
-    "source": "Works in Progress",
-    "published": "2026-11-06T15:24:42.000Z",
-    "excerpt": "Idealism haunts the Leninist system.",
-    "topics": []
-  },
-  {
-    "id": "570fa1916c6fb3c8",
-    "title": "Taste of Chicago: November Edition",
-    "url": "https://citythatworks.substack.com/p/taste-of-chicago-november-edition",
-    "author": "Richard Day",
-    "source": "A City That Works",
-    "published": "2026-11-06T13:03:00.000Z",
-    "excerpt": "Our favorite writing over the last few months",
-    "topics": []
-  },
-  {
-    "id": "b13773a9622c7d5e",
-    "title": "How Do Building Codes Affect the Price of Housing?",
-    "url": "https://www.construction-physics.com/p/how-do-building-codes-affect-the",
-    "author": "Brian Potter",
-    "source": "Construction Physics",
-    "published": "2026-11-06T13:01:35.000Z",
-    "excerpt": "A great deal of effort has gone into understanding the regulatory burden on housing construction, and the extent to which it contributes to high housing prices.",
-    "topics": [
-      "housing-zoning"
-    ]
-  },
-  {
-    "id": "c8f1d203d8a36e5e",
-    "title": "Did Young Americans Really Just Get Poorer?",
-    "url": "https://agglomerations.eig.org/p/did-young-americans-really-get-poorer",
-    "author": "Ben Glasner",
-    "source": "Agglomerations (EIG)",
-    "published": "2026-11-06T11:30:47.000Z",
-    "excerpt": "Why Context (and Confidence Bands) Matter: An SCF Investigation.",
-    "topics": []
-  },
-  {
-    "id": "9a2d9bf14f8db7ad",
-    "title": "The Permitting Bill is a State Capacity Bill",
-    "url": "https://www.eatingpolicy.com/p/the-permitting-bill-is-a-state-capacity",
-    "author": "Alex Mechanick",
-    "source": "Eating Policy",
-    "person": "jennifer-pahlka",
-    "published": "2026-11-06T11:06:32.000Z",
-    "excerpt": "It’s not substantive regulations that are the problem, it’s broken permitting procedures",
-    "topics": [
-      "permitting-nepa",
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "1950fce853e772b6",
-    "title": "5 Questions with Ben Buchanan",
-    "url": "https://policygradients.thefai.org/p/5-questions-with-ben-buchanan",
-    "author": "Geneva Kirk Drayson",
-    "source": "Policy Gradients",
-    "published": "2026-11-05T15:03:23.000Z",
-    "excerpt": "On the blue tsunami, export controls, and American leadership on superintelligence",
-    "topics": []
-  },
-  {
-    "id": "9de6cb27313c0c30",
-    "title": "Immigrant Families Have a Different Idea of Rich",
-    "url": "https://abio.substack.com/p/immigrant-families-have-a-different-idea-of-rich",
-    "author": "Abi Olvera",
-    "source": "Positive Sum",
-    "published": "2026-11-05T13:03:52.000Z",
-    "excerpt": "How rich you feel depends on who you compare yourself to. Spending more was fine, as long as you knew why you were doing it.",
-    "topics": []
-  },
-  {
-    "id": "f579cc6f702933e8",
-    "title": "The roots of our electronic monitoring problems",
-    "url": "https://citythatworks.substack.com/p/the-layers-of-dysfunction-in-cook",
-    "author": "Noah Wright",
-    "source": "A City That Works",
-    "published": "2026-11-05T13:03:37.000Z",
-    "excerpt": "Dysfunctional courts make every other problem harder",
     "topics": []
   }
 ]
