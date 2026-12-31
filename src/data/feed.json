@@ -1,5 +1,51 @@
 [
   {
+    "id": "7ef40638f075c21d",
+    "title": "The Federal Government Should Do Cost-Benefit Analysis of Building Codes",
+    "url": "https://www.construction-physics.com/p/the-federal-government-should-do",
+    "author": "Brian Potter",
+    "source": "Construction Physics",
+    "published": "2026-12-31T13:02:34.000Z",
+    "excerpt": "In 2024, the National Highway Traffic Safety Administration (NHTSA) issued a new rule that requires light vehicles (like passenger cars and vans) to have automatic emergency braking systems, which use sensors to detect if a crash is imminent and automatically hit the brakes.",
+    "topics": [
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
+    "id": "26c0af2011d2a8f1",
+    "title": "“The Argument” podcast, ad free: Matt and Jerusalem answer YOUR questions",
+    "url": "https://www.slowboring.com/p/the-argument-podcast-ad-free-matt",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-31T12:56:17.000Z",
+    "excerpt": "Stream this week’s episode without ads and get the transcript and show notes.",
+    "topics": []
+  },
+  {
+    "id": "a4e895c2ff25b71c",
+    "title": "Data Visualization in the Age of AI",
+    "url": "https://homeeconomics.substack.com/p/data-visualization-in-the-age-of",
+    "author": "Aziz Sunderji",
+    "source": "Home Economics",
+    "published": "2026-12-31T12:44:32.000Z",
+    "excerpt": "My top 10 charts from 2026",
+    "topics": [
+      "housing-zoning"
+    ]
+  },
+  {
+    "id": "b353d955e39b9961",
+    "title": "Lying is the most overrated strategy in politics",
+    "url": "https://www.slowboring.com/p/lying-is-the-most-overrated-strategy",
+    "author": "Matthew Yglesias",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-31T11:02:26.000Z",
+    "excerpt": "Plus data centers, Harry Potter, and more",
+    "topics": []
+  },
+  {
     "id": "e74b471027a94bce",
     "title": "India’s Cheetah Count Hits 63 After Record Births",
     "url": "https://humanprogress.org/indias-cheetah-count-hits-63-after-record-births/",
@@ -5359,49 +5405,6 @@
     "source": "A City That Works",
     "published": "2026-11-05T13:03:37.000Z",
     "excerpt": "Dysfunctional courts make every other problem harder",
-    "topics": []
-  },
-  {
-    "id": "d0b4f6678fc1f70b",
-    "title": "Air Travel Communications Threatened by Spoofing and Jamming Concerns",
-    "url": "https://www.gao.gov/blog/air-travel-communications-threatened-spoofing-and-jamming-concerns",
-    "source": "WatchBlog (GAO)",
-    "published": "2026-11-05T13:00:00.000Z",
-    "excerpt": "Each day, more than 44,000 passenger flights take off or land in U.S. airspace. It’s a delicate dance coordinated through interconnected communications systems, both in flight and on the ground. Over the years, there have been several cyberattacks on...",
-    "topics": [
-      "state-capacity"
-    ]
-  },
-  {
-    "id": "8d057e5235606ae0",
-    "title": "IFP Update: October 2026",
-    "url": "https://instituteforprogress.substack.com/p/ifp-update-october-2026",
-    "author": "IFP",
-    "source": "Institute for Progress",
-    "published": "2026-11-05T11:03:33.000Z",
-    "excerpt": "While the dust settles after a seismic midterm election, it’s time to turn our attention back to policy.",
-    "topics": []
-  },
-  {
-    "id": "66bc51fcaf7b629d",
-    "title": "Seth Kaplan on fragile neighborhoods and social poverty",
-    "url": "https://brinklindsey.substack.com/p/seth-kaplan-on-fragile-neighborhoods",
-    "author": "Brink Lindsey",
-    "source": "Brink Lindsey",
-    "person": "brink-lindsey",
-    "published": "2026-11-05T08:00:25.000Z",
-    "excerpt": "Seth Kaplan had built a career as an expert on “fragile states” — countries plagued by dysfunction and institutional disrepair.",
-    "topics": []
-  },
-  {
-    "id": "5a2c3b1994a4480c",
-    "title": "The Trump Decade Is Over",
-    "url": "https://www.derekthompson.org/p/the-trump-decade-is-over",
-    "author": "Derek Thompson",
-    "source": "Derek Thompson",
-    "person": "derek-thompson",
-    "published": "2026-11-04T19:10:00.000Z",
-    "excerpt": "And a new chapter in American politics begins.",
     "topics": []
   }
 ]
