@@ -1,5 +1,16 @@
 [
   {
+    "id": "47e2143494bc81cc",
+    "title": "Friday discussion post",
+    "url": "https://www.slowboring.com/p/friday-discussion-post-fd1",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2027-01-01T23:00:51.000Z",
+    "excerpt": "Happy New Year!",
+    "topics": []
+  },
+  {
     "id": "7a1fc32c0c65590d",
     "title": "2026 in review",
     "url": "https://newsletter.rootsofprogress.org/p/2026-in-review",
@@ -5391,16 +5402,6 @@
     "source": "Works in Progress",
     "published": "2026-11-08T18:01:20.000Z",
     "excerpt": "A review of The Arms of the Future by Jack Watling.",
-    "topics": []
-  },
-  {
-    "id": "6f7f561661e71c4a",
-    "title": "Mississippi Rising",
-    "url": "https://www.therebuild.pub/p/mississippi-rising",
-    "author": "Gary Winslett",
-    "source": "The Rebuild",
-    "published": "2026-11-08T16:03:33.000Z",
-    "excerpt": "Place Matters",
     "topics": []
   }
 ]
