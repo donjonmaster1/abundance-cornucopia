@@ -1,5 +1,36 @@
 [
   {
+    "id": "7a1fc32c0c65590d",
+    "title": "2026 in review",
+    "url": "https://newsletter.rootsofprogress.org/p/2026-in-review",
+    "author": "Jason Crawford",
+    "source": "The Roots of Progress",
+    "published": "2027-01-01T04:56:00.000Z",
+    "excerpt": "Thoughts at the end of the tenth year of this project",
+    "topics": []
+  },
+  {
+    "id": "3c2c7a88ec800a4e",
+    "title": "Thursday discussion post",
+    "url": "https://www.slowboring.com/p/thursday-discussion-post-f8b",
+    "author": "Halina Bennet",
+    "source": "Slow Boring",
+    "person": "matt-yglesias",
+    "published": "2026-12-31T23:01:14.000Z",
+    "excerpt": "Slow Boring is on vacation!",
+    "topics": []
+  },
+  {
+    "id": "b1c86eb3d78a1d99",
+    "title": "My Official Federal Register Comment on the At-Home Care Allowance",
+    "url": "https://lymanstone.substack.com/p/my-official-federal-register-comment",
+    "author": "Lyman Stone",
+    "source": "Lyman Stone",
+    "published": "2026-12-31T20:45:40.000Z",
+    "excerpt": "Good vibes, poor drafting",
+    "topics": []
+  },
+  {
     "id": "e69334833087f1ac",
     "title": "OpenAI Says AI May Have Solved a Math Conjecture",
     "url": "https://humanprogress.org/openai-says-ai-may-have-solved-a-math-conjecture/",
@@ -7,6 +38,16 @@
     "source": "HumanProgress",
     "published": "2026-12-31T20:10:48.000Z",
     "excerpt": "“OpenAI said on Saturday that it solved yet another of math’s Millennium Problems, a set of seven famously tough conjectures formalized by leading mathematicians in 2000. This time, OpenAI said it has proven the Birch and Swinnerton-Dyer conjecture, which concerns elliptic…",
+    "topics": []
+  },
+  {
+    "id": "ef260265e67d61d6",
+    "title": "Cato Scholars’ Original Immigration Research in 2026",
+    "url": "https://www.alexnowrasteh.com/p/cato-scholars-original-immigration",
+    "author": "David J. Bier",
+    "source": "Alex Nowrasteh",
+    "published": "2026-12-31T19:14:24.000Z",
+    "excerpt": "The Cato Institute published extensive original research by its scholars on immigration in 2026, covering myriad aspects of the immigration debate. This is research you will not find anywhere else.",
     "topics": []
   },
   {
@@ -101,6 +142,16 @@
     "source": "HumanProgress",
     "published": "2026-12-31T16:40:58.000Z",
     "excerpt": "“In 2026, China’s space launches 99 times, the number of launches hit a new high. Among them, commercial space launches reached a record 66, accounting for two-thirds of the number of space launches in the year. Shan Zhongde, director of the National Space Administration, said…",
+    "topics": []
+  },
+  {
+    "id": "ef2cb72be0ee2ed0",
+    "title": "Let’s make 2027 the year of building community",
+    "url": "https://stephnakhleh.substack.com/p/lets-make-2027-the-year-of-building",
+    "author": "Stephanie Nakhleh",
+    "source": "We Can Have Nice Things",
+    "published": "2026-12-31T15:02:05.000Z",
+    "excerpt": "We’ve made staying home so easy. Can we make leaving home just as appealing?",
     "topics": []
   },
   {
@@ -5350,60 +5401,6 @@
     "source": "The Rebuild",
     "published": "2026-11-08T16:03:33.000Z",
     "excerpt": "Place Matters",
-    "topics": []
-  },
-  {
-    "id": "a9648f379a4e1dc6",
-    "title": "Why we need the Bipartisan American Affordability and Jobs Act",
-    "url": "https://stephnakhleh.substack.com/p/why-we-need-the-bipartisan-american",
-    "author": "Stephanie Nakhleh",
-    "source": "We Can Have Nice Things",
-    "published": "2026-11-08T12:00:48.000Z",
-    "excerpt": "The case for an imperfect bill: A guest essay on BAAJA by Dana Nuccitelli",
-    "topics": []
-  },
-  {
-    "id": "c4967b4ee399d378",
-    "title": "The Manager’s Amendment is Out",
-    "url": "https://www.greentape.pub/p/the-managers-amendment-is-out",
-    "author": "Thomas Hochman",
-    "source": "Green Tape",
-    "published": "2026-11-07T16:21:34.000Z",
-    "excerpt": "BAAJA gets a tune-up",
-    "topics": [
-      "permitting-nepa"
-    ]
-  },
-  {
-    "id": "b64314dbda1b9db7",
-    "title": "Reading List 11/7/2026",
-    "url": "https://www.construction-physics.com/p/reading-list-1172026",
-    "author": "Brian Potter",
-    "source": "Construction Physics",
-    "published": "2026-11-07T13:23:36.000Z",
-    "excerpt": "Florida’s property tax rollback, projected PCB shortages, the end of Tesla’s Cybertruck, the lack of progress in carbon storage, and more.",
-    "topics": []
-  },
-  {
-    "id": "2741057f6e476321",
-    "title": "American Populism Is Just Getting Started",
-    "url": "https://www.bloomberg.com/news/articles/2026-11-06/us-midterm-results-show-american-populism-evolving-beyond-trump",
-    "author": "Reuben Francis",
-    "source": "Economic Innovation Group",
-    "published": "2026-11-06T19:09:39.000Z",
-    "excerpt": "The post American Populism Is Just Getting Started appeared first on Economic Innovation Group.",
-    "topics": [
-      "science-innovation"
-    ]
-  },
-  {
-    "id": "287ea5ab75e58622",
-    "title": "Weekly Links, 11/6/2026",
-    "url": "https://kk.org/thetechnium/weekly-links-11-6-2026/",
-    "author": "claudia",
-    "source": "The Technium",
-    "published": "2026-11-06T17:42:00.000Z",
-    "excerpt": "Another reason it’s unlikely there’ll ever be a third generation Martian native: Dust. Fine and ultrafine Martian dust presents additional risks for future crewed missions to Mars I love Bob Dylan, in part because he’s from another planet and doing … Continue reading →",
     "topics": []
   }
 ]
