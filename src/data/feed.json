@@ -1,5 +1,18 @@
 [
   {
+    "id": "cda76afd3431a319",
+    "title": "Reading List 01/02/27",
+    "url": "https://www.construction-physics.com/p/reading-list-010227",
+    "author": "Brian Potter",
+    "source": "Construction Physics",
+    "published": "2027-01-02T13:01:58.000Z",
+    "excerpt": "China’s lab-grown diamond dominance, banning Chinese cars in the US, small nuclear reactors getting bigger, Japan’s infrastructure time bomb, and more.",
+    "topics": [
+      "energy-transmission",
+      "transit-infrastructure-costs"
+    ]
+  },
+  {
     "id": "47e2143494bc81cc",
     "title": "Friday discussion post",
     "url": "https://www.slowboring.com/p/friday-discussion-post-fd1",
@@ -5393,15 +5406,6 @@
     "source": "Strange Loop Canon",
     "published": "2026-11-08T19:55:33.000Z",
     "excerpt": "Towards greater financialisation of the token economy",
-    "topics": []
-  },
-  {
-    "id": "19be636f829eee04",
-    "title": "How should armies fight?",
-    "url": "https://worksinprogress.co/issue/the-future-of-war/",
-    "source": "Works in Progress",
-    "published": "2026-11-08T18:01:20.000Z",
-    "excerpt": "A review of The Arms of the Future by Jack Watling.",
     "topics": []
   }
 ]
